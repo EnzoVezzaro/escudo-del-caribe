@@ -7,7 +7,7 @@
       "title": "Main GDD — new pixel-action reconstruction",
       "position": {
         "x": 0,
-        "y": 30
+        "y": 380
       },
       "path": "docs/PIXEL-ACTION-RECONSTRUCTION.md",
       "width": 560,
@@ -20,7 +20,7 @@
       "title": "Ten pixel-game references / no cutouts",
       "position": {
         "x": 620,
-        "y": 30
+        "y": 380
       },
       "path": "docs/PIXEL-ACTION-REFERENCE-MATRIX.md",
       "width": 560,
@@ -32,8 +32,8 @@
       "type": "document",
       "title": "OhMyGame native lifecycle and Astra handoff",
       "position": {
-        "x": 1240,
-        "y": 30
+        "x": 0,
+        "y": 980
       },
       "path": "docs/pixel-action/OHMYGAME-HANDOFF.md",
       "width": 560,
@@ -45,8 +45,8 @@
       "type": "document",
       "title": "M1: playable vertical slice",
       "position": {
-        "x": 1860,
-        "y": 30
+        "x": 620,
+        "y": 980
       },
       "path": "docs/pixel-action/M1-VERTICAL-SLICE.md",
       "width": 560,
@@ -58,8 +58,8 @@
       "type": "file",
       "title": "Asset inventory and atlas plans: 36 identities / 14 locations",
       "position": {
-        "x": 620,
-        "y": 680
+        "x": 1240,
+        "y": 0
       },
       "path": "docs/pixel-action/ASSET-PRODUCTION.json"
     },
@@ -70,7 +70,7 @@
       "title": "01 — Art approval",
       "position": {
         "x": 0,
-        "y": 1250
+        "y": 1600
       },
       "width": 480,
       "height": 250,
@@ -84,8 +84,8 @@
       "type": "text",
       "title": "02 — Asset creation",
       "position": {
-        "x": 520,
-        "y": 1250
+        "x": 540,
+        "y": 1600
       },
       "width": 480,
       "height": 250,
@@ -99,8 +99,8 @@
       "type": "text",
       "title": "03 — Engine and gameplay",
       "position": {
-        "x": 1040,
-        "y": 1250
+        "x": 1080,
+        "y": 1600
       },
       "width": 480,
       "height": 250,
@@ -114,8 +114,8 @@
       "type": "text",
       "title": "04 — Actual QA",
       "position": {
-        "x": 1560,
-        "y": 1250
+        "x": 0,
+        "y": 1920
       },
       "width": 480,
       "height": 250,
@@ -129,8 +129,8 @@
       "type": "text",
       "title": "05 — Full campaign",
       "position": {
-        "x": 2080,
-        "y": 1250
+        "x": 540,
+        "y": 1920
       },
       "width": 480,
       "height": 250,
@@ -164,14 +164,114 @@
       "type": "text",
       "title": "Execution gate",
       "position": {
-        "x": 0,
-        "y": 680
+        "x": 620,
+        "y": 0
       },
       "width": 560,
-      "height": 360,
+      "height": 330,
       "data": {
         "text": "Astra paused; resume at quota return only after confirming ≥1GiB free and >3% remaining; no paid credits, no broad skills, no old runtime/asset reuse. PR #6 is draft; no merge or publish."
       }
+    },
+    {
+      "op": "add",
+      "id": "start-here",
+      "type": "text",
+      "title": "START HERE · new pixel-action direction",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "width": 560,
+      "height": 330,
+      "data": {
+        "text": "A new game, not a skin on rejected HD-2D. Follow registered GDD, art bible, real M1 slice and explicit QA. 36 character masters and 14 locational packs are planned, not generated. No auto-generation or additional costs. Keep PR #6 draft; no old renderer, reference crop or static actor."
+      }
+    },
+    {
+      "op": "add",
+      "id": "art-bible",
+      "type": "document",
+      "title": "Art bible · original style and asset gates",
+      "position": {
+        "x": 1240,
+        "y": 380
+      },
+      "width": 560,
+      "height": 550,
+      "path": "docs/pixel-action/ART-BIBLE.md"
+    },
+    {
+      "op": "add",
+      "id": "production-tracker",
+      "type": "table",
+      "title": "Production gate status — actual evidence only",
+      "position": {
+        "x": 1240,
+        "y": 990
+      },
+      "width": 760,
+      "height": 530,
+      "columns": [
+        "Stage",
+        "Current state",
+        "Acceptance evidence"
+      ],
+      "rows": [
+        [
+          "GDD / art direction",
+          "Prepared",
+          "Current branch design registered"
+        ],
+        [
+          "Native tools",
+          "Checked",
+          "Phaser 4 + Tiled; no paid installation"
+        ],
+        [
+          "Original master",
+          "PENDING",
+          "Actual approved pixel-art original"
+        ],
+        [
+          "M1 animation",
+          "PENDING",
+          "Distinct frame files + real motion"
+        ],
+        [
+          "M1 maps + props",
+          "PENDING",
+          "Runtime tile collision and parallax"
+        ],
+        [
+          "UI and screens",
+          "PENDING",
+          "Actual interactive M1 screenshot"
+        ],
+        [
+          "60 FPS / input",
+          "PENDING",
+          "Real M2 frame timings"
+        ],
+        [
+          "Full campaign",
+          "BLOCKED by M1",
+          "All chapters and four families playable"
+        ]
+      ]
+    },
+    {
+      "op": "add",
+      "id": "astra-restart-prompt",
+      "type": "document",
+      "title": "ASTRA · FULL RESTART PROMPT (copy into a NEW chat)",
+      "path": "docs/pixel-action/ASTRA-RESTART-PROMPT.md",
+      "position": {
+        "x": 1860,
+        "y": 0
+      },
+      "width": 700,
+      "height": 850
     }
   ]
 }

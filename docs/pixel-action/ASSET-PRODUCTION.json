@@ -29,7 +29,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/tomas/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/tomas/master.png",
+      "masterEra": 1965,
+      "masterAge": 27
     },
     {
       "id": "lucia",
@@ -57,7 +59,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lucia/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lucia/master.png",
+      "masterEra": 1965,
+      "masterAge": 23
     },
     {
       "id": "samuel",
@@ -85,7 +89,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/samuel/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/samuel/master.png",
+      "masterEra": 1965,
+      "masterAge": 19
     },
     {
       "id": "elena",
@@ -113,7 +119,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/elena/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/elena/master.png",
+      "masterEra": 1994,
+      "masterAge": 32
     },
     {
       "id": "nicolas",
@@ -141,7 +149,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/nicolas/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/nicolas/master.png",
+      "masterEra": 1994,
+      "masterAge": 28
     },
     {
       "id": "rosa",
@@ -169,7 +179,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/rosa/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/rosa/master.png",
+      "masterEra": 1994,
+      "masterAge": 25
     },
     {
       "id": "diego",
@@ -197,7 +209,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/diego/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/diego/master.png",
+      "masterEra": 2023,
+      "masterAge": 35
     },
     {
       "id": "lua",
@@ -225,7 +239,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lua/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lua/master.png",
+      "masterEra": 2023,
+      "masterAge": 30
     },
     {
       "id": "amara",
@@ -253,7 +269,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/amara/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/amara/master.png",
+      "masterEra": 2023,
+      "masterAge": 24
     },
     {
       "id": "valentina",
@@ -281,7 +299,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/valentina/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/valentina/master.png",
+      "masterEra": 1965,
+      "masterAge": 29
     },
     {
       "id": "efrain",
@@ -309,7 +329,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/efrain/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/efrain/master.png",
+      "masterEra": 1965,
+      "masterAge": 25
     },
     {
       "id": "camila",
@@ -337,7 +359,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/camila/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/camila/master.png",
+      "masterEra": 1965,
+      "masterAge": 21
     },
     {
       "id": "hector",
@@ -365,7 +389,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/hector/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/hector/master.png",
+      "masterEra": 1994,
+      "masterAge": 36
     },
     {
       "id": "teresa",
@@ -393,7 +419,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/teresa/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/teresa/master.png",
+      "masterEra": 1994,
+      "masterAge": 30
     },
     {
       "id": "oscar",
@@ -421,7 +449,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/oscar/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/oscar/master.png",
+      "masterEra": 1994,
+      "masterAge": 26
     },
     {
       "id": "ines",
@@ -449,7 +479,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/ines/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/ines/master.png",
+      "masterEra": 2023,
+      "masterAge": 36
     },
     {
       "id": "mateo",
@@ -477,7 +509,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/mateo/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/mateo/master.png",
+      "masterEra": 2023,
+      "masterAge": 31
     },
     {
       "id": "clara",
@@ -505,7 +539,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/clara/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/clara/master.png",
+      "masterEra": 2023,
+      "masterAge": 26
     },
     {
       "id": "aurora",
@@ -533,7 +569,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/aurora/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/aurora/master.png",
+      "masterEra": 1965,
+      "masterAge": 31
     },
     {
       "id": "anibal",
@@ -561,7 +599,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/anibal/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/anibal/master.png",
+      "masterEra": 1965,
+      "masterAge": 27
     },
     {
       "id": "beatriz",
@@ -589,7 +629,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/beatriz/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/beatriz/master.png",
+      "masterEra": 1965,
+      "masterAge": 22
     },
     {
       "id": "rafael",
@@ -617,7 +659,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/rafael/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/rafael/master.png",
+      "masterEra": 1994,
+      "masterAge": 37
     },
     {
       "id": "sofia",
@@ -645,7 +689,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/sofia/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/sofia/master.png",
+      "masterEra": 1994,
+      "masterAge": 32
     },
     {
       "id": "gabriel",
@@ -673,7 +719,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/gabriel/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/gabriel/master.png",
+      "masterEra": 1994,
+      "masterAge": 28
     },
     {
       "id": "mariana",
@@ -701,7 +749,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/mariana/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/mariana/master.png",
+      "masterEra": 2023,
+      "masterAge": 38
     },
     {
       "id": "joaquin",
@@ -729,7 +779,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/joaquin/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/joaquin/master.png",
+      "masterEra": 2023,
+      "masterAge": 33
     },
     {
       "id": "valeria",
@@ -757,7 +809,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/valeria/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/valeria/master.png",
+      "masterEra": 2023,
+      "masterAge": 28
     },
     {
       "id": "lora1934",
@@ -785,7 +839,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1934/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1934/master.png",
+      "masterEra": 1965,
+      "masterAge": 31
     },
     {
       "id": "lora1938",
@@ -813,7 +869,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1938/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1938/master.png",
+      "masterEra": 1965,
+      "masterAge": 27
     },
     {
       "id": "lora1943",
@@ -841,7 +899,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1943/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1943/master.png",
+      "masterEra": 1965,
+      "masterAge": 22
     },
     {
       "id": "lora1961",
@@ -869,7 +929,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1961/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1961/master.png",
+      "masterEra": 1994,
+      "masterAge": 33
     },
     {
       "id": "lora1964",
@@ -897,7 +959,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1964/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1964/master.png",
+      "masterEra": 1994,
+      "masterAge": 30
     },
     {
       "id": "lora1966",
@@ -925,7 +989,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1966/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1966/master.png",
+      "masterEra": 1994,
+      "masterAge": 28
     },
     {
       "id": "lora1986",
@@ -953,7 +1019,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1986/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1986/master.png",
+      "masterEra": 2023,
+      "masterAge": 37
     },
     {
       "id": "lora1989",
@@ -981,7 +1049,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1989/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1989/master.png",
+      "masterEra": 2023,
+      "masterAge": 34
     },
     {
       "id": "lora1992",
@@ -1009,7 +1079,9 @@
         "recover"
       ],
       "atlasPlanRef": "atlasTemplate",
-      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1992/master.png"
+      "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1992/master.png",
+      "masterEra": 2023,
+      "masterAge": 31
     }
   ],
   "stages": [
@@ -1030,7 +1102,10 @@
         "room-map",
         "ambient-audio"
       ],
-      "directory": "public/assets/pixel-action/districts/m1/"
+      "directory": "public/assets/pixel-action/districts/m1/",
+      "artBrief": "Courtyard, market, roof stair, Ozama shelter. Limestone, cobbles, terracotta, wood, ladders.",
+      "gameplay": "Escort families; choose strength or radio/repair route; regroup and bank.",
+      "setpiece": "Vigía de la Niebla (original symbolic optional encounter); actual civilians protected."
     },
     {
       "id": "m2",
@@ -1049,7 +1124,10 @@
         "room-map",
         "ambient-audio"
       ],
-      "directory": "public/assets/pixel-action/districts/m2/"
+      "directory": "public/assets/pixel-action/districts/m2/",
+      "artBrief": "Archive, bookbinding workshop, alley and public square. Timber shelves, paper stacks, shutters, public-record counter.",
+      "gameplay": "Collect and cross-check three records; distinct seal puzzle; archive skill opens cabinet.",
+      "setpiece": "Archive preservation set piece; no historical combat."
     },
     {
       "id": "m3",
@@ -1068,7 +1146,10 @@
         "room-map",
         "ambient-audio"
       ],
-      "directory": "public/assets/pixel-action/districts/m3/"
+      "directory": "public/assets/pixel-action/districts/m3/",
+      "artBrief": "Civic plaza, radio studio, public office, residential streets. Banner, microphones, desks, doorways.",
+      "gameplay": "Deliver document relay with dialogue verification and timed rooftop/side street choices.",
+      "setpiece": "Avoid rumor-symbol hazards; verify records at checkpoint."
     },
     {
       "id": "m4",
@@ -1087,7 +1168,10 @@
         "room-map",
         "ambient-audio"
       ],
-      "directory": "public/assets/pixel-action/districts/m4/"
+      "directory": "public/assets/pixel-action/districts/m4/",
+      "artBrief": "1984 market, colmado, queue and transport hub. Crates, price boards, sacks, carts, alley tiles.",
+      "gameplay": "Allocate limited supplies and deliver through branching routes; optional escort.",
+      "setpiece": "Sombra del Desabasto fictional optional boss, readable phases."
     },
     {
       "id": "m5",
@@ -1106,7 +1190,10 @@
         "room-map",
         "ambient-audio"
       ],
-      "directory": "public/assets/pixel-action/districts/m5/"
+      "directory": "public/assets/pixel-action/districts/m5/",
+      "artBrief": "Cabildo corridor, meeting rooms, civic square, balconies and rooftops. Period furnishings, folders, locks.",
+      "gameplay": "Unlock two distinct skill gates and assemble an agreement record.",
+      "setpiece": "Negotiation and environmental traversal; no historical combat."
     },
     {
       "id": "i1996",
@@ -1125,7 +1212,10 @@
         "room-map",
         "ambient-audio"
       ],
-      "directory": "public/assets/pixel-action/districts/i1996/"
+      "directory": "public/assets/pixel-action/districts/i1996/",
+      "artBrief": "Transformed city plazas, kiosks and neighborhood shop. Later-era signs and clothes.",
+      "gameplay": "Compare public-memory markers and family legacy through walkable contextual route.",
+      "setpiece": "Context interlude; no boss or grind."
     },
     {
       "id": "i1998",
@@ -1144,7 +1234,10 @@
         "room-map",
         "ambient-audio"
       ],
-      "directory": "public/assets/pixel-action/districts/i1998/"
+      "directory": "public/assets/pixel-action/districts/i1998/",
+      "artBrief": "Storm aftermath: washed street, fallen trees, broken walkways, shelters. Water and wind sprites.",
+      "gameplay": "Repair crossing, escort residents to safety, share supplies.",
+      "setpiece": "Environmental setpiece and recovery; no real harm reenactment."
     },
     {
       "id": "m6",
@@ -1163,7 +1256,10 @@
         "room-map",
         "ambient-audio"
       ],
-      "directory": "public/assets/pixel-action/districts/m6/"
+      "directory": "public/assets/pixel-action/districts/m6/",
+      "artBrief": "Commercial blocks, family shop, records and market. Shutters, ledgers, inventory crates.",
+      "gameplay": "Balance family funds, investigate records and move deliveries; choices affect private legacy.",
+      "setpiece": "Solvency/investment climax; no fictional claim about historical people."
     },
     {
       "id": "m7",
@@ -1182,7 +1278,10 @@
         "room-map",
         "ambient-audio"
       ],
-      "directory": "public/assets/pixel-action/districts/m7/"
+      "directory": "public/assets/pixel-action/districts/m7/",
+      "artBrief": "Jimaní area, relief stations, bridge and shelter. Landscape rocks, tent/tables, water, tools.",
+      "gameplay": "Route supplies, rebuild crossing, coordinate adult family skills.",
+      "setpiece": "Rescue/logistics environmental setpiece."
     },
     {
       "id": "m8",
@@ -1201,7 +1300,10 @@
         "room-map",
         "ambient-audio"
       ],
-      "directory": "public/assets/pixel-action/districts/m8/"
+      "directory": "public/assets/pixel-action/districts/m8/",
+      "artBrief": "Puerto Rico fictional coastal settlement. Storm-damaged power lines, relay hut, wet roof, waterfront.",
+      "gameplay": "Restore relays in order using technique; navigate flooded routes and weather.",
+      "setpiece": "Environmental pulse, power puzzle and safe checkpoint."
     },
     {
       "id": "m9",
@@ -1220,7 +1322,10 @@
         "room-map",
         "ambient-audio"
       ],
-      "directory": "public/assets/pixel-action/districts/m9/"
+      "directory": "public/assets/pixel-action/districts/m9/",
+      "artBrief": "2020–21 neighborhood homes, stores, clinic, communication points. Period-appropriate devices.",
+      "gameplay": "Deliver necessities and coordinate remote help, supporting household resources.",
+      "setpiece": "Community care setpiece; fictional environmental hazards."
     },
     {
       "id": "m10",
@@ -1239,7 +1344,10 @@
         "room-map",
         "ambient-audio"
       ],
-      "directory": "public/assets/pixel-action/districts/m10/"
+      "directory": "public/assets/pixel-action/districts/m10/",
+      "artBrief": "Dajabón river area, crossings, market and water infrastructure. Banks, footbridge, relief stations.",
+      "gameplay": "Solve environmental water routing and role gates; negotiate alternate routes.",
+      "setpiece": "Shared-resource puzzle and cooperative traverse."
     },
     {
       "id": "m11",
@@ -1258,7 +1366,10 @@
         "room-map",
         "ambient-audio"
       ],
-      "directory": "public/assets/pixel-action/districts/m11/"
+      "directory": "public/assets/pixel-action/districts/m11/",
+      "artBrief": "Fictional Havana neighborhood and civilian refuge; regional archive. Streets, balconies, doors, documents.",
+      "gameplay": "Synthesize learned family roles, aid residents, assemble archive and bank final legacy.",
+      "setpiece": "Original symbolic Sombra del Olvido optional encounter, distinct phases; no historical person targeted."
     },
     {
       "id": "sea",
@@ -1275,7 +1386,10 @@
         "navigation-vfx",
         "audio"
       ],
-      "directory": "public/assets/pixel-action/districts/sea/"
+      "directory": "public/assets/pixel-action/districts/sea/",
+      "artBrief": "Original fictional rescue craft, separate ocean/sky/coast layers, civilian rescue objects.",
+      "gameplay": "Side-scrolling rescue/navigation sequence, steer through weather, preserve testimony and reach shelter.",
+      "setpiece": "No recreation of an actual attack; environmental rescue setpiece."
     }
   ],
   "global": [
@@ -1601,5 +1715,93 @@
       "gameplayVerified": false
     },
     "note": "Metadata plan only. Generate and approve original visual art separately."
-  }
+  },
+  "m1ActionContract": [
+    {
+      "name": "idle",
+      "frames": 6,
+      "fps": 8,
+      "loop": true,
+      "notes": "subtle breathing and shifting weight, stable heel/toe contacts"
+    },
+    {
+      "name": "walk",
+      "frames": 6,
+      "fps": 8,
+      "loop": true,
+      "notes": "distinct walking contact and passing frames, grounded feet"
+    },
+    {
+      "name": "run",
+      "frames": 8,
+      "fps": 12,
+      "loop": true,
+      "notes": "strong running contact, flight, passing and opposite foot frames"
+    },
+    {
+      "name": "jump",
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "notes": "crouch, toe-off, ascent, apex; preserve registered root"
+    },
+    {
+      "name": "fall",
+      "frames": 3,
+      "fps": 10,
+      "loop": true,
+      "notes": "airborne descent pose, natural limbs; no ground snap"
+    },
+    {
+      "name": "land",
+      "frames": 4,
+      "fps": 14,
+      "loop": false,
+      "notes": "contact, compressed knees, return to idle"
+    },
+    {
+      "name": "dash",
+      "frames": 5,
+      "fps": 16,
+      "loop": false,
+      "notes": "lean, fast motion, braking and recovery; no attack pose"
+    },
+    {
+      "name": "attack",
+      "frames": 6,
+      "fps": 14,
+      "loop": false,
+      "notes": "anticipation, original abstract impact pose, follow-through and recover; no weapon details or separate effect art"
+    },
+    {
+      "name": "hurt",
+      "frames": 3,
+      "fps": 10,
+      "loop": false,
+      "notes": "brief stylized recoil, regain balance"
+    },
+    {
+      "name": "interact",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "notes": "reach, use ordinary prop, release, return"
+    },
+    {
+      "name": "recover",
+      "frames": 4,
+      "fps": 8,
+      "loop": false,
+      "notes": "rise from safe regroup to ready stance"
+    },
+    {
+      "name": "ability",
+      "frames": 5,
+      "fps": 12,
+      "loop": false,
+      "notes": "role-specific non-graphic action, readable pose and recovery; no particle effects embedded in sprite"
+    }
+  ],
+  "masterStatus": "NOT_GENERATED; approve master before action jobs",
+  "artBible": "docs/pixel-action/ART-BIBLE.md"
 }
