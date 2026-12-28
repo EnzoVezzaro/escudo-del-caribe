@@ -75,7 +75,7 @@
       "width": 480,
       "height": 250,
       "data": {
-        "text": "One original character master; three-quarter view pixel clusters; no outer halo, no photo cutout. Inspect before animation."
+        "text": "Tomás new original single-frame sprite style approved; actual RGBA 96×128 cell, 100×132 atlas. Directional animations still require distinct new frames and QA."
       }
     },
     {
@@ -170,7 +170,7 @@
       "width": 560,
       "height": 330,
       "data": {
-        "text": "Astra paused; resume at quota return only after confirming ≥1GiB free and >3% remaining; no paid credits, no broad skills, no old runtime/asset reuse. PR #6 is draft; no merge or publish."
+        "text": "Clean main merged through PR #6. Astra studies in read-only mode until Enzo finishes disk cleanup, then executes full code workstream. Stop below 800 MiB or ≤3% remaining; no heavy installs, paid spend or publishing."
       }
     },
     {
@@ -185,7 +185,7 @@
       "width": 560,
       "height": 330,
       "data": {
-        "text": "A new game, not a skin on rejected HD-2D. Follow registered GDD, art bible, real M1 slice and explicit QA. 36 character masters and 14 locational packs are planned, not generated. No auto-generation or additional costs. Keep PR #6 draft; no old renderer, reference crop or static actor."
+        "text": "Owner-approved cinematic three-quarter HD-2D action roguelite. Follow docs/README.md and canonical GDD, art bible, actual M1 gate and full game. All old artwork and source boards are references only. Main is a clean foundation, not a playable release."
       }
     },
     {
@@ -220,8 +220,8 @@
       "rows": [
         [
           "GDD / art direction",
-          "Prepared",
-          "Current branch design registered"
+          "Prepared, approved",
+          "Clean main; canonical design registered"
         ],
         [
           "Native tools",
@@ -229,9 +229,9 @@
           "Phaser 4 + Tiled; no paid installation"
         ],
         [
-          "Original master",
-          "PENDING",
-          "Actual approved pixel-art original"
+          "Original Tomás frame",
+          "STYLE APPROVED",
+          "New RGBA PNG atlas; Sprite Forge alpha and geometry passed; one frame only"
         ],
         [
           "M1 animation",
