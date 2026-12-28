@@ -11,5 +11,5 @@
     "partial": 0,
     "edgeTouch": false
   },
-  "status": "one experimental newly generated original frame, pending user approval and actual runtime animation QA; not a complete playable character"
+  "status": "Owner explicitly approved visual style at 17:41 ET. One original single frame with correct alpha, atlas and pivot; no animation or runtime validation yet."
 }
