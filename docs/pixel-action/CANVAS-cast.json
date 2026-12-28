@@ -3322,6 +3322,51 @@
       "op": "connect",
       "from": "recovered-master-lora1943",
       "to": "master-lora1943"
+    },
+    {
+      "op": "add",
+      "id": "tomas-new-spriteforge-test",
+      "type": "asset",
+      "title": "TOMÁS · NEW Sprite Forge test · actual RGBA atlas",
+      "description": "Newly generated one original frame, not a reused reference. 96x128 cell; packed atlas 100x132; SE idle; alpha and geometry passed. Pending owner/runtime review.",
+      "path": "public/assets/pixel-action/sprite-forge-test/tomas-idle-se.png",
+      "position": {
+        "x": 3500,
+        "y": 6400
+      }
+    },
+    {
+      "op": "add",
+      "id": "tomas-new-source-reference",
+      "type": "asset",
+      "title": "TOMÁS · new art source (reference only)",
+      "path": "docs/pixel-action/sprite-forge-test/tomas-new-source.png",
+      "position": {
+        "x": 4080,
+        "y": 6400
+      }
+    },
+    {
+      "op": "add",
+      "id": "tomas-new-spriteforge-qa",
+      "type": "file",
+      "title": "TOMÁS · Sprite Forge provenance and alpha QA",
+      "path": "docs/pixel-action/sprite-forge-test/QA.json",
+      "position": {
+        "x": 4660,
+        "y": 6400
+      }
+    },
+    {
+      "op": "add",
+      "id": "tomas-new-spriteforge-manifest",
+      "type": "file",
+      "title": "TOMÁS · actual frame metadata",
+      "path": "public/assets/pixel-action/sprite-forge-test/tomas-idle-se.json",
+      "position": {
+        "x": 5240,
+        "y": 6400
+      }
     }
   ]
 }
