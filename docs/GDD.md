@@ -1,12 +1,12 @@
 # GDD — Escudo del Caribe · Temporada I
 
 ## Concepto
-Estrategia política histórica, aventura narrativa y RPG de gestión. La campaña inicial parte de la crisis dominicana de 1965. La primera temporada cierra con dos acontecimientos contemporáneos: el ataque estadounidense contra Cuba reportado el 28 de diciembre de 2026 y la reunión de dirigentes invitados del Escudo de las Américas convocada por Donald Trump en Mar-a-Lago el 29 de diciembre.
+Estrategia política histórica, aventura narrativa y RPG de gestión. La campaña inicial parte de la crisis dominicana de 1965 y avanza mediante operaciones históricas seleccionadas y escenas dramatizadas; no representa una cronología continua año por año. La sexta y última misión jugable ocurre el 28 de diciembre de 2026, en el contexto del ataque estadounidense reportado contra Cuba. La primera temporada cierra con dos acontecimientos contemporáneos: el ataque estadounidense contra Cuba reportado el 28 de diciembre de 2026 y la reunión de dirigentes invitados del Escudo de las Américas convocada por Donald Trump en Mar-a-Lago el 29 de diciembre.
 
 ## Canon del final
 Los grupos disidentes, organizaciones civiles, periodistas, estudiantes y comunidades de distintos países resisten y documentan, pero no prevalecen sobre las estructuras de poder ni cambian el rumbo de sus gobiernos durante la primera temporada. Sus logros son locales y humanos. El desenlace geopolítico no se convierte en una victoria revolucionaria ficticia.
 
-La última secuencia muestra el ataque a Cuba y después la cena de Mar-a-Lago. No inventa una decisión conjunta de los asistentes sobre el ataque que las fuentes no confirman. La temporada termina ahí y queda abierta para futuras temporadas.
+La sexta misión jugable se sitúa el 28 de diciembre de 2026: una operación civil ficticia de protección, documentación y verificación tras los ataques reportados en Cuba. El epílogo del 29 de diciembre muestra la reunión de Mar-a-Lago. No inventa una decisión conjunta de los asistentes sobre el ataque que las fuentes no confirman. La temporada termina ahí y queda abierta para futuras temporadas.
 
 El bloque político real se llama **Escudo de las Américas**; **Escudo del Caribe** es el título del videojuego.
 
@@ -30,5 +30,5 @@ Leer etapa → revisar indicadores y facciones → resolver minijuego → elegir
 ## Frase final
 **«Quien confunde obediencia con alianza, termina sentado debajo de la mesa.»**
 
-## Alcance pendiente
+## Cronología de las seis misiones tácticas\n1. 1965 — crisis constitucional dominicana y protección de civiles.\n2. 1966 — transición vigilada y preservación de registros.\n3. 1968 — logística y suministro comunitario.\n4. 1970 — contratos portuarios y negociación pública.\n5. 1972 — redes de cooperación civil caribeña.\n6. 28 de diciembre de 2026 — protección civil y verificación independiente tras el ataque reportado contra Cuba.\n\nLas misiones 2–5 son operaciones dramatizadas para representar presiones y dilemas de época; no deben presentarse como operaciones históricas específicas sin fuentes que las acrediten. El salto temporal entre 1972 y 2026 es intencional y debe quedar visible en la narración. El epílogo del 29 de diciembre de 2026 en Mar-a-Lago es el cierre de temporada, no una séptima misión ambientada en 1975.\n\n## Alcance pendiente
 La build actual sigue siendo una campaña dominicana con un epílogo regional; todavía no contiene campañas completas e independientes para todos los países de América Latina.
