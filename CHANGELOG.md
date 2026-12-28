@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.1
+- Replaced revolutionary/regional takeover endings with historically constrained civic outcomes.
+- Added a fixed Season One epilogue based on the December 28, 2026 US strikes on Cuba and the December 29 Mar-a-Lago dinner invitation.
+- Clearly labels the imagined collective endorsement of the Cuba operation as fiction, not verified conduct by real leaders.
+- Added contemporary sources to the ending and historical archive.
+- Updated final campaign decision, landing copy, GDD and historical research.
+
+
 ## 0.3.0
 - Added XP, levels, skill points and five skill branches.
 - Added earnable currency, gear shop, inventory and equipment bonuses.
