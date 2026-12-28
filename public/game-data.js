@@ -56,10 +56,10 @@ export const MISSIONS=[
  id:"m2",year:"1966",chapter:"02",title:"Lo que debe quedar escrito",subtitle:"Santo Domingo · memoria, pruebas y verificación",
  briefing:"La transición política no borró lo sucedido. Dos registros pueden desaparecer durante el traslado de archivos. El equipo debe documentarlos y publicar una cadena de custodia verificable antes de que la patrulla cierre la manzana.",
  map:CITY_B,spawn:[[1,1],[2,1],[1,2],[2,2]],
- guards:[{id:"g1",x:10,y:1,route:[[10,1],[9,1],[8,1],[8,2],[8,3],[9,3]]},{id:"g2",x:4,y:7,route:[[4,7],[5,7],[6,7],[7,7],[7,6],[7,5]]}],
+ guards:[{id:"g1",x:10,y:1,route:[[10,1],[9,1],[8,1],[8,2],[8,3],[9,3]]},{id:"g2",x:4,y:7,route:[[4,7],[5,7],[6,7],[6,6],[7,6],[8,6]]}],
  targets:[
   {id:"e1",type:"evidence",x:2,y:6,label:"Libro de guardia",detail:"Registro con fecha, firmas y entradas.",role:"journalist"},
-  {id:"e2",type:"evidence",x:9,y:4,label:"Acta de suministros",detail:"Documento que permite seguir el destino de la ayuda.",role:"journalist"},
+  {id:"e2",type:"evidence",x:10,y:4,label:"Acta de suministros",detail:"Documento que permite seguir el destino de la ayuda.",role:"journalist"},
   {id:"c1",type:"civilian",x:5,y:2,label:"Archivista del barrio",detail:"Puede identificar el origen del registro.",role:"medic"},
   {id:"k1",type:"checkpoint",x:10,y:7,label:"Control del depósito",detail:"Solicita acceso con una mediación pública.",role:"negotiator"}
  ],
@@ -98,7 +98,7 @@ export const MISSIONS=[
  map:CITY_B,spawn:[[1,1],[2,1],[1,2],[2,2]],
  guards:[{id:"g1",x:10,y:1,route:[[10,1],[9,1],[8,1],[8,2],[8,3],[9,3]]},{id:"g2",x:4,y:7,route:[[4,7],[5,7],[6,7],[7,7],[7,6],[7,5]]}],
  targets:[
-  {id:"n1",type:"network",x:3,y:2,label:"Centro vecinal",detail:"Primer nodo de coordinación.",role:"organizer"},
+  {id:"n1",type:"network",x:5,y:2,label:"Centro vecinal",detail:"Primer nodo de coordinación.",role:"organizer"},
   {id:"n2",type:"network",x:9,y:5,label:"Clínica comunitaria",detail:"Segundo nodo: asistencia y registros.",role:"organizer"},
   {id:"n3",type:"network",x:2,y:7,label:"Cooperativa del muelle",detail:"Tercer nodo: suministros compartidos.",role:"organizer"},
   {id:"c1",type:"civilian",x:10,y:6,label:"Familia sin transporte",detail:"Necesita llegar a un punto seguro.",role:"medic"},
@@ -113,7 +113,7 @@ export const MISSIONS=[
  guards:[{id:"g1",x:10,y:1,route:[[10,1],[10,2],[9,2],[8,2],[8,3],[9,3]]},{id:"g2",x:5,y:7,route:[[5,7],[6,7],[7,7],[8,7],[8,6],[8,5]]}],
  targets:[
   {id:"e1",type:"evidence",x:2,y:6,label:"Testimonio comunitario",detail:"Un relato directo que debe preservarse.",role:"journalist"},
-  {id:"e2",type:"evidence",x:9,y:4,label:"Registro de observación",detail:"Una cadena de custodia para el archivo público.",role:"journalist"},
+  {id:"e2",type:"evidence",x:10,y:4,label:"Registro de observación",detail:"Una cadena de custodia para el archivo público.",role:"journalist"},
   {id:"c1",type:"civilian",x:9,y:6,label:"Vecinos del corredor",detail:"Necesitan asistencia para ponerse a salvo.",role:"medic"},
   {id:"k1",type:"checkpoint",x:10,y:7,label:"Puesto de observación",detail:"Negocia un canal civil de verificación.",role:"negotiator"}
  ],
