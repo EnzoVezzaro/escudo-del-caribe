@@ -6,14 +6,38 @@
 - En abril de 1965 comenzó una guerra civil entre fuerzas constitucionalistas y lealistas.
 - Estados Unidos intervino. La historia oficial del Ejército estadounidense menciona la evacuación de ciudadanos y las preocupaciones de Washington sobre un posible desenlace comunista como contexto de la decisión. Es evidencia de la justificación oficial, no prueba de que toda preocupación fuera objetiva ni explicación completa de las causas dominicanas.
 - La OEA y negociaciones diplomáticas participaron en el proceso de transición.
-- Las elecciones de junio de 1966 llevaron a Joaquín Balaguer a la presidencia; su período entre 1966 y 1978 estuvo marcado por restricciones a la oposición.\n- En 1978, Antonio Guzmán derrotó a Balaguer; su investidura en agosto marcó una transferencia pacífica de poder.\n- En 1984, medidas de austeridad y el aumento de precios básicos precedieron disturbios en abril.\n- En 1994, denuncias de fraude electoral llevaron a un acuerdo para acortar el mandato de Balaguer y a reformas institucionales.
+- Las elecciones de junio de 1966 llevaron a Joaquín Balaguer a la presidencia; su período entre 1966 y 1978 estuvo marcado por restricciones a la oposición.
+- En 1978, Antonio Guzmán derrotó a Balaguer; su investidura en agosto marcó una transferencia pacífica de poder.
+- En 1984, medidas de austeridad y el aumento de precios básicos precedieron disturbios en abril.
+- En 1994, denuncias de fraude electoral llevaron a un acuerdo para acortar el mandato de Balaguer y a reformas institucionales.
 
-## Cronología de misiones y salto temporal\nLa campaña táctica no es una cronología continua. Las operaciones de 1966, 1968, 1970 y 1972 son escenarios dramatizados de dilemas políticos, logísticos y civiles; no se atribuyen a un incidente específico sin evidencia documental. No presentar sus personajes, diálogos, objetivos tácticos o ubicaciones compuestas como hechos reales. La misión 6 se sitúa el 28 de diciembre de 2026, en el contexto del ataque reportado contra Cuba. El epílogo de temporada ocurre el 29 de diciembre de 2026 en Mar-a-Lago.\n\n## Misión 6 y epílogo contemporáneo — 28 y 29 de diciembre de 2026
-- **28 dic. 2026:** Reuters informa que Estados Unidos lanzó ataques aéreos contra instalaciones militares y un astillero naval en La Habana. La administración Trump afirmó que los objetivos estaban vinculados a capacidades de drones militares. Cuba denunció el ataque y advirtió que respondería ante nuevas agresiones. Mantener las afirmaciones de cada gobierno atribuidas y distinguirlas de la verificación independiente.
-- **29 dic. 2026:** Bloomberg Línea informó que Trump convocó a representantes del Escudo de las Américas a una cena en Mar-a-Lago. La agenda pública anunciada se relaciona con seguridad regional, narcotráfico y crimen organizado. La asistencia y el orden del día pueden cambiar.
-- Las fuentes consultadas no confirman que los asistentes hayan acordado respaldar los ataques a Cuba. La escena del juego que imagina un respaldo político colectivo es ficción dramática y debe aparecer etiquetada como tal.
+## Cronología de las once misiones
+La campaña es una secuencia de operaciones seleccionadas, no una simulación año por año. Las misiones representan hitos documentados, pero sus protagonistas civiles, mapas compuestos, diálogos y objetivos tácticos son dramatizaciones.
+
+1. **1965:** crisis constitucional y guerra civil dominicana; protección de civiles.
+2. **1966:** elecciones y transición bajo tensión; preservación de archivos.
+3. **1978:** crisis electoral y transferencia pacífica del poder.
+4. **1984:** austeridad, protestas y protección civil.
+5. **1994:** crisis electoral, acuerdo político y reformas institucionales.
+6. **2003–2005:** crisis bancaria dominicana. En abril de 2003 el Banco Central intervino Baninter tras revelarse fraude y pasivos ocultos. La crisis afectó la confianza, el peso, la inflación y las finanzas públicas; siguieron programas de apoyo y reestructuración. La misión trata de transparencia, documentación y protección de depositantes, no de atribuir delitos no probados.
+7. **2010:** terremoto de Haití del 12 de enero. La República Dominicana fue un corredor esencial para la ayuda médica y logística; la ONU documentó el movimiento de suministros por tierra, aire y mar y la coordinación humanitaria en la frontera.
+8. **2017:** huracanes Irma y María. María devastó Dominica y Puerto Rico; en Puerto Rico se interrumpieron electricidad y comunicaciones y comunidades quedaron aisladas. La misión aborda resiliencia, radio comunitaria, agua, suministros y reconstrucción verificable.
+9. **2020–2021:** pandemia de COVID-19. La República Dominicana confirmó su primer caso el 1 de marzo de 2020. La misión aborda salud pública, apoyo a hogares, suministros médicos y verificación de información.
+10. **2023:** disputa por el canal y el río Dajabón/Masacre entre Haití y República Dominicana, en un contexto de sequía, tensiones y cierres fronterizos. La OEA pidió diálogo y recordó los derechos de ambos países sobre el uso del río.
+11. **28 de diciembre de 2026:** operación ficticia de protección civil y verificación en Cuba tras el ataque reportado.
+12. **29 de diciembre de 2026:** epílogo en Mar-a-Lago, con la reunión de dirigentes invitados del Escudo de las Américas. No presentar como hecho un respaldo colectivo al ataque que no esté documentado.
 
 ## Fuentes
+8. IMF, Dominican Republic banking crisis, 2003 consultation: https://www.imf.org/en/news/articles/2015/09/28/04/53/pn03123
+9. IMF, Dominican Republic debt restructuring case study: https://www.elibrary.imf.org/display/book/9781616352653/ch009.xml
+10. CSIS, The Dominican Response to the Haiti Earthquake: https://www.csis.org/analysis/dominican-response-haiti-earthquake
+11. UN Logistics Cluster, Haiti earthquake response: https://logcluster.org/sites/default/files/public/documents/operationaloverview_110110.pdf
+12. NOAA, Hurricane Maria's devastation of Puerto Rico: https://www.climate.gov/news-features/understanding-climate/hurricane-marias-devastation-puerto-rico
+13. U.S. GAO, 2017 Hurricane Season grid restoration: https://www.gao.gov/products/gao-19-296
+14. PAHO/WHO, COVID-19 in Latin America and the Caribbean: https://www.paho.org/en/news/23-2-2024-qa-sars-cov-2-latin-america-and-caribbean-4-years-later
+15. PAHO, Dominican Republic country profile: https://hia.paho.org/en/country-profiles/dominican-republic
+16. OAS, call for dialogue between Haiti and the Dominican Republic, September 26, 2023: https://www.oas.org/en/media_center/press_release.asp?sCodigo=E-060%2F23
+17. International IDEA, Dominican Republic September 2023 border closure report: https://www.idea.int/democracytracker/report/dominican-republic/september-2023
 1. U.S. Army Center of Military History, Dominican Republic campaign summary: https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/Armed-Forces-Expeditions/Dominican-Republic/
 2. U.S. Department of State, FRUS: https://history.state.gov/historicaldocuments
 3. Organización de Estados Americanos: https://www.oas.org/
