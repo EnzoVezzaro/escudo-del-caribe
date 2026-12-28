@@ -1,0 +1,521 @@
+{
+  "edits": [
+    {
+      "op": "add",
+      "id": "approved-logo",
+      "type": "asset",
+      "title": "Approved standalone logo (only retained branding asset)",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "path": "public/assets/branding/logo.png"
+    },
+    {
+      "op": "add",
+      "id": "screen-title",
+      "type": "text",
+      "title": "Title and Start",
+      "position": {
+        "x": 620,
+        "y": 0
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Original animated street scene from real game layers, logo and accessible buttons; no cover/reference wallpaper."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-families",
+      "type": "text",
+      "title": "Family select and legacy",
+      "position": {
+        "x": 1170,
+        "y": 0
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Staged animated family characters in their distinct houses, social context and controlled information. Switching is an in-world mechanic, not static cards."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-hud",
+      "type": "text",
+      "title": "HUD and controls",
+      "position": {
+        "x": 1720,
+        "y": 0
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Small portrait, hearts, ability, role and objective, map, no full-screen cards. Pixel-snapped UI, actual font and DOM/text contrast."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-map",
+      "type": "text",
+      "title": "World map / inventory",
+      "position": {
+        "x": 620,
+        "y": 320
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Connected room map with discovered routes, readable item states, legible icons and actual navigation."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-defeat",
+      "type": "text",
+      "title": "Regroup and checkpoint",
+      "position": {
+        "x": 1170,
+        "y": 320
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Original shelter scene. Explain only lost attempt loot, keep family intact. Retry and switch, preserve banked resources."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-archive",
+      "type": "text",
+      "title": "Dialogue / historical archive",
+      "position": {
+        "x": 1720,
+        "y": 320
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "In-world brief conversation, verified public record separate from invented family narrative."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-epilogue",
+      "type": "text",
+      "title": "Original closing cinematic",
+      "position": {
+        "x": 620,
+        "y": 640
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Original satire based on historical sources and fictional framing; consistent logo; future event not asserted as fact."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-qa",
+      "type": "text",
+      "title": "Native playtest gates",
+      "position": {
+        "x": 1170,
+        "y": 640
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Check actual game screenshots and motion at 30s; no placeholder, no source screenshot, no flat cutouts. 60fps measured."
+      }
+    },
+    {
+      "op": "add",
+      "id": "ui-icons",
+      "type": "image",
+      "title": "Original pixel HUD icon atlas (pending)",
+      "position": {
+        "x": 0,
+        "y": 620
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSeparate isolated icons on magenta: hearts/health, stamina, navigation, five family skill symbols, coins/resources, journal, pause, settings, save, confirmed route and locked route. Crisp 16/24/32 pixel grid. No text, single consistent palette, no screenshot or entire UI baked into image.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/20-ux-screen-design-sheet.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-hub",
+      "type": "text",
+      "title": "Household hub / wealth / legacy",
+      "position": {
+        "x": 620,
+        "y": 960
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Animated home scene; family roster, roles, funds and household decisions. Real history, editable private legacy, not text wall."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-loadout",
+      "type": "text",
+      "title": "Loadout and role skills",
+      "position": {
+        "x": 1170,
+        "y": 960
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Actual preview of practical in-game role/abilities, gear/stats, accessible keyboard/controller navigation. Preserve character HP/cooldowns when swapping."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-pause",
+      "type": "text",
+      "title": "Pause / settings",
+      "position": {
+        "x": 1720,
+        "y": 960
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Functional resume, subtitled sound options, input remap, reduce flash/shake, accessibility, safe navigation, no fake toggles."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-transition",
+      "type": "text",
+      "title": "Chapter transition / recap",
+      "position": {
+        "x": 620,
+        "y": 1280
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Short cinematic context, date/place, next objective and accurate archive; no future event falsely asserted."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-mission-result",
+      "type": "text",
+      "title": "Mission result and banked loot",
+      "position": {
+        "x": 1170,
+        "y": 1280
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Actual outcome and savings updated, optional path and replay, lose only unbanked attempt loot."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-save",
+      "type": "text",
+      "title": "Save/continue and safe migration",
+      "position": {
+        "x": 1720,
+        "y": 1280
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Title Continue loads the real checkpoint; v2 saves preserved, incompatible position resets clearly explained."
+      }
+    },
+    {
+      "op": "add",
+      "id": "ui-panels",
+      "type": "image",
+      "title": "Original pixel UI frame atlas (pending)",
+      "position": {
+        "x": 0,
+        "y": 1180
+      },
+      "description": "PENDING — source generation only; verify actual pixels; never a playable asset by itself.",
+      "data": {
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). ORIGINAL cinematic three-quarter 32-bit pixel art for Escudo del Caribe. Precise hard-edge pixel clusters and material ramps, period-correct Caribbean. Use original style (no third-party game artwork). Midnight #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, amber #efb866 and dusk #4b5676 with skin-tone/era-specific accents. No photograph, vector avatar, poster, flat photo cutout, 3D billboard, reference screenshots, or fake UI. Generate modular 9-slice frame corners, borders, separators, button backgrounds and focus rings in separate labeled-by-metadata frames; no lettering, no text panels, no screen mockup, no reference copy. Palette matches world, crisp at 1×; separate edge tiles on magenta matte for runtime rendering. Actual labels/controls must be live text and events.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/20-ux-screen-design-sheet.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-qa-check",
+      "type": "text",
+      "title": "Screen completion must be real",
+      "position": {
+        "x": 0,
+        "y": 1750
+      },
+      "width": 550,
+      "height": 350,
+      "data": {
+        "text": "Every screen needs keyboard/controller navigation, state transition, actual interaction, responsive checks and runtime screenshot. No generated image as live UI. Original logo asset is branding only. Do not use previous cover as title scene."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-status",
+      "type": "table",
+      "title": "UI implementation tracker",
+      "position": {
+        "x": 620,
+        "y": 1740
+      },
+      "width": 800,
+      "height": 730,
+      "columns": [
+        "Screen",
+        "State",
+        "Evidence"
+      ],
+      "rows": [
+        [
+          "Title and Start",
+          "PENDING",
+          "Actual interactive gameplay screenshot + input QA"
+        ],
+        [
+          "Family select and legacy",
+          "PENDING",
+          "Actual interactive gameplay screenshot + input QA"
+        ],
+        [
+          "HUD and controls",
+          "PENDING",
+          "Actual interactive gameplay screenshot + input QA"
+        ],
+        [
+          "World map / inventory",
+          "PENDING",
+          "Actual interactive gameplay screenshot + input QA"
+        ],
+        [
+          "Regroup and checkpoint",
+          "PENDING",
+          "Actual interactive gameplay screenshot + input QA"
+        ],
+        [
+          "Dialogue / historical archive",
+          "PENDING",
+          "Actual interactive gameplay screenshot + input QA"
+        ],
+        [
+          "Original closing cinematic",
+          "PENDING",
+          "Actual interactive gameplay screenshot + input QA"
+        ],
+        [
+          "Native playtest gates",
+          "PENDING",
+          "Actual interactive gameplay screenshot + input QA"
+        ],
+        [
+          "Household hub / wealth / legacy",
+          "PENDING",
+          "Actual interactive gameplay screenshot + input QA"
+        ],
+        [
+          "Loadout and role skills",
+          "PENDING",
+          "Actual interactive gameplay screenshot + input QA"
+        ],
+        [
+          "Pause / settings",
+          "PENDING",
+          "Actual interactive gameplay screenshot + input QA"
+        ],
+        [
+          "Chapter transition / recap",
+          "PENDING",
+          "Actual interactive gameplay screenshot + input QA"
+        ],
+        [
+          "Mission result and banked loot",
+          "PENDING",
+          "Actual interactive gameplay screenshot + input QA"
+        ],
+        [
+          "Save/continue and safe migration",
+          "PENDING",
+          "Actual interactive gameplay screenshot + input QA"
+        ],
+        [
+          "Screen completion must be real",
+          "PENDING",
+          "Actual interactive gameplay screenshot + input QA"
+        ]
+      ]
+    },
+    {
+      "op": "connect",
+      "from": "screen-title",
+      "to": "screen-families"
+    },
+    {
+      "op": "connect",
+      "from": "screen-families",
+      "to": "screen-hub"
+    },
+    {
+      "op": "connect",
+      "from": "screen-hub",
+      "to": "screen-loadout"
+    },
+    {
+      "op": "connect",
+      "from": "screen-loadout",
+      "to": "screen-hud"
+    },
+    {
+      "op": "connect",
+      "from": "screen-hud",
+      "to": "screen-map"
+    },
+    {
+      "op": "connect",
+      "from": "screen-hud",
+      "to": "screen-pause"
+    },
+    {
+      "op": "connect",
+      "from": "screen-hud",
+      "to": "screen-archive"
+    },
+    {
+      "op": "connect",
+      "from": "screen-hud",
+      "to": "screen-defeat"
+    },
+    {
+      "op": "connect",
+      "from": "screen-hud",
+      "to": "screen-mission-result"
+    },
+    {
+      "op": "connect",
+      "from": "screen-mission-result",
+      "to": "screen-transition"
+    },
+    {
+      "op": "connect",
+      "from": "screen-transition",
+      "to": "screen-epilogue"
+    },
+    {
+      "op": "connect",
+      "from": "screen-title",
+      "to": "screen-save"
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-04-family-legacy",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 04-family-legacy",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/04-family-legacy.jpg",
+      "position": {
+        "x": 0,
+        "y": 2800
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-14-hd2d-cover-final",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 14-hd2d-cover-final",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/14-hd2d-cover-final.jpg",
+      "position": {
+        "x": 650,
+        "y": 2800
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-19-four-families",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 19-four-families",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/19-four-families.jpg",
+      "position": {
+        "x": 1300,
+        "y": 2800
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-20-ux-screen-design-sheet",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 20-ux-screen-design-sheet",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/20-ux-screen-design-sheet.jpg",
+      "position": {
+        "x": 0,
+        "y": 3240
+      }
+    },
+    {
+      "op": "add",
+      "id": "canonical-visual-loop",
+      "type": "document",
+      "title": "OWNER APPROVED · visual and action roguelite contract",
+      "path": "docs/pixel-action/CANONICAL-VISUAL-AND-LOOP.md",
+      "position": {
+        "x": 2900,
+        "y": 0
+      },
+      "width": 620,
+      "height": 600
+    },
+    {
+      "op": "add",
+      "id": "recovered-pixy-atlas",
+      "type": "asset",
+      "title": "REFERENCE · Pixy · optional UI icon atlas",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/pixy-icons/escudo-pixy-atlas.png",
+      "position": {
+        "x": 0,
+        "y": 3900
+      }
+    }
+  ]
+}

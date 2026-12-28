@@ -1,15 +1,15 @@
 # Canon narrativo — Final de la Temporada I
 
-La campaña táctica contiene once operaciones seleccionadas, no una simulación continua año por año: República Dominicana (1965), transición (1966), crisis electoral y transferencia de poder (1978), protestas contra la austeridad (1984), crisis electoral y compromiso constitucional (1994), crisis bancaria dominicana (2003–2005), terremoto de Haití y respuesta humanitaria (2010), huracanes Irma y María (2017), pandemia de COVID-19 (2020–2021), disputa del río Dajabón/Masacre (2023) y una operación ficticia de protección/documentación en Cuba el 28 de diciembre de 2026. Las misiones intermedias dramatizan tareas civiles alrededor de hitos históricos documentados; sus personajes, mapas, diálogos y acciones tácticas no son operaciones históricas literales.
+La aventura de acción roguelite contiene once operaciones seleccionadas, no una simulación continua año por año: República Dominicana (1965), transición (1966), crisis electoral y transferencia de poder (1978), protestas contra la austeridad (1984), crisis electoral y compromiso constitucional (1994), crisis bancaria dominicana (2003–2005), terremoto de Haití y respuesta humanitaria (2010), huracanes Irma y María (2017), pandemia de COVID-19 (2020–2021), disputa del río Dajabón/Masacre (2023) y una operación ficticia de protección/documentación en Cuba el 28 de diciembre de 2026. Las misiones intermedias dramatizan tareas civiles alrededor de hitos históricos documentados; sus personajes, mapas, diálogos y acciones tácticas no son operaciones históricas literales.
 
-La primera temporada termina con dos acontecimientos consecutivos: el ataque estadounidense contra Cuba reportado el 28 de diciembre de 2026 y la reunión de dirigentes invitados del Escudo de las Américas convocada por Donald Trump en Mar-a-Lago el 29 de diciembre de 2026.
+El final conecta la operación ficticia de protección civil del 28 de diciembre con una dramatización editorial de la convocatoria anunciada para el 29 de diciembre. Revalidar el contexto contemporáneo antes del estreno y distinguir noticias atribuidas de hechos confirmados; la reunión futura no se presenta como realizada.
 
 ## Lo que conduce al final
 En distintos países existen grupos disidentes, organizaciones civiles, periodistas, estudiantes y comunidades que resisten, documentan abusos y se ayudan entre sí. No consiguen prevalecer sobre las estructuras de poder ni cambiar el rumbo de sus gobiernos durante esta temporada. Sus logros son concretos y humanos —proteger personas, preservar pruebas, mantener redes y sostener memoria—, pero no alteran el desenlace geopolítico.
 
 ## Últimas escenas
 1. **Cuba, 28 de diciembre:** el ataque estadounidense abre una nueva crisis regional. Las declaraciones de Washington y La Habana se atribuyen a sus respectivos gobiernos.
-2. **Mar-a-Lago, 29 de diciembre:** Trump reúne a dirigentes invitados del Escudo de las Américas. La agenda pública anunciada se centra en seguridad regional, narcotráfico y crimen organizado. La cámara se queda en la cena y en las preguntas que quedan fuera de la sala.
+2. **Mar-a-Lago, 29 de diciembre:** La escena imagina editorialmente la reunión anunciada de dirigentes invitados del Escudo de las Américas; no afirma que ocurriera. La agenda pública anunciada se centra en seguridad regional, narcotráfico y crimen organizado. La cámara se queda en la cena y en las preguntas que quedan fuera de la sala.
 3. **Corte a negro:** la primera temporada termina. No se muestra una decisión conjunta de los asistentes sobre el ataque a Cuba porque las fuentes disponibles no acreditan tal acuerdo.
 
 ## Frase final

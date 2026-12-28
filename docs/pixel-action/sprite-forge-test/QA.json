@@ -1,0 +1,15 @@
+{
+  "source": "docs/pixel-action/sprite-forge-test/tomas-new-source.png",
+  "sourceSha256": "60de0c7ec221189c2c246f3fddc02f48fd1ec970b6dc96b568b144d6f196de2c",
+  "output": "public/assets/pixel-action/sprite-forge-test/tomas-idle-se.png",
+  "outputSha256": "4a6c3dfabc377dfb0b73c91e406ff550e77c38b7404f05e871b4452897d8c950",
+  "generator": "GPT Image with actual original identity and combat concept references; newly produced distinct pose, never crop an old reference",
+  "spriteForge": "one 96x128 frame; packed 100x132; southeast idle, pivot 48,120; validated alpha, bounds/geometry, visually inspected",
+  "alpha": {
+    "opaque": 3438,
+    "transparent": 8850,
+    "partial": 0,
+    "edgeTouch": false
+  },
+  "status": "Owner explicitly approved visual style at 17:41 ET. One original single frame with correct alpha, atlas and pivot; no animation or runtime validation yet."
+}

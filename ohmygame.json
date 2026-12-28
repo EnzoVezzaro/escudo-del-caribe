@@ -2,7 +2,7 @@
   "$schema": "https://www.ohmygame.ai/schema/project-1.json",
   "type": "general",
   "title": "escudo del caribe",
-  "design": "docs/ESCUDO-HD2D-PRODUCTION.md",
+  "design": "docs/PIXEL-ACTION-RECONSTRUCTION.md",
   "cover": "public/assets/branding/cover.jpg",
   "icon": "public/assets/branding/icon.png",
   "skills": {
@@ -15,7 +15,7 @@
     "image-to-pixel": false,
     "implement-fog-of-war": false,
     "nb3-pixel-character-craft": false,
-    "phaser-2d-game": false,
+    "phaser-2d-game": true,
     "pixel-game-shaders": false,
     "react-three-fiber-game": false,
     "relight-painted-surfaces": false,
@@ -33,5 +33,9 @@
     "video2dsprite": false,
     "web-game-foundations": false,
     "web-game-studio": false
-  }
+  },
+  "plugins": [
+    "agent-sprite-forge",
+    "pixelfx"
+  ]
 }

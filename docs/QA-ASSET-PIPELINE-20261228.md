@@ -1,7 +1,3 @@
-# Pipeline de assets actualizado · HD-2D
-El Canvas lleva referencias, producción, contratos y QA. El diseño principal es ESCUDO-HD2D-PRODUCTION.md. No reutilizar archivos visuales anteriores.
-1. Crear un master original por personaje con estilo de 01-city-exploration, vestuario histórico correcto y rostro/cuerpo coherente. Generar poses vinculadas desde ese master. Aislar alfa real, recortar componentes, normalizar fotograma y pivote de pie.
-2. Agent Sprite Forge plugin v0.1.0 en OhMyGame: plan atlas, validate atlas; generar imágenes por Codex Image/Antigravity realmente conectado y autorizado, no comprar créditos. Pixy sólo para objetos/iconos pequeños, ejecutar cloud.
-3. Revisar frente/lado, fondo oscuro y claro, alfa (rechazar checkerboard pintado), escala 1x, loop/identidad/pies, metadatos y crops. Dejar arte fuente y runtime separados. Sprite Gen y Agent Sprite Forge aportan métodos, no autorizan auto-routing externo.
-4. Environment: mallas con fachadas/tejados texturados, props y vegetación; cámara/oclusiones, colisión simplificada y LOD medible. PNG alpha o GLB con manifest; no construir cajas y sprites de código como arte final.
-5. Assets reales actuales: 7 candidatos en public/assets/hd2d-art-pilot; marca canónica en public/assets/branding; demás generados en Canvas, revisar y empaquetar antes de usar. Sin datos ficticios de rendimiento; medir actual juego 60fps. No builds pesados hasta reserva 2GiB.
+# Retired document — no active instructions
+
+Use [ASSET_MANIFEST.md](ASSET_MANIFEST.md). The incompatible previous implementation instructions were removed; exact original history is preserved in Git commit 8692042. This redirect exists only to keep archived native canvas links resolvable.

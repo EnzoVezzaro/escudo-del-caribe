@@ -1,0 +1,1117 @@
+{
+  "edits": [
+    {
+      "op": "add",
+      "id": "mission-m1",
+      "type": "text",
+      "title": "M1 · Un corredor para la ciudad",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "width": 580,
+      "height": 350,
+      "data": {
+        "text": "1965 | Santo Domingo\nART: Courtyard, market, roof stair, Ozama shelter. Limestone, cobbles, terracotta, wood, ladders.\nGAMEPLAY: Escort families; choose strength or radio/repair route; regroup and bank.\nSET PIECE: Vigía de la Niebla (original symbolic optional encounter); actual civilians protected.\nRequired independent tilemap, collision, parallax, props, actors, FX and audio. Production state: NOT_GENERATED. Output: public/assets/pixel-action/districts/m1/"
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m2",
+      "type": "text",
+      "title": "M2 · Lo que debe quedar escrito",
+      "position": {
+        "x": 620,
+        "y": 0
+      },
+      "width": 580,
+      "height": 350,
+      "data": {
+        "text": "1966 | Santo Domingo\nART: Archive, bookbinding workshop, alley and public square. Timber shelves, paper stacks, shutters, public-record counter.\nGAMEPLAY: Collect and cross-check three records; distinct seal puzzle; archive skill opens cabinet.\nSET PIECE: Archive preservation set piece; no historical combat.\nRequired independent tilemap, collision, parallax, props, actors, FX and audio. Production state: NOT_GENERATED. Output: public/assets/pixel-action/districts/m2/"
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m3",
+      "type": "text",
+      "title": "M3 · El voto bajo vigilancia",
+      "position": {
+        "x": 1240,
+        "y": 0
+      },
+      "width": 580,
+      "height": 350,
+      "data": {
+        "text": "1978 | República Dominicana\nART: Civic plaza, radio studio, public office, residential streets. Banner, microphones, desks, doorways.\nGAMEPLAY: Deliver document relay with dialogue verification and timed rooftop/side street choices.\nSET PIECE: Avoid rumor-symbol hazards; verify records at checkpoint.\nRequired independent tilemap, collision, parallax, props, actors, FX and audio. Production state: NOT_GENERATED. Output: public/assets/pixel-action/districts/m3/"
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m4",
+      "type": "text",
+      "title": "M4 · El costo del ajuste",
+      "position": {
+        "x": 0,
+        "y": 390
+      },
+      "width": 580,
+      "height": 350,
+      "data": {
+        "text": "1984 | Santo Domingo\nART: 1984 market, colmado, queue and transport hub. Crates, price boards, sacks, carts, alley tiles.\nGAMEPLAY: Allocate limited supplies and deliver through branching routes; optional escort.\nSET PIECE: Sombra del Desabasto fictional optional boss, readable phases.\nRequired independent tilemap, collision, parallax, props, actors, FX and audio. Production state: NOT_GENERATED. Output: public/assets/pixel-action/districts/m4/"
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m5",
+      "type": "text",
+      "title": "M5 · El pacto que acorta el poder",
+      "position": {
+        "x": 620,
+        "y": 390
+      },
+      "width": 580,
+      "height": 350,
+      "data": {
+        "text": "1994 | República Dominicana\nART: Cabildo corridor, meeting rooms, civic square, balconies and rooftops. Period furnishings, folders, locks.\nGAMEPLAY: Unlock two distinct skill gates and assemble an agreement record.\nSET PIECE: Negotiation and environmental traversal; no historical combat.\nRequired independent tilemap, collision, parallax, props, actors, FX and audio. Production state: NOT_GENERATED. Output: public/assets/pixel-action/districts/m5/"
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-i1996",
+      "type": "text",
+      "title": "I1996 · El traspaso que se repite",
+      "position": {
+        "x": 1240,
+        "y": 390
+      },
+      "width": 580,
+      "height": 350,
+      "data": {
+        "text": "1996 | Santo Domingo · contexto transitable\nART: Transformed city plazas, kiosks and neighborhood shop. Later-era signs and clothes.\nGAMEPLAY: Compare public-memory markers and family legacy through walkable contextual route.\nSET PIECE: Context interlude; no boss or grind.\nRequired independent tilemap, collision, parallax, props, actors, FX and audio. Production state: NOT_GENERATED. Output: public/assets/pixel-action/districts/i1996/"
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-i1998",
+      "type": "text",
+      "title": "I1998 · Georges y la reconstrucción",
+      "position": {
+        "x": 0,
+        "y": 780
+      },
+      "width": 580,
+      "height": 350,
+      "data": {
+        "text": "1998 | Santo Domingo y el sur · contexto transitable\nART: Storm aftermath: washed street, fallen trees, broken walkways, shelters. Water and wind sprites.\nGAMEPLAY: Repair crossing, escort residents to safety, share supplies.\nSET PIECE: Environmental setpiece and recovery; no real harm reenactment.\nRequired independent tilemap, collision, parallax, props, actors, FX and audio. Production state: NOT_GENERATED. Output: public/assets/pixel-action/districts/i1998/"
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m6",
+      "type": "text",
+      "title": "M6 · El precio de la confianza",
+      "position": {
+        "x": 620,
+        "y": 780
+      },
+      "width": 580,
+      "height": 350,
+      "data": {
+        "text": "2003–2005 | Santo Domingo\nART: Commercial blocks, family shop, records and market. Shutters, ledgers, inventory crates.\nGAMEPLAY: Balance family funds, investigate records and move deliveries; choices affect private legacy.\nSET PIECE: Solvency/investment climax; no fictional claim about historical people.\nRequired independent tilemap, collision, parallax, props, actors, FX and audio. Production state: NOT_GENERATED. Output: public/assets/pixel-action/districts/m6/"
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m7",
+      "type": "text",
+      "title": "M7 · Un puente de solidaridad",
+      "position": {
+        "x": 1240,
+        "y": 780
+      },
+      "width": 580,
+      "height": 350,
+      "data": {
+        "text": "2010 | Jimaní · frontera\nART: Jimaní area, relief stations, bridge and shelter. Landscape rocks, tent/tables, water, tools.\nGAMEPLAY: Route supplies, rebuild crossing, coordinate adult family skills.\nSET PIECE: Rescue/logistics environmental setpiece.\nRequired independent tilemap, collision, parallax, props, actors, FX and audio. Production state: NOT_GENERATED. Output: public/assets/pixel-action/districts/m7/"
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m8",
+      "type": "text",
+      "title": "M8 · Cuando se apagaron las islas",
+      "position": {
+        "x": 0,
+        "y": 1170
+      },
+      "width": 580,
+      "height": 350,
+      "data": {
+        "text": "2017 | Puerto Rico · localidad dramatizada\nART: Puerto Rico fictional coastal settlement. Storm-damaged power lines, relay hut, wet roof, waterfront.\nGAMEPLAY: Restore relays in order using technique; navigate flooded routes and weather.\nSET PIECE: Environmental pulse, power puzzle and safe checkpoint.\nRequired independent tilemap, collision, parallax, props, actors, FX and audio. Production state: NOT_GENERATED. Output: public/assets/pixel-action/districts/m8/"
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m9",
+      "type": "text",
+      "title": "M9 · La distancia entre nosotros",
+      "position": {
+        "x": 620,
+        "y": 1170
+      },
+      "width": 580,
+      "height": 350,
+      "data": {
+        "text": "2020–2021 | Santo Domingo\nART: 2020–21 neighborhood homes, stores, clinic, communication points. Period-appropriate devices.\nGAMEPLAY: Deliver necessities and coordinate remote help, supporting household resources.\nSET PIECE: Community care setpiece; fictional environmental hazards.\nRequired independent tilemap, collision, parallax, props, actors, FX and audio. Production state: NOT_GENERATED. Output: public/assets/pixel-action/districts/m9/"
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m10",
+      "type": "text",
+      "title": "M10 · El río no tiene una sola orilla",
+      "position": {
+        "x": 1240,
+        "y": 1170
+      },
+      "width": 580,
+      "height": 350,
+      "data": {
+        "text": "2023 | Dajabón\nART: Dajabón river area, crossings, market and water infrastructure. Banks, footbridge, relief stations.\nGAMEPLAY: Solve environmental water routing and role gates; negotiate alternate routes.\nSET PIECE: Shared-resource puzzle and cooperative traverse.\nRequired independent tilemap, collision, parallax, props, actors, FX and audio. Production state: NOT_GENERATED. Output: public/assets/pixel-action/districts/m10/"
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m11",
+      "type": "text",
+      "title": "M11 · La noche en que cambió el Caribe",
+      "position": {
+        "x": 620,
+        "y": 1560
+      },
+      "width": 580,
+      "height": 350,
+      "data": {
+        "text": "28 DIC 2026 | La Habana · operación ficticia de protección civil\nART: Fictional Havana neighborhood and civilian refuge; regional archive. Streets, balconies, doors, documents.\nGAMEPLAY: Synthesize learned family roles, aid residents, assemble archive and bank final legacy.\nSET PIECE: Original symbolic Sombra del Olvido optional encounter, distinct phases; no historical person targeted.\nRequired independent tilemap, collision, parallax, props, actors, FX and audio. Production state: NOT_GENERATED. Output: public/assets/pixel-action/districts/m11/"
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-sea",
+      "type": "text",
+      "title": "SEA · Maritime rescue and documentation",
+      "position": {
+        "x": 0,
+        "y": 1560
+      },
+      "width": 580,
+      "height": 350,
+      "data": {
+        "text": "2026 | Mar Caribe (fictional civilian rescue)\nART: Original fictional rescue craft, separate ocean/sky/coast layers, civilian rescue objects.\nGAMEPLAY: Side-scrolling rescue/navigation sequence, steer through weather, preserve testimony and reach shelter.\nSET PIECE: No recreation of an actual attack; environmental rescue setpiece.\nRequired independent tilemap, collision, parallax, props, actors, FX and audio. Production state: NOT_GENERATED. Output: public/assets/pixel-action/districts/sea/"
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-tilekit",
+      "type": "image",
+      "title": "M1 · collidable modular terrain",
+      "position": {
+        "x": 0,
+        "y": 2150
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\n16×16/32×32 modular tile atlas on a precisely aligned grid with limestone walls, weathered ochre brick, cobbles, terracotta roof caps, stairs, wood platforms. Side-view tiled surfaces, edge and corner variants, seamless matching edges, flat orthographic camera. Isolated individual tile cells; no complete scene, no perspective painted buildings, no player.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-far",
+      "type": "image",
+      "title": "M1 · far skyline parallax",
+      "position": {
+        "x": 620,
+        "y": 2150
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nWide noninteractive distant background layer, three-quarter 1965 Santo Domingo skyline and coastal horizon with authentic subtle silhouette and a warm sunset. Crisp tiny pixel clusters, muted values, no foreground or characters, horizontally tileable seam, meant only as distant layer.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "16:9"
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-mid",
+      "type": "image",
+      "title": "M1 · rear architecture layer",
+      "position": {
+        "x": 1240,
+        "y": 2150
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nWide three-quarter intermediate background with original colonial building backs, pitched terracotta roofs, balconies, arched shutters and lush Caribbean street greenery. Lower contrast than gameplay tiles, separately composable sections. NOT a collidable scene, no person, no perspective skew.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "16:9"
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-props",
+      "type": "image",
+      "title": "M1 · interactable modular props",
+      "position": {
+        "x": 0,
+        "y": 2690
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nIndividual three-quarter sprite-sheet props with wide margin in explicit 4×3 equal slots against pure magenta: movable crate, stacked baskets, old period radio, open and closed shutter door, ladder, bench, lamp, awning, market table, water barrel, potted palm, stone arch fragment. Each is separate, same 2D scale and visual style, no whole scene or humans.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-foreground",
+      "type": "image",
+      "title": "M1 · foreground occluders",
+      "position": {
+        "x": 620,
+        "y": 2690
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSide-scrolling foreground modular art: hanging greenery, balcony posts, market awning, foliage silhouettes and railings. Isolated alpha-ready elements, deliberately dark local palette, independently placed to occlude characters only in correct areas. No background scene.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-enemy",
+      "type": "image",
+      "title": "M1 · original symbolic Rumor creature",
+      "position": {
+        "x": 1240,
+        "y": 2690
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nOne original invented nonhuman shadow spirit, distinctly shaped ink-blue/amber silhouette like drifting paper and wind, no reference-game design, non-graphic and fictional. One three-quarter view approved master sprite centered on magenta. Later animate separate anticipation, action, recoil and dissipate states.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-civilian",
+      "type": "image",
+      "title": "M1 · civilian master",
+      "position": {
+        "x": 0,
+        "y": 3230
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nOne adult fictional neighborhood market worker in historically grounded 1965 clothing, side view, original distinct features and pose. Single full-body master with empty magenta margin; later animate walk and idle. No graphic injury or real person.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-vfx",
+      "type": "image",
+      "title": "M1 · independent game effects atlas",
+      "position": {
+        "x": 620,
+        "y": 3230
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nDiscrete pixel FX on regular cells, dusty footfalls, amber interaction sparkle, stylized symbolic hit flash, water glints, small soft-light lamp glow as separate sprites, no words, no characters or environment. Hard pixel edges, clean magenta background, generous padding.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "id": "district-status",
+      "type": "table",
+      "title": "14 location packs — gameplay, art and status",
+      "position": {
+        "x": 1870,
+        "y": 0
+      },
+      "width": 810,
+      "height": 940,
+      "columns": [
+        "ID",
+        "Unique gameplay",
+        "Production"
+      ],
+      "rows": [
+        [
+          "m1",
+          "Escort families; choose strength or radio/repair route; regroup and bank.",
+          "NOT_GENERATED / NOT_PLAYTESTED"
+        ],
+        [
+          "m2",
+          "Collect and cross-check three records; distinct seal puzzle; archive skill opens cabinet.",
+          "NOT_GENERATED / NOT_PLAYTESTED"
+        ],
+        [
+          "m3",
+          "Deliver document relay with dialogue verification and timed rooftop/side street choices.",
+          "NOT_GENERATED / NOT_PLAYTESTED"
+        ],
+        [
+          "m4",
+          "Allocate limited supplies and deliver through branching routes; optional escort.",
+          "NOT_GENERATED / NOT_PLAYTESTED"
+        ],
+        [
+          "m5",
+          "Unlock two distinct skill gates and assemble an agreement record.",
+          "NOT_GENERATED / NOT_PLAYTESTED"
+        ],
+        [
+          "i1996",
+          "Compare public-memory markers and family legacy through walkable contextual route.",
+          "NOT_GENERATED / NOT_PLAYTESTED"
+        ],
+        [
+          "i1998",
+          "Repair crossing, escort residents to safety, share supplies.",
+          "NOT_GENERATED / NOT_PLAYTESTED"
+        ],
+        [
+          "m6",
+          "Balance family funds, investigate records and move deliveries; choices affect private legacy.",
+          "NOT_GENERATED / NOT_PLAYTESTED"
+        ],
+        [
+          "m7",
+          "Route supplies, rebuild crossing, coordinate adult family skills.",
+          "NOT_GENERATED / NOT_PLAYTESTED"
+        ],
+        [
+          "m8",
+          "Restore relays in order using technique; navigate flooded routes and weather.",
+          "NOT_GENERATED / NOT_PLAYTESTED"
+        ],
+        [
+          "m9",
+          "Deliver necessities and coordinate remote help, supporting household resources.",
+          "NOT_GENERATED / NOT_PLAYTESTED"
+        ],
+        [
+          "m10",
+          "Solve environmental water routing and role gates; negotiate alternate routes.",
+          "NOT_GENERATED / NOT_PLAYTESTED"
+        ],
+        [
+          "sea",
+          "Side-scrolling rescue/navigation sequence, steer through weather, preserve testimony and reach shelter.",
+          "NOT_GENERATED / NOT_PLAYTESTED"
+        ],
+        [
+          "m11",
+          "Synthesize learned family roles, aid residents, assemble archive and bank final legacy.",
+          "NOT_GENERATED / NOT_PLAYTESTED"
+        ]
+      ]
+    },
+    {
+      "op": "add",
+      "id": "m1-map-contract",
+      "type": "text",
+      "title": "M1 real map and collision contract",
+      "position": {
+        "x": 1870,
+        "y": 1000
+      },
+      "width": 810,
+      "height": 450,
+      "data": {
+        "text": "Native Tiled JSON: separate background, terrain collision, objects/interactables, spawn/exit, foreground and effects. Three connected navigable locations: street → market/roofs → shelter; 2 route choices. No scene plate as playable geometry. Test visible tile alignment, actual doorway and ladder interactions, parallax/occlusion."
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-level-doc",
+      "type": "document",
+      "title": "M1 authored vertical-slice design",
+      "position": {
+        "x": 1870,
+        "y": 1500
+      },
+      "width": 810,
+      "height": 550,
+      "path": "docs/pixel-action/M1-VERTICAL-SLICE.md"
+    },
+    {
+      "op": "connect",
+      "from": "mission-m1",
+      "to": "mission-m2"
+    },
+    {
+      "op": "connect",
+      "from": "mission-m2",
+      "to": "mission-m3"
+    },
+    {
+      "op": "connect",
+      "from": "mission-m3",
+      "to": "mission-m4"
+    },
+    {
+      "op": "connect",
+      "from": "mission-m4",
+      "to": "mission-m5"
+    },
+    {
+      "op": "connect",
+      "from": "mission-m5",
+      "to": "mission-i1996"
+    },
+    {
+      "op": "connect",
+      "from": "mission-i1996",
+      "to": "mission-i1998"
+    },
+    {
+      "op": "connect",
+      "from": "mission-i1998",
+      "to": "mission-m6"
+    },
+    {
+      "op": "connect",
+      "from": "mission-m6",
+      "to": "mission-m7"
+    },
+    {
+      "op": "connect",
+      "from": "mission-m7",
+      "to": "mission-m8"
+    },
+    {
+      "op": "connect",
+      "from": "mission-m8",
+      "to": "mission-m9"
+    },
+    {
+      "op": "connect",
+      "from": "mission-m9",
+      "to": "mission-m10"
+    },
+    {
+      "op": "connect",
+      "from": "mission-m10",
+      "to": "mission-sea"
+    },
+    {
+      "op": "connect",
+      "from": "mission-sea",
+      "to": "mission-m11"
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-01-city-exploration",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 01-city-exploration",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/01-city-exploration.jpg",
+      "position": {
+        "x": 0,
+        "y": 3900
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-02-combat",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 02-combat",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/02-combat.jpg",
+      "position": {
+        "x": 650,
+        "y": 3900
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-03-rescue",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 03-rescue",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/03-rescue.jpg",
+      "position": {
+        "x": 1300,
+        "y": 3900
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-10-maritime-rescue",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 10-maritime-rescue",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/10-maritime-rescue.jpg",
+      "position": {
+        "x": 0,
+        "y": 4340
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-11-boss-encounter-1",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 11-boss-encounter-1",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/11-boss-encounter-1.jpg",
+      "position": {
+        "x": 650,
+        "y": 4340
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-11-boss-encounter-2",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 11-boss-encounter-2",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/11-boss-encounter-2.jpg",
+      "position": {
+        "x": 1300,
+        "y": 4340
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-16-chapter-arrival-redesign",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 16-chapter-arrival-redesign",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/16-chapter-arrival-redesign.jpg",
+      "position": {
+        "x": 0,
+        "y": 4780
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-18-wide-world",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 18-wide-world",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/18-wide-world.jpg",
+      "position": {
+        "x": 650,
+        "y": 4780
+      }
+    },
+    {
+      "op": "add",
+      "id": "canonical-visual-loop",
+      "type": "document",
+      "title": "OWNER APPROVED · visual and action roguelite contract",
+      "path": "docs/pixel-action/CANONICAL-VISUAL-AND-LOOP.md",
+      "position": {
+        "x": 2900,
+        "y": 0
+      },
+      "width": 620,
+      "height": 600
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-censor-0",
+      "type": "asset",
+      "title": "REFERENCE · boss-censor-0 · original boss candidate",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/season1-candidates-28/boss/boss-censor-0.png",
+      "position": {
+        "x": 0,
+        "y": 5500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-debt-0",
+      "type": "asset",
+      "title": "REFERENCE · boss-debt-0 · original boss candidate",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/season1-candidates-28/boss/boss-debt-0.png",
+      "position": {
+        "x": 580,
+        "y": 5500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-echo-0",
+      "type": "asset",
+      "title": "REFERENCE · boss-echo-0 · original boss candidate",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/season1-candidates-28/boss/boss-echo-0.png",
+      "position": {
+        "x": 1160,
+        "y": 5500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-fracture-0",
+      "type": "asset",
+      "title": "REFERENCE · boss-fracture-0 · original boss candidate",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/season1-candidates-28/boss/boss-fracture-0.png",
+      "position": {
+        "x": 1740,
+        "y": 5500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-isolation-0",
+      "type": "asset",
+      "title": "REFERENCE · boss-isolation-0 · original boss candidate",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/season1-candidates-28/boss/boss-isolation-0.png",
+      "position": {
+        "x": 2320,
+        "y": 5500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-labyrinth-0",
+      "type": "asset",
+      "title": "REFERENCE · boss-labyrinth-0 · original boss candidate",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/season1-candidates-28/boss/boss-labyrinth-0.png",
+      "position": {
+        "x": 2900,
+        "y": 5500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-memory-0",
+      "type": "asset",
+      "title": "REFERENCE · boss-memory-0 · original boss candidate",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/season1-candidates-28/boss/boss-memory-0.png",
+      "position": {
+        "x": 0,
+        "y": 5910
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-river-0",
+      "type": "asset",
+      "title": "REFERENCE · boss-river-0 · original boss candidate",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/season1-candidates-28/boss/boss-river-0.png",
+      "position": {
+        "x": 580,
+        "y": 5910
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-scarcity-0",
+      "type": "asset",
+      "title": "REFERENCE · boss-scarcity-0 · original boss candidate",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/season1-candidates-28/boss/boss-scarcity-0.png",
+      "position": {
+        "x": 1160,
+        "y": 5910
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-sentinel-0",
+      "type": "asset",
+      "title": "REFERENCE · boss-sentinel-0 · original boss candidate",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/season1-candidates-28/boss/boss-sentinel-0.png",
+      "position": {
+        "x": 1740,
+        "y": 5910
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-storm-0",
+      "type": "asset",
+      "title": "REFERENCE · boss-storm-0 · original boss candidate",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/season1-candidates-28/boss/boss-storm-0.png",
+      "position": {
+        "x": 2320,
+        "y": 5910
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-manifest",
+      "type": "file",
+      "title": "All eleven bosses · master variants and hashes",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/boss/manifest.json",
+      "position": {
+        "x": 2900,
+        "y": 5910
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-i1996",
+      "type": "file",
+      "title": "i1996 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/i1996/manifest.json",
+      "position": {
+        "x": 0,
+        "y": 6320
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-i1998",
+      "type": "file",
+      "title": "i1998 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/i1998/manifest.json",
+      "position": {
+        "x": 580,
+        "y": 6320
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m1",
+      "type": "file",
+      "title": "m1 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m1/manifest.json",
+      "position": {
+        "x": 1160,
+        "y": 6320
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m10",
+      "type": "file",
+      "title": "m10 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m10/manifest.json",
+      "position": {
+        "x": 1740,
+        "y": 6320
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m11",
+      "type": "file",
+      "title": "m11 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m11/manifest.json",
+      "position": {
+        "x": 2320,
+        "y": 6320
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m2",
+      "type": "file",
+      "title": "m2 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m2/manifest.json",
+      "position": {
+        "x": 2900,
+        "y": 6320
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m3",
+      "type": "file",
+      "title": "m3 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m3/manifest.json",
+      "position": {
+        "x": 0,
+        "y": 6730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m4",
+      "type": "file",
+      "title": "m4 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m4/manifest.json",
+      "position": {
+        "x": 580,
+        "y": 6730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m5",
+      "type": "file",
+      "title": "m5 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m5/manifest.json",
+      "position": {
+        "x": 1160,
+        "y": 6730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m6",
+      "type": "file",
+      "title": "m6 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m6/manifest.json",
+      "position": {
+        "x": 1740,
+        "y": 6730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m7",
+      "type": "file",
+      "title": "m7 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m7/manifest.json",
+      "position": {
+        "x": 2320,
+        "y": 6730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m8",
+      "type": "file",
+      "title": "m8 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m8/manifest.json",
+      "position": {
+        "x": 2900,
+        "y": 6730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m9",
+      "type": "file",
+      "title": "m9 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m9/manifest.json",
+      "position": {
+        "x": 0,
+        "y": 7140
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-sea",
+      "type": "file",
+      "title": "sea · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/sea/manifest.json",
+      "position": {
+        "x": 580,
+        "y": 7140
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-semantic-m1",
+      "type": "file",
+      "title": "M1 · 38 semantic component entries",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/semantic/m1.json",
+      "position": {
+        "x": 1160,
+        "y": 7140
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-7189cc64-222",
+      "type": "asset",
+      "title": "REFERENCE · HD-2D pilot · bougainvillea-planter · recovered source",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/hd2d-art-pilot/bougainvillea-planter.png",
+      "position": {
+        "x": 1740,
+        "y": 7140
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-f2d9016f-365",
+      "type": "asset",
+      "title": "REFERENCE · HD-2D pilot · caribbean-palm · recovered source",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/hd2d-art-pilot/caribbean-palm.png",
+      "position": {
+        "x": 2320,
+        "y": 7140
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-46ec5c75-865",
+      "type": "asset",
+      "title": "REFERENCE · HD-2D pilot · colonial-facade · recovered source",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/hd2d-art-pilot/colonial-facade.png",
+      "position": {
+        "x": 2900,
+        "y": 7140
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-ea13831d-8d7",
+      "type": "asset",
+      "title": "REFERENCE · HD-2D pilot · market-stall · recovered source",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/hd2d-art-pilot/market-stall.png",
+      "position": {
+        "x": 0,
+        "y": 7550
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-0f75b4f2-4aa",
+      "type": "asset",
+      "title": "REFERENCE · HD-2D pilot · stone-fountain · recovered source",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/hd2d-art-pilot/stone-fountain.png",
+      "position": {
+        "x": 580,
+        "y": 7550
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-39cdf7e1-e11",
+      "type": "asset",
+      "title": "REFERENCE · HD-2D pilot · terracotta-roof · recovered source",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
+      "path": "public/assets/hd2d-art-pilot/terracotta-roof.png",
+      "position": {
+        "x": 1160,
+        "y": 7550
+      }
+    }
+  ]
+}
