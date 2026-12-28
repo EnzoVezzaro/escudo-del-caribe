@@ -1,5 +1,5 @@
 import test from'node:test';import assert from'node:assert/strict';import{campaign as c}from'../content/campaign-do.js';import{validateCampaign,newGame,choose,eventChoice,pass,encode,decode,ending}from'../src/engine.js';
-test('campaign schema and full arc',()=>{assert.equal(validateCampaign(c),true);assert.equal(c.stages.length,6);assert.equal(c.final.choices.length,4)});
+test('campaign schema and full arc',()=>{assert.equal(validateCampaign(c),true);assert.equal(c.stages.length,11);assert.equal(c.final.choices.length,4)});
 test('two actions advance a round and trigger event at round two',()=>{let s=newGame(c);choose(c,s,'relief');assert.equal(s.ap,1);choose(c,s,'dialogue');choose(c,s,'audit');choose(c,s,'regional');assert.equal(s.turn,2);assert.ok(s.pending)});
 test('event resolves and applies consequences',()=>{let s=newGame(c);for(const id of ['relief','dialogue','audit','regional'])choose(c,s,id);let v=s.legitimacy;eventChoice(s,0);assert.equal(s.pending,null);assert.ok(s.legitimacy>v)});
 test('passing a round has a cost and advances time',()=>{let s=newGame(c),v=s.legitimacy;pass(c,s);assert.equal(s.turn,1);assert.equal(s.legitimacy,v-1)});
