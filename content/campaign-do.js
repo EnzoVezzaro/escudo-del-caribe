@@ -1,12 +1,12 @@
 export const campaign={
-id:"do-1965",country:"República Dominicana",period:"1965–1975 · campaña dramatizada; epílogo contemporáneo 2026",title:"La soberanía no se hereda",
+id:"do-1965",country:"República Dominicana",period:"1965–2026 · seis operaciones seleccionadas; cierre contemporáneo",title:"La soberanía no se hereda",
 stages:[
 ["1965","La crisis constitucional","Detén la espiral de violencia y abre una salida política legítima."],
 ["1966","La transición vigilada","La transición electoral no resuelve las fracturas ni las dependencias."],
 ["1968","Reconstruir sin entregar el futuro","La financiación puede acelerar obras y condicionar prioridades."],
 ["1970","La disputa por los recursos","Deuda, comercio y recursos estratégicos definen el margen de decisión."],
 ["1972","Una región dividida","La cooperación regional puede cambiar el equilibrio negociador."],
-["1975","El equilibrio que permanece","Las redes civiles sobreviven, pero las estructuras de poder conservan la iniciativa. El epílogo contemporáneo muestra la continuidad de esas dependencias."]
+["28–29 dic. 2026","La noche del Caribe y la cena del Escudo","Tras el ataque estadounidense reportado contra Cuba el 28 de diciembre, protege civiles y preserva pruebas. El 29 de diciembre, la temporada cierra con la reunión convocada por Trump en Mar-a-Lago."]
 ],
 regions:["Santo Domingo","Cibao","Región Sur","Este","Frontera"],
 factions:[
@@ -42,7 +42,7 @@ events:[
 ["disinfo","Rumores y campaña de miedo","Mensajes anónimos amenazan el diálogo.",[["Verificación y diálogo comunitario",{legitimacy:3,stability:2,lives:1}],["Restringir información",{stability:3,legitimacy:-5,sovereignty:-1}]]],
 ["youth","La juventud exige futuro","Estudiantes piden educación, empleo y participación.",[["Consejo juvenil y becas",{jobs:3,legitimacy:3,budget:-2}],["Aplazar la demanda",{stability:1,legitimacy:-3,jobs:-2}]]]
 ],
-final:{id:"final-alignment",title:"El equilibrio que no se rompe",text:"Las redes disidentes han documentado abusos, protegido comunidades y mantenido canales de solidaridad. Pero los gobiernos conservan el control institucional y estrechan su cooperación de seguridad con Washington. Tu última decisión no cambia quién gobierna la región: define qué logras preservar antes de que cierre la temporada.",choices:[
+final:{id:"final-alignment",title:"El cierre que no se puede reescribir",text:"Las redes disidentes han documentado abusos, protegido comunidades y mantenido canales de solidaridad. Pero los gobiernos conservan el control institucional y estrechan su cooperación de seguridad con Washington. Tu última decisión no cambia quién gobierna la región: define qué logras preservar antes de que cierre la temporada.",choices:[
 ["Auditoría pública y protección de recursos",{sovereignty:7,dependency:-8,economy:2,budget:-2,stability:-2}],
 ["Red regional de observación y solidaridad",{regional:9,sovereignty:5,dependency:-5,budget:-2}],
 ["Mandato democrático y archivo público",{legitimacy:8,sovereignty:3,stability:-1,lives:2,budget:-1}],
