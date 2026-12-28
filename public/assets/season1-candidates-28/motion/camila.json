@@ -1,0 +1,343 @@
+{
+  "schema": "omg-sprite-atlas.v1",
+  "character": "camila",
+  "reference": "public/assets/season1-candidates-28/cast/camila.png",
+  "atlas": {
+    "width": 656,
+    "height": 1148,
+    "padding": 2,
+    "cellWidth": 160,
+    "cellHeight": 160,
+    "root": {
+      "x": 80,
+      "y": 150
+    },
+    "rgba": true,
+    "filter": "nearest"
+  },
+  "clips": [
+    {
+      "id": "idle-down-right",
+      "action": "idle",
+      "direction": "down-right",
+      "loop": true,
+      "fps": 4,
+      "frames": [
+        {
+          "x": 2,
+          "y": 2,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            75,
+            12,
+            179,
+            246
+          ],
+          "durationMs": 250.0
+        },
+        {
+          "x": 166,
+          "y": 2,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            305,
+            12,
+            410,
+            246
+          ],
+          "durationMs": 250.0
+        }
+      ]
+    },
+    {
+      "id": "walk-down-right",
+      "action": "walk",
+      "direction": "down-right",
+      "loop": true,
+      "fps": 9,
+      "frames": [
+        {
+          "x": 2,
+          "y": 166,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            50,
+            266,
+            170,
+            493
+          ],
+          "durationMs": 111.11111111111111
+        },
+        {
+          "x": 166,
+          "y": 166,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            287,
+            265,
+            412,
+            495
+          ],
+          "durationMs": 111.11111111111111
+        },
+        {
+          "x": 330,
+          "y": 166,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            531,
+            266,
+            643,
+            496
+          ],
+          "durationMs": 111.11111111111111
+        },
+        {
+          "x": 494,
+          "y": 166,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            779,
+            264,
+            878,
+            496
+          ],
+          "durationMs": 111.11111111111111
+        }
+      ]
+    },
+    {
+      "id": "run-down-right",
+      "action": "run",
+      "direction": "down-right",
+      "loop": true,
+      "fps": 13,
+      "frames": [
+        {
+          "x": 2,
+          "y": 330,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            39,
+            526,
+            176,
+            739
+          ],
+          "durationMs": 76.92307692307692
+        },
+        {
+          "x": 166,
+          "y": 330,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            273,
+            524,
+            411,
+            733
+          ],
+          "durationMs": 76.92307692307692
+        },
+        {
+          "x": 330,
+          "y": 330,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            507,
+            523,
+            646,
+            742
+          ],
+          "durationMs": 76.92307692307692
+        },
+        {
+          "x": 494,
+          "y": 330,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            751,
+            525,
+            889,
+            743
+          ],
+          "durationMs": 76.92307692307692
+        }
+      ]
+    },
+    {
+      "id": "dodge-down-right",
+      "action": "dodge",
+      "direction": "down-right",
+      "loop": false,
+      "fps": 12,
+      "frames": [
+        {
+          "x": 2,
+          "y": 494,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            42,
+            766,
+            182,
+            955
+          ],
+          "durationMs": 83.33333333333333
+        },
+        {
+          "x": 166,
+          "y": 494,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            248,
+            778,
+            439,
+            957
+          ],
+          "durationMs": 83.33333333333333
+        }
+      ]
+    },
+    {
+      "id": "attack-down-right",
+      "action": "attack",
+      "direction": "down-right",
+      "loop": false,
+      "fps": 12,
+      "frames": [
+        {
+          "x": 2,
+          "y": 658,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            54,
+            991,
+            170,
+            1185
+          ],
+          "durationMs": 83.33333333333333
+        },
+        {
+          "x": 166,
+          "y": 658,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            273,
+            989,
+            433,
+            1188
+          ],
+          "durationMs": 83.33333333333333
+        },
+        {
+          "x": 330,
+          "y": 658,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            535,
+            986,
+            642,
+            1187
+          ],
+          "durationMs": 83.33333333333333
+        }
+      ]
+    },
+    {
+      "id": "hurt-down-right",
+      "action": "hurt",
+      "direction": "down-right",
+      "loop": false,
+      "fps": 9,
+      "frames": [
+        {
+          "x": 2,
+          "y": 822,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            49,
+            1213,
+            181,
+            1416
+          ],
+          "durationMs": 111.11111111111111
+        },
+        {
+          "x": 166,
+          "y": 822,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            271,
+            1222,
+            401,
+            1415
+          ],
+          "durationMs": 111.11111111111111
+        }
+      ]
+    },
+    {
+      "id": "interact-down-right",
+      "action": "interact",
+      "direction": "down-right",
+      "loop": false,
+      "fps": 6,
+      "frames": [
+        {
+          "x": 2,
+          "y": 986,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            41,
+            1448,
+            166,
+            1647
+          ],
+          "durationMs": 166.66666666666666
+        },
+        {
+          "x": 166,
+          "y": 986,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            261,
+            1491,
+            406,
+            1647
+          ],
+          "durationMs": 166.66666666666666
+        }
+      ]
+    }
+  ],
+  "qa": {
+    "status": "candidate-review",
+    "checks": "19 distinct sprites extracted; shape and alpha cleaned; fixed foot anchor; one direction only; actual gameplay pending"
+  },
+  "note": "Original generated asset, no synthetic or cloned frames, no 8-direction claim",
+  "provider": {
+    "provider": "chatgpt-imagegen",
+    "notCodex": true
+  },
+  "source": "/Users/mac/generated_images/exec-ed61e3d9-f186-4a90-b203-94f300dfa416.png",
+  "sourceHash": "3c98445e8fe721e0715e295117544dff16893fd2f1afd69174bf7bab196fabee",
+  "image": "camila.png",
+  "sha256": "eff35a584596ff2123902bb39e7c18182987a7a7ca3d3e5e7e87e0396bcc7a3d"
+}

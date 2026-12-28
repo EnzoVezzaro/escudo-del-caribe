@@ -1,0 +1,343 @@
+{
+  "schema": "omg-sprite-atlas.v1",
+  "character": "beatriz",
+  "reference": "public/assets/season1-candidates-28/cast/beatriz.png",
+  "atlas": {
+    "width": 656,
+    "height": 1148,
+    "padding": 2,
+    "cellWidth": 160,
+    "cellHeight": 160,
+    "root": {
+      "x": 80,
+      "y": 150
+    },
+    "rgba": true,
+    "filter": "nearest"
+  },
+  "clips": [
+    {
+      "id": "idle-down-right",
+      "action": "idle",
+      "direction": "down-right",
+      "loop": true,
+      "fps": 4,
+      "frames": [
+        {
+          "x": 2,
+          "y": 2,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            87,
+            11,
+            164,
+            240
+          ],
+          "durationMs": 250.0
+        },
+        {
+          "x": 166,
+          "y": 2,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            322,
+            11,
+            401,
+            240
+          ],
+          "durationMs": 250.0
+        }
+      ]
+    },
+    {
+      "id": "walk-down-right",
+      "action": "walk",
+      "direction": "down-right",
+      "loop": true,
+      "fps": 9,
+      "frames": [
+        {
+          "x": 2,
+          "y": 166,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            67,
+            264,
+            164,
+            484
+          ],
+          "durationMs": 111.11111111111111
+        },
+        {
+          "x": 166,
+          "y": 166,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            309,
+            263,
+            400,
+            484
+          ],
+          "durationMs": 111.11111111111111
+        },
+        {
+          "x": 330,
+          "y": 166,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            551,
+            262,
+            638,
+            484
+          ],
+          "durationMs": 111.11111111111111
+        },
+        {
+          "x": 494,
+          "y": 166,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            792,
+            262,
+            870,
+            484
+          ],
+          "durationMs": 111.11111111111111
+        }
+      ]
+    },
+    {
+      "id": "run-down-right",
+      "action": "run",
+      "direction": "down-right",
+      "loop": true,
+      "fps": 13,
+      "frames": [
+        {
+          "x": 2,
+          "y": 330,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            48,
+            511,
+            164,
+            718
+          ],
+          "durationMs": 76.92307692307692
+        },
+        {
+          "x": 166,
+          "y": 330,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            267,
+            511,
+            401,
+            706
+          ],
+          "durationMs": 76.92307692307692
+        },
+        {
+          "x": 330,
+          "y": 330,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            532,
+            511,
+            638,
+            720
+          ],
+          "durationMs": 76.92307692307692
+        },
+        {
+          "x": 494,
+          "y": 330,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            739,
+            511,
+            877,
+            704
+          ],
+          "durationMs": 76.92307692307692
+        }
+      ]
+    },
+    {
+      "id": "dodge-down-right",
+      "action": "dodge",
+      "direction": "down-right",
+      "loop": false,
+      "fps": 12,
+      "frames": [
+        {
+          "x": 2,
+          "y": 494,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            49,
+            748,
+            176,
+            936
+          ],
+          "durationMs": 83.33333333333333
+        },
+        {
+          "x": 166,
+          "y": 494,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            262,
+            755,
+            444,
+            934
+          ],
+          "durationMs": 83.33333333333333
+        }
+      ]
+    },
+    {
+      "id": "attack-down-right",
+      "action": "attack",
+      "direction": "down-right",
+      "loop": false,
+      "fps": 12,
+      "frames": [
+        {
+          "x": 2,
+          "y": 658,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            66,
+            970,
+            154,
+            1181
+          ],
+          "durationMs": 83.33333333333333
+        },
+        {
+          "x": 166,
+          "y": 658,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            279,
+            970,
+            435,
+            1177
+          ],
+          "durationMs": 83.33333333333333
+        },
+        {
+          "x": 330,
+          "y": 658,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            530,
+            970,
+            632,
+            1176
+          ],
+          "durationMs": 83.33333333333333
+        }
+      ]
+    },
+    {
+      "id": "hurt-down-right",
+      "action": "hurt",
+      "direction": "down-right",
+      "loop": false,
+      "fps": 9,
+      "frames": [
+        {
+          "x": 2,
+          "y": 822,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            64,
+            1212,
+            164,
+            1415
+          ],
+          "durationMs": 111.11111111111111
+        },
+        {
+          "x": 166,
+          "y": 822,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            292,
+            1224,
+            393,
+            1415
+          ],
+          "durationMs": 111.11111111111111
+        }
+      ]
+    },
+    {
+      "id": "interact-down-right",
+      "action": "interact",
+      "direction": "down-right",
+      "loop": false,
+      "fps": 6,
+      "frames": [
+        {
+          "x": 2,
+          "y": 986,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            62,
+            1459,
+            162,
+            1648
+          ],
+          "durationMs": 166.66666666666666
+        },
+        {
+          "x": 166,
+          "y": 986,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            292,
+            1492,
+            406,
+            1646
+          ],
+          "durationMs": 166.66666666666666
+        }
+      ]
+    }
+  ],
+  "qa": {
+    "status": "candidate-review",
+    "checks": "19 distinct sprites extracted; shape and alpha cleaned; fixed foot anchor; one direction only; actual gameplay pending"
+  },
+  "note": "Original generated asset, no synthetic or cloned frames, no 8-direction claim",
+  "provider": {
+    "provider": "chatgpt-imagegen",
+    "notCodex": true
+  },
+  "source": "/Users/mac/generated_images/exec-03c4914b-9da1-47c1-9535-9294428a13dd.png",
+  "sourceHash": "02fae659a92da052ca4c26796d6af46f7f5e2378184c0b05c95695ce354622a2",
+  "image": "beatriz.png",
+  "sha256": "70c7d61ba12218b3ead117f44613d733424d92f57c62204d0b838d9491720876"
+}

@@ -1,0 +1,641 @@
+{
+  "schema_version": 1,
+  "status": "new candidate originals; user review before production use",
+  "model": "harryfrz/pixy step8000 ONNX FP32, MIT",
+  "model_card": "https://huggingface.co/harryfrz/pixy",
+  "model_file_sha256": {
+    "text_fp32.onnx": "a9cb8daf62afd1faa01d5fbfea4558c9c72e4bb0080be0d70f4d57ffb89b8f43",
+    "sprite_fp32.onnx": "615500a4b5a41f5876d7f95f334f8f0b12bb7860a48bf07d971649fafff5ae8d",
+    "clip-tokenizer.json": "b556ac8c99757ffb677208af34bc8c6721572114111a6e0aaf5fa69ff0b8d842",
+    "config.json": "0e52ab7d3494b935cb2324e6f48a496803d36752cb086b8cb7c9b9c5f349b3a4"
+  },
+  "model_weights_and_code_license": "MIT; upstream Harry Frz. Bundled OpenAI CLIP is MIT.",
+  "training_provenance_caveat": "Model card states CC0 training dataset generated with Krea 2 and notes upstream Krea terms; review commercial use before release.",
+  "input": "text-only; no images or copyrighted character assets; 14 new samples",
+  "originals_dimensions": [
+    16,
+    16
+  ],
+  "atlas": {
+    "file": "escudo-pixy-atlas.png",
+    "size": [
+      72,
+      36
+    ],
+    "cell_size": [
+      18,
+      18
+    ],
+    "gutter_px": 1,
+    "color_mode": "RGBA8888",
+    "sampling": "nearest",
+    "sha256": "0c3d31723e237065dfe22223a0ee1a347d3608bf98ea9fa9577b0e16c622e3a0",
+    "all_rects_pixel_exact": true,
+    "gutters_transparent": true
+  },
+  "palette": [
+    "#111927",
+    "#192b40",
+    "#243c53",
+    "#34566d",
+    "#507082",
+    "#77919b",
+    "#9cabb1",
+    "#cdd5cf",
+    "#e9e2cb",
+    "#f8ebcf",
+    "#fff6df",
+    "#402a27",
+    "#63412d",
+    "#825332",
+    "#a96e3c",
+    "#ca944f",
+    "#e4b767",
+    "#f6da8c",
+    "#885c35",
+    "#a47b41",
+    "#bda86e",
+    "#cfc49a",
+    "#263b32",
+    "#39594b",
+    "#54796a",
+    "#7f9b78",
+    "#5a3037",
+    "#8a4141",
+    "#b95b4c",
+    "#d88168",
+    "#e3a68b",
+    "#f1c9a8"
+  ],
+  "benchmark": {
+    "count": 14,
+    "cpu_threads": 3,
+    "median_sample_seconds": 5.228,
+    "total_sample_seconds": 72.989,
+    "min_sample_seconds": 4.794,
+    "max_sample_seconds": 5.493,
+    "load_seconds": 2.9663333220014465,
+    "peak_rss_mib": 651.1484375,
+    "timing_scope": "Sampling plus saving per image; text encoding separately per pair; no Mac/desktop inference."
+  },
+  "selected": [
+    {
+      "id": "lantern",
+      "file": "selected/lantern.png",
+      "atlas_rect_xywh": [
+        1,
+        1,
+        16,
+        16
+      ],
+      "raw": {
+        "key": "lantern",
+        "prompt": "antique brass oil lantern with glowing amber glass",
+        "seed": 282601,
+        "file": "raw/lantern-2.png",
+        "seconds": 5.248,
+        "foreground": 139,
+        "transparent": 117,
+        "colors": 12,
+        "sha256": "5a148857f44b9832a96791363d47aec85d6b824b42f2bd03017871200f6be988"
+      },
+      "visual_note": "warm central flame and clear handle silhouette",
+      "validation": {
+        "opaque_pixels": 139,
+        "transparent_pixels": 117,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          139
+        ],
+        "opaque_bbox": [
+          2,
+          0,
+          14,
+          16
+        ],
+        "touches_frame_edge": true
+      }
+    },
+    {
+      "id": "anchor",
+      "file": "selected/anchor.png",
+      "atlas_rect_xywh": [
+        19,
+        1,
+        16,
+        16
+      ],
+      "raw": {
+        "key": "anchor",
+        "prompt": "old iron ship anchor nautical emblem",
+        "seed": 282602,
+        "file": "raw/anchor-1.png",
+        "seconds": 4.794,
+        "foreground": 136,
+        "transparent": 120,
+        "colors": 15,
+        "sha256": "7849a5c535222dc374eb363a8f862e44a0e3e8d909782d8d0df21bd48f7a12a2"
+      },
+      "visual_note": "clear flukes with navy and brass accent",
+      "validation": {
+        "opaque_pixels": 136,
+        "transparent_pixels": 120,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          136
+        ],
+        "opaque_bbox": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "touches_frame_edge": true
+      }
+    },
+    {
+      "id": "ledger",
+      "file": "selected/ledger.png",
+      "atlas_rect_xywh": [
+        37,
+        1,
+        16,
+        16
+      ],
+      "raw": {
+        "key": "ledger",
+        "prompt": "closed antique brown leather ledger with gold corners",
+        "seed": 282605,
+        "file": "raw/ledger-2.png",
+        "seconds": 5.493,
+        "foreground": 202,
+        "transparent": 54,
+        "colors": 18,
+        "sha256": "1023025d0dc9b27cb38c5010e1374c87492295473168c3c69bda5ee2cdd18548"
+      },
+      "visual_note": "clean closed book and clasp, no text claim",
+      "validation": {
+        "opaque_pixels": 202,
+        "transparent_pixels": 54,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          202
+        ],
+        "opaque_bbox": [
+          1,
+          0,
+          15,
+          16
+        ],
+        "touches_frame_edge": true
+      }
+    },
+    {
+      "id": "heart",
+      "file": "selected/heart.png",
+      "atlas_rect_xywh": [
+        55,
+        1,
+        16,
+        16
+      ],
+      "raw": {
+        "key": "heart",
+        "prompt": "deep red heart gold outline icon",
+        "seed": 282607,
+        "file": "raw/heart-2.png",
+        "seconds": 5.406,
+        "foreground": 168,
+        "transparent": 88,
+        "colors": 8,
+        "sha256": "f4925f22534d738a04040c38d27d1464145ca25607119c6d14efceffb0c84573"
+      },
+      "visual_note": "recognizable deep red heart and soft highlight",
+      "validation": {
+        "opaque_pixels": 168,
+        "transparent_pixels": 88,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          168
+        ],
+        "opaque_bbox": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "touches_frame_edge": true
+      }
+    },
+    {
+      "id": "compass",
+      "file": "selected/compass.png",
+      "atlas_rect_xywh": [
+        1,
+        19,
+        16,
+        16
+      ],
+      "raw": {
+        "key": "compass",
+        "prompt": "round antique gold nautical pocket compass",
+        "seed": 282608,
+        "file": "raw/compass-1.png",
+        "seconds": 5.188,
+        "foreground": 180,
+        "transparent": 76,
+        "colors": 14,
+        "sha256": "a9791a420fdfc605eb899001fbd4631c1b213833288ab3c3f81e132314205457"
+      },
+      "visual_note": "clear directional dark needle, brass and cool face",
+      "validation": {
+        "opaque_pixels": 180,
+        "transparent_pixels": 76,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          180
+        ],
+        "opaque_bbox": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "touches_frame_edge": true
+      }
+    },
+    {
+      "id": "crate",
+      "file": "selected/crate.png",
+      "atlas_rect_xywh": [
+        19,
+        19,
+        16,
+        16
+      ],
+      "raw": {
+        "key": "crate",
+        "prompt": "small wooden cargo supply crate with iron bands",
+        "seed": 282610,
+        "file": "raw/crate-1.png",
+        "seconds": 5.162,
+        "foreground": 167,
+        "transparent": 89,
+        "colors": 13,
+        "sha256": "03510e91aca2b22c5d0aa95656eaf6a1e38c6fdc2a2be62ca40e6f856577ef0a"
+      },
+      "visual_note": "cargo container; may also read as a barrel, candidate not finalized",
+      "validation": {
+        "opaque_pixels": 167,
+        "transparent_pixels": 89,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          167
+        ],
+        "opaque_bbox": [
+          1,
+          1,
+          15,
+          16
+        ],
+        "touches_frame_edge": true
+      }
+    },
+    {
+      "id": "coin",
+      "file": "selected/coin.png",
+      "atlas_rect_xywh": [
+        37,
+        19,
+        16,
+        16
+      ],
+      "raw": {
+        "key": "coin",
+        "prompt": "single round golden antique coin",
+        "seed": 282613,
+        "file": "raw/coin-2.png",
+        "seconds": 5.209,
+        "foreground": 194,
+        "transparent": 62,
+        "colors": 14,
+        "sha256": "ac133251b13f47a7987e32f4ade54b450d1a013da7db97b9f0ebd5be966952fd"
+      },
+      "visual_note": "round gold disc, neutral markings",
+      "validation": {
+        "opaque_pixels": 194,
+        "transparent_pixels": 62,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          194
+        ],
+        "opaque_bbox": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "touches_frame_edge": true
+      }
+    }
+  ],
+  "all_candidates": {
+    "validations": {
+      "raw/lantern-1.png": {
+        "opaque_pixels": 126,
+        "transparent_pixels": 130,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          126
+        ],
+        "opaque_bbox": [
+          2,
+          0,
+          12,
+          16
+        ],
+        "touches_frame_edge": true
+      },
+      "raw/lantern-2.png": {
+        "opaque_pixels": 139,
+        "transparent_pixels": 117,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          139
+        ],
+        "opaque_bbox": [
+          2,
+          0,
+          14,
+          16
+        ],
+        "touches_frame_edge": true
+      },
+      "raw/anchor-1.png": {
+        "opaque_pixels": 136,
+        "transparent_pixels": 120,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          136
+        ],
+        "opaque_bbox": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "touches_frame_edge": true
+      },
+      "raw/anchor-2.png": {
+        "opaque_pixels": 132,
+        "transparent_pixels": 124,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          132
+        ],
+        "opaque_bbox": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "touches_frame_edge": true
+      },
+      "raw/ledger-1.png": {
+        "opaque_pixels": 202,
+        "transparent_pixels": 54,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          202
+        ],
+        "opaque_bbox": [
+          1,
+          0,
+          15,
+          16
+        ],
+        "touches_frame_edge": true
+      },
+      "raw/ledger-2.png": {
+        "opaque_pixels": 202,
+        "transparent_pixels": 54,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          202
+        ],
+        "opaque_bbox": [
+          1,
+          0,
+          15,
+          16
+        ],
+        "touches_frame_edge": true
+      },
+      "raw/heart-1.png": {
+        "opaque_pixels": 168,
+        "transparent_pixels": 88,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          168
+        ],
+        "opaque_bbox": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "touches_frame_edge": true
+      },
+      "raw/heart-2.png": {
+        "opaque_pixels": 168,
+        "transparent_pixels": 88,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          168
+        ],
+        "opaque_bbox": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "touches_frame_edge": true
+      },
+      "raw/compass-1.png": {
+        "opaque_pixels": 180,
+        "transparent_pixels": 76,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          180
+        ],
+        "opaque_bbox": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "touches_frame_edge": true
+      },
+      "raw/compass-2.png": {
+        "opaque_pixels": 180,
+        "transparent_pixels": 76,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          180
+        ],
+        "opaque_bbox": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "touches_frame_edge": true
+      },
+      "raw/crate-1.png": {
+        "opaque_pixels": 167,
+        "transparent_pixels": 89,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          167
+        ],
+        "opaque_bbox": [
+          1,
+          1,
+          15,
+          16
+        ],
+        "touches_frame_edge": true
+      },
+      "raw/crate-2.png": {
+        "opaque_pixels": 185,
+        "transparent_pixels": 71,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          185
+        ],
+        "opaque_bbox": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "touches_frame_edge": true
+      },
+      "raw/coin-1.png": {
+        "opaque_pixels": 192,
+        "transparent_pixels": 64,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          192
+        ],
+        "opaque_bbox": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "touches_frame_edge": true
+      },
+      "raw/coin-2.png": {
+        "opaque_pixels": 194,
+        "transparent_pixels": 62,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "all_rgb_in_palette": true,
+        "connected_components_8_neighbour": [
+          194
+        ],
+        "opaque_bbox": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "touches_frame_edge": true
+      }
+    },
+    "receipt": "receipt.json"
+  }
+}

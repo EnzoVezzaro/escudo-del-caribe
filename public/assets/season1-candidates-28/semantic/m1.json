@@ -1,0 +1,159 @@
+{
+  "level": "m1",
+  "styleReference": "docs/production-reference/01-city-exploration.jpg",
+  "coordinateContract": "actual 3d footprints + anchored visual art; no full scene background",
+  "roles": {
+    "church-belltower": {
+      "path": "levels/m1/001.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "church-facade": {
+      "path": "levels/m1/002.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "balcony-flowers": {
+      "path": "levels/m1/003.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "archway-double": {
+      "path": "levels/m1/011.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "colonial-row": {
+      "path": "levels/m1/012.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "roof-tiles": {
+      "path": "levels/m1/013.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "balconied-house": {
+      "path": "levels/m1/014.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "shop-house": {
+      "path": "levels/m1/015.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "market-awning": {
+      "path": "levels/m1/018.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "street-lamp-double": {
+      "path": "levels/m1/019.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "street-lamp": {
+      "path": "levels/m1/020.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "vintage-car": {
+      "path": "levels/m1/022.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "fountain": {
+      "path": "levels/m1/023.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "fruit-cart": {
+      "path": "levels/m1/024.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "rope": {
+      "path": "levels/m1/025.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "sack": {
+      "path": "levels/m1/026.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "crate-large": {
+      "path": "levels/m1/027.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "crate-small": {
+      "path": "levels/m1/028.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "bollards": {
+      "path": "levels/m1/031.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "bench": {
+      "path": "levels/m1/033.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "pot": {
+      "path": "levels/m1/034.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "fruit-baskets": {
+      "path": "levels/m1/035.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "wooden-boat": {
+      "path": "levels/m1/036.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "stone-bench": {
+      "path": "levels/m1/038.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "staircase": {
+      "path": "levels/m1/040.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "plaza-paving": {
+      "path": "levels/m1/042.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "stone-curb": {
+      "path": "levels/m1/043.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "warm-paving": {
+      "path": "levels/m1/044.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "dark-paving": {
+      "path": "levels/m1/045.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "port-wall": {
+      "path": "levels/m1/048.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "pier": {
+      "path": "levels/m1/049.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "palm-pair": {
+      "path": "levels/m1/054.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "flower-tree": {
+      "path": "levels/m1/056.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "planters": {
+      "path": "levels/m1/057.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "banana-leaves": {
+      "path": "levels/m1/058.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "bougainvillea": {
+      "path": "levels/m1/059.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "red-bush": {
+      "path": "levels/m1/060.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    },
+    "yellow-bush": {
+      "path": "levels/m1/061.png",
+      "status": "visual candidate reviewed on contact sheet; exact scene QA pending"
+    }
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "schema": "omg-sprite-atlas.v1",
+  "character": "lora1943",
+  "reference": "public/assets/season1-candidates-28/cast/lora1943.png",
+  "atlas": {
+    "width": 656,
+    "height": 1148,
+    "padding": 2,
+    "cellWidth": 160,
+    "cellHeight": 160,
+    "root": {
+      "x": 80,
+      "y": 150
+    },
+    "rgba": true,
+    "filter": "nearest"
+  },
+  "clips": [
+    {
+      "id": "idle-down-right",
+      "action": "idle",
+      "direction": "down-right",
+      "loop": true,
+      "fps": 4,
+      "frames": [
+        {
+          "x": 2,
+          "y": 2,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            86,
+            18,
+            176,
+            249
+          ],
+          "durationMs": 250.0
+        },
+        {
+          "x": 166,
+          "y": 2,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            315,
+            19,
+            404,
+            247
+          ],
+          "durationMs": 250.0
+        }
+      ]
+    },
+    {
+      "id": "walk-down-right",
+      "action": "walk",
+      "direction": "down-right",
+      "loop": true,
+      "fps": 9,
+      "frames": [
+        {
+          "x": 2,
+          "y": 166,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            77,
+            269,
+            177,
+            491
+          ],
+          "durationMs": 111.11111111111111
+        },
+        {
+          "x": 166,
+          "y": 166,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            311,
+            270,
+            411,
+            489
+          ],
+          "durationMs": 111.11111111111111
+        },
+        {
+          "x": 330,
+          "y": 166,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            553,
+            271,
+            619,
+            491
+          ],
+          "durationMs": 111.11111111111111
+        },
+        {
+          "x": 494,
+          "y": 166,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            768,
+            272,
+            881,
+            488
+          ],
+          "durationMs": 111.11111111111111
+        }
+      ]
+    },
+    {
+      "id": "run-down-right",
+      "action": "run",
+      "direction": "down-right",
+      "loop": true,
+      "fps": 13,
+      "frames": [
+        {
+          "x": 2,
+          "y": 330,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            57,
+            522,
+            183,
+            723
+          ],
+          "durationMs": 76.92307692307692
+        },
+        {
+          "x": 166,
+          "y": 330,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            264,
+            524,
+            411,
+            715
+          ],
+          "durationMs": 76.92307692307692
+        },
+        {
+          "x": 330,
+          "y": 330,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            529,
+            523,
+            637,
+            725
+          ],
+          "durationMs": 76.92307692307692
+        },
+        {
+          "x": 494,
+          "y": 330,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            732,
+            527,
+            891,
+            732
+          ],
+          "durationMs": 76.92307692307692
+        }
+      ]
+    },
+    {
+      "id": "dodge-down-right",
+      "action": "dodge",
+      "direction": "down-right",
+      "loop": false,
+      "fps": 12,
+      "frames": [
+        {
+          "x": 2,
+          "y": 494,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            56,
+            761,
+            189,
+            941
+          ],
+          "durationMs": 83.33333333333333
+        },
+        {
+          "x": 166,
+          "y": 494,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            261,
+            762,
+            452,
+            941
+          ],
+          "durationMs": 83.33333333333333
+        }
+      ]
+    },
+    {
+      "id": "attack-down-right",
+      "action": "attack",
+      "direction": "down-right",
+      "loop": false,
+      "fps": 12,
+      "frames": [
+        {
+          "x": 2,
+          "y": 658,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            58,
+            970,
+            168,
+            1172
+          ],
+          "durationMs": 83.33333333333333
+        },
+        {
+          "x": 166,
+          "y": 658,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            267,
+            971,
+            448,
+            1171
+          ],
+          "durationMs": 83.33333333333333
+        },
+        {
+          "x": 330,
+          "y": 658,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            525,
+            968,
+            641,
+            1173
+          ],
+          "durationMs": 83.33333333333333
+        }
+      ]
+    },
+    {
+      "id": "hurt-down-right",
+      "action": "hurt",
+      "direction": "down-right",
+      "loop": false,
+      "fps": 9,
+      "frames": [
+        {
+          "x": 2,
+          "y": 822,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            62,
+            1198,
+            181,
+            1408
+          ],
+          "durationMs": 111.11111111111111
+        },
+        {
+          "x": 166,
+          "y": 822,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            295,
+            1222,
+            412,
+            1407
+          ],
+          "durationMs": 111.11111111111111
+        }
+      ]
+    },
+    {
+      "id": "interact-down-right",
+      "action": "interact",
+      "direction": "down-right",
+      "loop": false,
+      "fps": 6,
+      "frames": [
+        {
+          "x": 2,
+          "y": 986,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            59,
+            1448,
+            177,
+            1649
+          ],
+          "durationMs": 166.66666666666666
+        },
+        {
+          "x": 166,
+          "y": 986,
+          "w": 160,
+          "h": 160,
+          "sourceBox": [
+            290,
+            1494,
+            411,
+            1642
+          ],
+          "durationMs": 166.66666666666666
+        }
+      ]
+    }
+  ],
+  "qa": {
+    "status": "candidate-review",
+    "checks": "19 distinct sprites extracted; shape and alpha cleaned; fixed foot anchor; one direction only; actual gameplay pending"
+  },
+  "note": "Original generated asset, no synthetic or cloned frames, no 8-direction claim",
+  "provider": {
+    "provider": "chatgpt-imagegen",
+    "notCodex": true
+  },
+  "source": "/Users/mac/generated_images/exec-849eca78-b178-4299-a443-a897b52432f1.png",
+  "sourceHash": "3ed803be51bbddfbc1daa2d0f3af0bd092a33c6ff1240f1870c057d28285cd5e",
+  "image": "lora1943.png",
+  "sha256": "8214d445cd6759a62249f89d3162e569c8ef7657780d54709752a6e1c1d8c9ba"
+}

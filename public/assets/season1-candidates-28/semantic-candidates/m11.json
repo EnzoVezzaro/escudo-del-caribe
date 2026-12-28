@@ -1,0 +1,528 @@
+{
+ "level": "m11",
+ "status": "candidates-classified-by-metadata · asignar roles sólo tras revisión visual de Dot",
+ "rule": "ningún rol semántico se asigna aquí; shape/family/hint son heurísticas de geometría del manifiesto, no etiquetas visuales",
+ "sourceTitle": "PRODUCIR · 2026 · Caribe",
+ "sourcePrompt": "Original HD-2D modular environment asset design sheet for an adventure game, Caribe 2026: archivo, centro civil y plaza contemporánea. Isolated architectural facade modules, props, roads, vegetation and terrain elevations, not a screenshot or static background. Painted rich material, coherent human scale, warm light, period-appropriate detail, use as source for navigable 3D scene, no text. Gameplay mood: conclusión documental y protección civil ficticia. Historical context documented separately; fictional gameplay, never recreate a real-world attack.",
+ "contactSheet": "review/m11-contact.jpg",
+ "legend": {
+  "shape": "vertical<0.8 · block 0.8-1.6 · wide 1.6-2.5 · strip>=2.5 (aspecto w/h)",
+  "family": "large h>=180px · medium 110-179 · small <110",
+  "hint": "misma familia geométrica que roles m1 verificados (paving 042/044/045 · farolas 019/020 · fachadas)"
+ },
+ "counts": {
+  "block": 16,
+  "vertical": 6,
+  "strip": 5,
+  "wide": 12
+ },
+ "items": [
+  {
+   "path": "levels/m11/004.png",
+   "id": "m11-004",
+   "size": [
+    155,
+    180
+   ],
+   "aspect": 0.86,
+   "shape": "block",
+   "family": "large",
+   "hint": "facade-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/005.png",
+   "id": "m11-005",
+   "size": [
+    103,
+    161
+   ],
+   "aspect": 0.64,
+   "shape": "vertical",
+   "family": "medium",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/006.png",
+   "id": "m11-006",
+   "size": [
+    91,
+    141
+   ],
+   "aspect": 0.65,
+   "shape": "vertical",
+   "family": "medium",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/007.png",
+   "id": "m11-007",
+   "size": [
+    88,
+    140
+   ],
+   "aspect": 0.63,
+   "shape": "vertical",
+   "family": "medium",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/008.png",
+   "id": "m11-008",
+   "size": [
+    312,
+    125
+   ],
+   "aspect": 2.5,
+   "shape": "strip",
+   "family": "medium",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/009.png",
+   "id": "m11-009",
+   "size": [
+    323,
+    117
+   ],
+   "aspect": 2.76,
+   "shape": "strip",
+   "family": "medium",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/010.png",
+   "id": "m11-010",
+   "size": [
+    307,
+    113
+   ],
+   "aspect": 2.72,
+   "shape": "strip",
+   "family": "medium",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/011.png",
+   "id": "m11-011",
+   "size": [
+    293,
+    117
+   ],
+   "aspect": 2.5,
+   "shape": "strip",
+   "family": "medium",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/012.png",
+   "id": "m11-012",
+   "size": [
+    302,
+    113
+   ],
+   "aspect": 2.67,
+   "shape": "strip",
+   "family": "medium",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/013.png",
+   "id": "m11-013",
+   "size": [
+    196,
+    97
+   ],
+   "aspect": 2.02,
+   "shape": "wide",
+   "family": "small",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/014.png",
+   "id": "m11-014",
+   "size": [
+    181,
+    84
+   ],
+   "aspect": 2.15,
+   "shape": "wide",
+   "family": "small",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/015.png",
+   "id": "m11-015",
+   "size": [
+    151,
+    85
+   ],
+   "aspect": 1.78,
+   "shape": "wide",
+   "family": "small",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/016.png",
+   "id": "m11-016",
+   "size": [
+    155,
+    85
+   ],
+   "aspect": 1.82,
+   "shape": "wide",
+   "family": "small",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/017.png",
+   "id": "m11-017",
+   "size": [
+    164,
+    86
+   ],
+   "aspect": 1.91,
+   "shape": "wide",
+   "family": "small",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/018.png",
+   "id": "m11-018",
+   "size": [
+    204,
+    87
+   ],
+   "aspect": 2.34,
+   "shape": "wide",
+   "family": "small",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/019.png",
+   "id": "m11-019",
+   "size": [
+    183,
+    86
+   ],
+   "aspect": 2.13,
+   "shape": "wide",
+   "family": "small",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/020.png",
+   "id": "m11-020",
+   "size": [
+    160,
+    85
+   ],
+   "aspect": 1.88,
+   "shape": "wide",
+   "family": "small",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/021.png",
+   "id": "m11-021",
+   "size": [
+    204,
+    85
+   ],
+   "aspect": 2.4,
+   "shape": "wide",
+   "family": "small",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/022.png",
+   "id": "m11-022",
+   "size": [
+    67,
+    174
+   ],
+   "aspect": 0.39,
+   "shape": "vertical",
+   "family": "medium",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/023.png",
+   "id": "m11-023",
+   "size": [
+    263,
+    148
+   ],
+   "aspect": 1.78,
+   "shape": "wide",
+   "family": "medium",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/024.png",
+   "id": "m11-024",
+   "size": [
+    84,
+    158
+   ],
+   "aspect": 0.53,
+   "shape": "vertical",
+   "family": "medium",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/025.png",
+   "id": "m11-025",
+   "size": [
+    102,
+    117
+   ],
+   "aspect": 0.87,
+   "shape": "block",
+   "family": "medium",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/026.png",
+   "id": "m11-026",
+   "size": [
+    142,
+    130
+   ],
+   "aspect": 1.09,
+   "shape": "block",
+   "family": "medium",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/027.png",
+   "id": "m11-027",
+   "size": [
+    119,
+    119
+   ],
+   "aspect": 1,
+   "shape": "block",
+   "family": "medium",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/028.png",
+   "id": "m11-028",
+   "size": [
+    136,
+    109
+   ],
+   "aspect": 1.25,
+   "shape": "block",
+   "family": "small",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/029.png",
+   "id": "m11-029",
+   "size": [
+    151,
+    104
+   ],
+   "aspect": 1.45,
+   "shape": "block",
+   "family": "small",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/031.png",
+   "id": "m11-031",
+   "size": [
+    163,
+    84
+   ],
+   "aspect": 1.94,
+   "shape": "wide",
+   "family": "small",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/034.png",
+   "id": "m11-034",
+   "size": [
+    133,
+    59
+   ],
+   "aspect": 2.25,
+   "shape": "wide",
+   "family": "small",
+   "hint": "paving-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/036.png",
+   "id": "m11-036",
+   "size": [
+    185,
+    195
+   ],
+   "aspect": 0.95,
+   "shape": "block",
+   "family": "large",
+   "hint": "facade-like",
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/037.png",
+   "id": "m11-037",
+   "size": [
+    234,
+    179
+   ],
+   "aspect": 1.31,
+   "shape": "block",
+   "family": "medium",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/038.png",
+   "id": "m11-038",
+   "size": [
+    130,
+    171
+   ],
+   "aspect": 0.76,
+   "shape": "vertical",
+   "family": "medium",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/039.png",
+   "id": "m11-039",
+   "size": [
+    179,
+    150
+   ],
+   "aspect": 1.19,
+   "shape": "block",
+   "family": "medium",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/040.png",
+   "id": "m11-040",
+   "size": [
+    153,
+    150
+   ],
+   "aspect": 1.02,
+   "shape": "block",
+   "family": "medium",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/041.png",
+   "id": "m11-041",
+   "size": [
+    133,
+    122
+   ],
+   "aspect": 1.09,
+   "shape": "block",
+   "family": "medium",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/042.png",
+   "id": "m11-042",
+   "size": [
+    153,
+    119
+   ],
+   "aspect": 1.29,
+   "shape": "block",
+   "family": "medium",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/043.png",
+   "id": "m11-043",
+   "size": [
+    145,
+    108
+   ],
+   "aspect": 1.34,
+   "shape": "block",
+   "family": "small",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/044.png",
+   "id": "m11-044",
+   "size": [
+    137,
+    98
+   ],
+   "aspect": 1.4,
+   "shape": "block",
+   "family": "small",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/045.png",
+   "id": "m11-045",
+   "size": [
+    110,
+    91
+   ],
+   "aspect": 1.21,
+   "shape": "block",
+   "family": "small",
+   "hint": null,
+   "status": "unreviewed"
+  },
+  {
+   "path": "levels/m11/046.png",
+   "id": "m11-046",
+   "size": [
+    122,
+    79
+   ],
+   "aspect": 1.54,
+   "shape": "block",
+   "family": "small",
+   "hint": null,
+   "status": "unreviewed"
+  }
+ ]
+}

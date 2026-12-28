@@ -1,0 +1,764 @@
+{
+ "atlas": "masters.png",
+ "sha256": "659cbb07f47241beeb39728b741500a63301c97e53550b15c4cdf968833ed9f9",
+ "size": [
+  780,
+  2860
+ ],
+ "anchor": [
+  128,
+  246
+ ],
+ "padding": 2,
+ "entries": {
+  "m1": {
+   "node": "gen-boss-sentinel",
+   "pattern": "Original fantasy boss, no real-world figure or attack. lunge; 2 phases. Asset master pending animation and QA.",
+   "source": ".ohmygame/media/codex/codex-2026-12-28-58bd4f3bc9.png",
+   "sourceHash": "58bd4f3bc92432801cb46e16de96c24e7aa887dd103776a2a38e7185784b9ba4",
+   "model": {
+    "provider": "codex-cli",
+    "id": "codex-image"
+   },
+   "prompt": "Original standalone fantasy creature boss for an HD-2D Caribbean adventure game: Vigía de la Niebla, design motif mist and lantern, readable silhouette, broad high-quality painted pixel clusters, warm cream/navy/gold accents adapted to motif, no human political figure, no real weapons or real-world attack. Include one neutral full-body master and two smaller clearly separated readable pose variations hinting at lunge movement. Stable proportions, 3/4 game view, blank true transparent alpha, no scenery, no text. Production game art, match supplied boss and gameplay references.",
+   "references": [
+    "docs/production-reference/11-boss-encounter-1.jpg",
+    "docs/production-reference/02-combat.jpg"
+   ],
+   "frames": [
+    {
+     "file": "boss-sentinel-0.png",
+     "sha256": "35b46d9557719cc0d2f2e30a152185dd62b8f7b57a292b1562364137465b126d",
+     "rect": [
+      2,
+      2,
+      256,
+      256
+     ],
+     "sourceBox": [
+      454,
+      20,
+      965,
+      972
+     ],
+     "role": "master"
+    },
+    {
+     "file": "boss-sentinel-1.png",
+     "sha256": "37877f1ecd40f4a92ba3e8eccef5db1f907d1425afad33d860a2fed6a0dfe104",
+     "rect": [
+      262,
+      2,
+      256,
+      256
+     ],
+     "sourceBox": [
+      987,
+      328,
+      1524,
+      738
+     ],
+     "role": "variation"
+    },
+    {
+     "file": "boss-sentinel-2.png",
+     "sha256": "d2dff0600195e7fd6188e366469c312471ec4f0ee792cb51eaf662cd61edf99c",
+     "rect": [
+      522,
+      2,
+      256,
+      256
+     ],
+     "sourceBox": [
+      13,
+      282,
+      413,
+      749
+     ],
+     "role": "variation"
+    }
+   ]
+  },
+  "m2": {
+   "node": "gen-boss-censor",
+   "pattern": "Original fantasy boss, no real-world figure or attack. shield; 2 phases. Asset master pending animation and QA.",
+   "source": ".ohmygame/media/codex/codex-2026-12-28-502d369a1a.png",
+   "sourceHash": "502d369a1a83fae6af23a10fa3f05e07f56c00963a2a83224726775ec505cb4f",
+   "model": {
+    "provider": "codex-cli",
+    "id": "codex-image"
+   },
+   "prompt": "Original standalone fantasy creature boss for an HD-2D Caribbean adventure game: Custodio de las Páginas, design motif animated pages and ink, readable silhouette, broad high-quality painted pixel clusters, warm cream/navy/gold accents adapted to motif, no human political figure, no real weapons or real-world attack. Include one neutral full-body master and two smaller clearly separated readable pose variations hinting at shield movement. Stable proportions, 3/4 game view, blank true transparent alpha, no scenery, no text. Production game art, match supplied boss and gameplay references.",
+   "references": [
+    "docs/production-reference/11-boss-encounter-1.jpg",
+    "docs/production-reference/02-combat.jpg"
+   ],
+   "frames": [
+    {
+     "file": "boss-censor-0.png",
+     "sha256": "798e4d334ef0d1e32e51c410206d759216cb198c3ab0a5a330e987cd132db94e",
+     "rect": [
+      2,
+      262,
+      256,
+      256
+     ],
+     "sourceBox": [
+      10,
+      8,
+      854,
+      1012
+     ],
+     "role": "master"
+    },
+    {
+     "file": "boss-censor-1.png",
+     "sha256": "97e4e31c693ba63d5ba3d8de4f06af811792aede39dea6d87a001e6cce844a6b",
+     "rect": [
+      262,
+      262,
+      256,
+      256
+     ],
+     "sourceBox": [
+      815,
+      481,
+      1524,
+      991
+     ],
+     "role": "variation"
+    },
+    {
+     "file": "boss-censor-2.png",
+     "sha256": "2f5ae8ab71ff0a5d0dc4f19f5d8f5c02bc8c247beadbcb1b7d9158d480c6d597",
+     "rect": [
+      522,
+      262,
+      256,
+      256
+     ],
+     "sourceBox": [
+      992,
+      6,
+      1441,
+      467
+     ],
+     "role": "variation"
+    }
+   ]
+  },
+  "m3": {
+   "node": "gen-boss-echo",
+   "pattern": "Original fantasy boss, no real-world figure or attack. orbit; 2 phases. Asset master pending animation and QA.",
+   "source": ".ohmygame/media/codex/codex-2026-12-28-b4e44f2fcd.png",
+   "sourceHash": "b4e44f2fcddeaf0aca69631609b88dd814e847b9ef6a3dda6f8797623c294ae7",
+   "model": {
+    "provider": "codex-cli",
+    "id": "codex-image"
+   },
+   "prompt": "Original standalone fantasy creature boss for an HD-2D Caribbean adventure game: Eco de la Plaza, design motif memories and wind, readable silhouette, broad high-quality painted pixel clusters, warm cream/navy/gold accents adapted to motif, no human political figure, no real weapons or real-world attack. Include one neutral full-body master and two smaller clearly separated readable pose variations hinting at orbit movement. Stable proportions, 3/4 game view, blank true transparent alpha, no scenery, no text. Production game art, match supplied boss and gameplay references.",
+   "references": [
+    "docs/production-reference/11-boss-encounter-1.jpg",
+    "docs/production-reference/02-combat.jpg"
+   ],
+   "frames": [
+    {
+     "file": "boss-echo-0.png",
+     "sha256": "3ce167b1d6bc3e3d2a8ad64d10be417ded1f6b5617f621ebf73f1cdcb517c667",
+     "rect": [
+      2,
+      522,
+      256,
+      256
+     ],
+     "sourceBox": [
+      24,
+      16,
+      909,
+      1002
+     ],
+     "role": "master"
+    },
+    {
+     "file": "boss-echo-1.png",
+     "sha256": "ec8e81dd98eb3470615af1891b735613d4fc46509d6e04e8ff260ea5aa8e00b6",
+     "rect": [
+      262,
+      522,
+      256,
+      256
+     ],
+     "sourceBox": [
+      954,
+      499,
+      1437,
+      995
+     ],
+     "role": "variation"
+    },
+    {
+     "file": "boss-echo-2.png",
+     "sha256": "6d484211b1714e6c0a7dafb4278837e740f09230f499ca23279e161bb0e6e4b0",
+     "rect": [
+      522,
+      522,
+      256,
+      256
+     ],
+     "sourceBox": [
+      978,
+      23,
+      1385,
+      484
+     ],
+     "role": "variation"
+    }
+   ]
+  },
+  "m4": {
+   "node": "gen-boss-scarcity",
+   "pattern": "Original fantasy boss, no real-world figure or attack. pulse; 3 phases. Asset master pending animation and QA.",
+   "source": ".ohmygame/media/codex/codex-2026-12-28-4918077b30.png",
+   "sourceHash": "4918077b30c048c83c99c6186535a2a1822f52ad503bd94ca8e498d19f7b1cac",
+   "model": {
+    "provider": "codex-cli",
+    "id": "codex-image"
+   },
+   "prompt": "Original standalone fantasy creature boss for an HD-2D Caribbean adventure game: Sombra del Desabasto, design motif empty baskets and shadow, readable silhouette, broad high-quality painted pixel clusters, warm cream/navy/gold accents adapted to motif, no human political figure, no real weapons or real-world attack. Include one neutral full-body master and two smaller clearly separated readable pose variations hinting at pulse movement. Stable proportions, 3/4 game view, blank true transparent alpha, no scenery, no text. Production game art, match supplied boss and gameplay references.",
+   "references": [
+    "docs/production-reference/11-boss-encounter-1.jpg",
+    "docs/production-reference/02-combat.jpg"
+   ],
+   "frames": [
+    {
+     "file": "boss-scarcity-0.png",
+     "sha256": "a3ab3fbb0353427f844a91b5943619234782d5f44d28980af3e003dd48c54b20",
+     "rect": [
+      2,
+      782,
+      256,
+      256
+     ],
+     "sourceBox": [
+      1,
+      4,
+      643,
+      986
+     ],
+     "role": "master"
+    },
+    {
+     "file": "boss-scarcity-1.png",
+     "sha256": "2b2234f01da0b87383d2721893ab44e00abe2a825c0d95a5605e381da30bfea0",
+     "rect": [
+      262,
+      782,
+      256,
+      256
+     ],
+     "sourceBox": [
+      1065,
+      401,
+      1526,
+      837
+     ],
+     "role": "variation"
+    },
+    {
+     "file": "boss-scarcity-2.png",
+     "sha256": "1ea91de8aaf3edc0753fb04ec1fb85f30f27c76843a135c252980640736130f1",
+     "rect": [
+      522,
+      782,
+      256,
+      256
+     ],
+     "sourceBox": [
+      658,
+      484,
+      1044,
+      833
+     ],
+     "role": "variation"
+    }
+   ]
+  },
+  "m5": {
+   "node": "gen-boss-labyrinth",
+   "pattern": "Original fantasy boss, no real-world figure or attack. split; 3 phases. Asset master pending animation and QA.",
+   "source": ".ohmygame/media/codex/codex-2026-12-28-0f2613bef4.png",
+   "sourceHash": "0f2613bef4b403df8eec3e270bccdb20f0a37b136a75c25966fe707593452930",
+   "model": {
+    "provider": "codex-cli",
+    "id": "codex-image"
+   },
+   "prompt": "Original standalone fantasy creature boss for an HD-2D Caribbean adventure game: Guardián del Laberinto, design motif stone paths and geometric labyrinth, readable silhouette, broad high-quality painted pixel clusters, warm cream/navy/gold accents adapted to motif, no human political figure, no real weapons or real-world attack. Include one neutral full-body master and two smaller clearly separated readable pose variations hinting at split movement. Stable proportions, 3/4 game view, blank true transparent alpha, no scenery, no text. Production game art, match supplied boss and gameplay references.",
+   "references": [
+    "docs/production-reference/11-boss-encounter-1.jpg",
+    "docs/production-reference/02-combat.jpg"
+   ],
+   "frames": [
+    {
+     "file": "boss-labyrinth-0.png",
+     "sha256": "6087d22eaf13a348c5cd77b56dd25cfdb2aa5d376dbf64645b1a8d2db5751974",
+     "rect": [
+      2,
+      1042,
+      256,
+      256
+     ],
+     "sourceBox": [
+      79,
+      110,
+      822,
+      954
+     ],
+     "role": "master"
+    },
+    {
+     "file": "boss-labyrinth-1.png",
+     "sha256": "d632782a5f100f0327e18e344b5490a4fbc1bcb09b13009a66262e6ea067cf82",
+     "rect": [
+      262,
+      1042,
+      256,
+      256
+     ],
+     "sourceBox": [
+      925,
+      507,
+      1438,
+      973
+     ],
+     "role": "variation"
+    },
+    {
+     "file": "boss-labyrinth-2.png",
+     "sha256": "6e8cdb329455c6b31cfa15a24b2df3d7a1acd4562ef35fb5452a0b9422772273",
+     "rect": [
+      522,
+      1042,
+      256,
+      256
+     ],
+     "sourceBox": [
+      929,
+      41,
+      1416,
+      446
+     ],
+     "role": "variation"
+    }
+   ]
+  },
+  "m6": {
+   "node": "gen-boss-debt",
+   "pattern": "Original fantasy boss, no real-world figure or attack. shield-pulse; 3 phases. Asset master pending animation and QA.",
+   "source": ".ohmygame/media/codex/codex-2026-12-28-34cb9b9b87.png",
+   "sourceHash": "34cb9b9b874c954f2d7d7cf4a9ab4e265150c31f4dc4a3838881bb6e22b1da1d",
+   "model": {
+    "provider": "codex-cli",
+    "id": "codex-image"
+   },
+   "prompt": "Original standalone fantasy creature boss for an HD-2D Caribbean adventure game: Espejismo de la Deuda, design motif gold rings and scales, readable silhouette, broad high-quality painted pixel clusters, warm cream/navy/gold accents adapted to motif, no human political figure, no real weapons or real-world attack. Include one neutral full-body master and two smaller clearly separated readable pose variations hinting at shield-pulse movement. Stable proportions, 3/4 game view, blank true transparent alpha, no scenery, no text. Production game art, match supplied boss and gameplay references.",
+   "references": [
+    "docs/production-reference/11-boss-encounter-1.jpg",
+    "docs/production-reference/02-combat.jpg"
+   ],
+   "frames": [
+    {
+     "file": "boss-debt-0.png",
+     "sha256": "e6a592d44bf491395c69aa066b3fe1dbcfe85e52bc0f0a1c340001616483412e",
+     "rect": [
+      2,
+      1302,
+      256,
+      256
+     ],
+     "sourceBox": [
+      13,
+      12,
+      956,
+      977
+     ],
+     "role": "master"
+    },
+    {
+     "file": "boss-debt-1.png",
+     "sha256": "6aa5ddd710b14b66f51a2f968bf352864f237ebe8b0b0e2a4f459ba855e7482e",
+     "rect": [
+      262,
+      1302,
+      256,
+      256
+     ],
+     "sourceBox": [
+      964,
+      476,
+      1526,
+      947
+     ],
+     "role": "variation"
+    },
+    {
+     "file": "boss-debt-2.png",
+     "sha256": "9958d9b10844f72585deb4b6b6528fed962a632eaa9ce32522a43ea65b524258",
+     "rect": [
+      522,
+      1302,
+      256,
+      256
+     ],
+     "sourceBox": [
+      932,
+      29,
+      1487,
+      391
+     ],
+     "role": "variation"
+    }
+   ]
+  },
+  "m7": {
+   "node": "gen-boss-fracture",
+   "pattern": "Original fantasy boss, no real-world figure or attack. split-lunge; 3 phases. Asset master pending animation and QA.",
+   "source": ".ohmygame/media/codex/codex-2026-12-28-4d3459a39b.png",
+   "sourceHash": "4d3459a39bf468627f2fd36f05f19dcfa255566413671570539729e53b3571ac",
+   "model": {
+    "provider": "codex-cli",
+    "id": "codex-image"
+   },
+   "prompt": "Original standalone fantasy creature boss for an HD-2D Caribbean adventure game: La Brecha, design motif fractured stone and vines, readable silhouette, broad high-quality painted pixel clusters, warm cream/navy/gold accents adapted to motif, no human political figure, no real weapons or real-world attack. Include one neutral full-body master and two smaller clearly separated readable pose variations hinting at split-lunge movement. Stable proportions, 3/4 game view, blank true transparent alpha, no scenery, no text. Production game art, match supplied boss and gameplay references.",
+   "references": [
+    "docs/production-reference/11-boss-encounter-1.jpg",
+    "docs/production-reference/02-combat.jpg"
+   ],
+   "frames": [
+    {
+     "file": "boss-fracture-0.png",
+     "sha256": "8e9cf9f6db0705e8dc88b4858d2790e02a821b3c2eb5ea9f5db50ef0a18f2583",
+     "rect": [
+      2,
+      1562,
+      256,
+      256
+     ],
+     "sourceBox": [
+      31,
+      17,
+      806,
+      997
+     ],
+     "role": "master"
+    },
+    {
+     "file": "boss-fracture-1.png",
+     "sha256": "686dbc89d44027370ca40263318ac8ea9c8980f3d0cf3cfafeac8db6c9e7f474",
+     "rect": [
+      262,
+      1562,
+      256,
+      256
+     ],
+     "sourceBox": [
+      854,
+      518,
+      1509,
+      972
+     ],
+     "role": "variation"
+    },
+    {
+     "file": "boss-fracture-2.png",
+     "sha256": "5ea5abba8492b717012eb2d6e4e0a57e5b4a96e2f4580779f5e4412504f92f40",
+     "rect": [
+      522,
+      1562,
+      256,
+      256
+     ],
+     "sourceBox": [
+      883,
+      33,
+      1501,
+      418
+     ],
+     "role": "variation"
+    }
+   ]
+  },
+  "m8": {
+   "node": "gen-boss-storm",
+   "pattern": "Original fantasy boss, no real-world figure or attack. orbit-pulse; 3 phases. Asset master pending animation and QA.",
+   "source": ".ohmygame/media/codex/codex-2026-12-28-c612114835.png",
+   "sourceHash": "c612114835276bdf5043680df1b2c3ba704cbc28f529cfbbac7ca304ec4aee34",
+   "model": {
+    "provider": "codex-cli",
+    "id": "codex-image"
+   },
+   "prompt": "Original standalone fantasy creature boss for an HD-2D Caribbean adventure game: Núcleo del Vendaval, design motif wind and rain, readable silhouette, broad high-quality painted pixel clusters, warm cream/navy/gold accents adapted to motif, no human political figure, no real weapons or real-world attack. Include one neutral full-body master and two smaller clearly separated readable pose variations hinting at orbit-pulse movement. Stable proportions, 3/4 game view, blank true transparent alpha, no scenery, no text. Production game art, match supplied boss and gameplay references.",
+   "references": [
+    "docs/production-reference/11-boss-encounter-1.jpg",
+    "docs/production-reference/02-combat.jpg"
+   ],
+   "frames": [
+    {
+     "file": "boss-storm-0.png",
+     "sha256": "4472ea8037f9c090d9b44cbcd4f66cc3f363541a19a3b7567ef6f78da614d88f",
+     "rect": [
+      2,
+      1822,
+      256,
+      256
+     ],
+     "sourceBox": [
+      432,
+      150,
+      1091,
+      878
+     ],
+     "role": "master"
+    },
+    {
+     "file": "boss-storm-1.png",
+     "sha256": "4c3b59df3f0bcccf4e3a523457d1f3ceb367ef7ef25040c9843ba36fe35f2aaf",
+     "rect": [
+      262,
+      1822,
+      256,
+      256
+     ],
+     "sourceBox": [
+      14,
+      304,
+      488,
+      757
+     ],
+     "role": "variation"
+    },
+    {
+     "file": "boss-storm-2.png",
+     "sha256": "0ac63cd132f67ccc15172f5f0ab8eefa68d0b83b1168426a962a080a8f845c97",
+     "rect": [
+      522,
+      1822,
+      256,
+      256
+     ],
+     "sourceBox": [
+      994,
+      282,
+      1516,
+      749
+     ],
+     "role": "variation"
+    }
+   ]
+  },
+  "m9": {
+   "node": "gen-boss-isolation",
+   "pattern": "Original fantasy boss, no real-world figure or attack. pulse-shield; 2 phases. Asset master pending animation and QA.",
+   "source": ".ohmygame/media/codex/codex-2026-12-28-7647d4b279.png",
+   "sourceHash": "7647d4b2796783ef9182ad3b22c129bfa28d6826582eb8e817dcd3116d099aa0",
+   "model": {
+    "provider": "codex-cli",
+    "id": "codex-image"
+   },
+   "prompt": "Original standalone fantasy creature boss for an HD-2D Caribbean adventure game: El Silencio, design motif soft eerie silence and stars, readable silhouette, broad high-quality painted pixel clusters, warm cream/navy/gold accents adapted to motif, no human political figure, no real weapons or real-world attack. Include one neutral full-body master and two smaller clearly separated readable pose variations hinting at pulse-shield movement. Stable proportions, 3/4 game view, blank true transparent alpha, no scenery, no text. Production game art, match supplied boss and gameplay references.",
+   "references": [
+    "docs/production-reference/11-boss-encounter-1.jpg",
+    "docs/production-reference/02-combat.jpg"
+   ],
+   "frames": [
+    {
+     "file": "boss-isolation-0.png",
+     "sha256": "787d533c611d5041b100d970b3e83421d29c7fef023e579f2a27887527e96f52",
+     "rect": [
+      2,
+      2082,
+      256,
+      256
+     ],
+     "sourceBox": [
+      47,
+      4,
+      893,
+      1019
+     ],
+     "role": "master"
+    },
+    {
+     "file": "boss-isolation-1.png",
+     "sha256": "12b6a3edf135010c009cdbffbbbbc4daaea447d136c6f1d83b8de5a5d7fe4a83",
+     "rect": [
+      262,
+      2082,
+      256,
+      256
+     ],
+     "sourceBox": [
+      912,
+      448,
+      1490,
+      929
+     ],
+     "role": "variation"
+    },
+    {
+     "file": "boss-isolation-2.png",
+     "sha256": "f8733b9de937ff103c8376d455492a7d332914772255a46457d97af16b1f9e20",
+     "rect": [
+      522,
+      2082,
+      256,
+      256
+     ],
+     "sourceBox": [
+      1005,
+      14,
+      1392,
+      427
+     ],
+     "role": "variation"
+    }
+   ]
+  },
+  "m10": {
+   "node": "gen-boss-river",
+   "pattern": "Original fantasy boss, no real-world figure or attack. orbit-split; 3 phases. Asset master pending animation and QA.",
+   "source": ".ohmygame/media/codex/codex-2026-12-28-94f22e95c0.png",
+   "sourceHash": "94f22e95c09f240dcaa32cf134a08c66de009517cb4f5c62cddbc8a80feb1336",
+   "model": {
+    "provider": "codex-cli",
+    "id": "codex-image"
+   },
+   "prompt": "Original standalone fantasy creature boss for an HD-2D Caribbean adventure game: Remolino del Umbral, design motif river swirl and carved stone, readable silhouette, broad high-quality painted pixel clusters, warm cream/navy/gold accents adapted to motif, no human political figure, no real weapons or real-world attack. Include one neutral full-body master and two smaller clearly separated readable pose variations hinting at orbit-split movement. Stable proportions, 3/4 game view, blank true transparent alpha, no scenery, no text. Production game art, match supplied boss and gameplay references.",
+   "references": [
+    "docs/production-reference/11-boss-encounter-1.jpg",
+    "docs/production-reference/02-combat.jpg"
+   ],
+   "frames": [
+    {
+     "file": "boss-river-0.png",
+     "sha256": "fb4f1c776d27774fbcedeb2d6758bbd04fdd0deec1ad71266b3a174981eb6604",
+     "rect": [
+      2,
+      2342,
+      256,
+      256
+     ],
+     "sourceBox": [
+      17,
+      19,
+      612,
+      1004
+     ],
+     "role": "master"
+    },
+    {
+     "file": "boss-river-1.png",
+     "sha256": "2997be819aa8b9f2ea8de25c0abbb313cf205e82494ef180af9b766e2a595493",
+     "rect": [
+      262,
+      2342,
+      256,
+      256
+     ],
+     "sourceBox": [
+      1083,
+      272,
+      1501,
+      840
+     ],
+     "role": "variation"
+    },
+    {
+     "file": "boss-river-2.png",
+     "sha256": "df19935c886a93a3d84bcc97ca2825ab705fd387b638ec7aae90837cb40058a3",
+     "rect": [
+      522,
+      2342,
+      256,
+      256
+     ],
+     "sourceBox": [
+      643,
+      269,
+      1040,
+      837
+     ],
+     "role": "variation"
+    }
+   ]
+  },
+  "m11": {
+   "node": "gen-boss-memory",
+   "pattern": "Original fantasy boss, no real-world figure or attack. sequence; 3 phases. Asset master pending animation and QA.",
+   "source": ".ohmygame/media/codex/codex-2026-12-28-25d1dcadd4.png",
+   "sourceHash": "25d1dcadd481c21475fcace1fb3c455cbc67a3f3af3032d2deb096c8383df052",
+   "model": {
+    "provider": "codex-cli",
+    "id": "codex-image"
+   },
+   "prompt": "Original standalone fantasy creature boss for an HD-2D Caribbean adventure game: La Sombra del Olvido, design motif memories and light, readable silhouette, broad high-quality painted pixel clusters, warm cream/navy/gold accents adapted to motif, no human political figure, no real weapons or real-world attack. Include one neutral full-body master and two smaller clearly separated readable pose variations hinting at sequence movement. Stable proportions, 3/4 game view, blank true transparent alpha, no scenery, no text. Production game art, match supplied boss and gameplay references.",
+   "references": [
+    "docs/production-reference/11-boss-encounter-1.jpg",
+    "docs/production-reference/02-combat.jpg"
+   ],
+   "frames": [
+    {
+     "file": "boss-memory-0.png",
+     "sha256": "70adf0d42979b6f1f9fe865966a0dca01b519edf8e9c7534f0f4c89ffc8419a2",
+     "rect": [
+      2,
+      2602,
+      256,
+      256
+     ],
+     "sourceBox": [
+      21,
+      15,
+      960,
+      1014
+     ],
+     "role": "master"
+    },
+    {
+     "file": "boss-memory-1.png",
+     "sha256": "35db24ca835873f50514cb4e0dccfece30d5bd831d7a98866cd7268c26ccb1eb",
+     "rect": [
+      262,
+      2602,
+      256,
+      256
+     ],
+     "sourceBox": [
+      839,
+      480,
+      1478,
+      923
+     ],
+     "role": "variation"
+    },
+    {
+     "file": "boss-memory-2.png",
+     "sha256": "72253507fba2e72f451b4fb1c77fda3603422643a5492d8306c3275352ff2158",
+     "rect": [
+      522,
+      2602,
+      256,
+      256
+     ],
+     "sourceBox": [
+      965,
+      40,
+      1496,
+      426
+     ],
+     "role": "variation"
+    }
+   ]
+  }
+ },
+ "status": "candidate visual variants; not runtime phases or attack clips"
+}

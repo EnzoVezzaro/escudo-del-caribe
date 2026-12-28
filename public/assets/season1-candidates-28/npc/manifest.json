@@ -1,0 +1,138 @@
+{
+ "status": "static candidates only; identities and era pending Dot review",
+ "rights": "project Canvas generations; no separate licence supplied",
+ "atlas": "masters.png",
+ "sha256": "b17841feb7655787878298467ec12b0bb5be31b8d28da6341fc2fac84ce17b4f",
+ "size": [
+  492,
+  328
+ ],
+ "root": [
+  80,
+  150
+ ],
+ "padding": 2,
+ "filter": "nearest",
+ "frames": {
+  "npcs-1": {
+   "node": "gen-npcs",
+   "sourceBox": [
+    13,
+    118,
+    268,
+    906
+   ],
+   "file": "npcs-1.png",
+   "sha256": "a98ca9044893d5d002dc77d0ce410097a6e6db9f597df86636326d2e903db818",
+   "rect": [
+    2,
+    2,
+    160,
+    160
+   ]
+  },
+  "npcs-2": {
+   "node": "gen-npcs",
+   "sourceBox": [
+    271,
+    232,
+    490,
+    902
+   ],
+   "file": "npcs-2.png",
+   "sha256": "cc884cc87e273811855d0c834a8ea3aad25d1666d3399f3a7b6cf3d934fa843b",
+   "rect": [
+    166,
+    2,
+    160,
+    160
+   ]
+  },
+  "npcs-3": {
+   "node": "gen-npcs",
+   "sourceBox": [
+    476,
+    173,
+    766,
+    906
+   ],
+   "file": "npcs-3.png",
+   "sha256": "157e47ba45914445b1e904ad4e43eddb47274a5978fffbbc8c74e842b80c2f4c",
+   "rect": [
+    330,
+    2,
+    160,
+    160
+   ]
+  },
+  "npcs-4": {
+   "node": "gen-npcs",
+   "sourceBox": [
+    793,
+    273,
+    1018,
+    902
+   ],
+   "file": "npcs-4.png",
+   "sha256": "c435cb0f16c21654e71a465f9920138556f50314f32ff082040760aca1b589ab",
+   "rect": [
+    2,
+    166,
+    160,
+    160
+   ]
+  },
+  "npcs-5": {
+   "node": "gen-npcs",
+   "sourceBox": [
+    1026,
+    238,
+    1240,
+    901
+   ],
+   "file": "npcs-5.png",
+   "sha256": "dd26e89e5d1f232c77c3d3ac09d2dbad2704ff2f0d1025c22c455e8935d69356",
+   "rect": [
+    166,
+    166,
+    160,
+    160
+   ]
+  },
+  "npcs-6": {
+   "node": "gen-npcs",
+   "sourceBox": [
+    1229,
+    193,
+    1534,
+    903
+   ],
+   "file": "npcs-6.png",
+   "sha256": "aaabaa32f794b211a0364f5889e2af1e8be93518d293628d3ad5d8c611659a01",
+   "rect": [
+    330,
+    166,
+    160,
+    160
+   ]
+  }
+ },
+ "sources": {
+  "gen-npcs": {
+   "node": "gen-npcs",
+   "title": "PRODUCIR · NPCs de plaza",
+   "source": ".ohmygame/media/codex/codex-2026-12-28-b2fa0fd258.png",
+   "sourceHash": "b2fa0fd258b5fc62365d09ecab4161800f382390779ed0b60817545c764b7d54",
+   "mode": "RGB",
+   "provider": {
+    "provider": "codex-cli",
+    "id": "codex-image"
+   },
+   "prompt": "Original game NPC sprite design sheet, six fictional 1965 Dominican civilians: vendor, seamstress, dock worker, elder, student, musician. Full body painterly HD-2D pixel art with human proportions and distinct scale/identity, separated transparent background, no text.",
+   "references": [
+    "docs/production-reference/01-city-exploration.jpg"
+   ],
+   "status": "candidate-review"
+  }
+ }
+}

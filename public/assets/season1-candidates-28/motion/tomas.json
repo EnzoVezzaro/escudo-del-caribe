@@ -1,0 +1,342 @@
+{
+ "schema": "omg-sprite-atlas.v1",
+ "character": "tomas",
+ "reference": "public/assets/season1-candidates-28/cast/tomas.png",
+ "atlas": {
+  "width": 656,
+  "height": 1148,
+  "padding": 2,
+  "cellWidth": 160,
+  "cellHeight": 160,
+  "root": {
+   "x": 80,
+   "y": 150
+  },
+  "rgba": true,
+  "filter": "nearest"
+ },
+ "clips": [
+  {
+   "id": "idle-down-right",
+   "action": "idle",
+   "direction": "down-right",
+   "loop": true,
+   "fps": 4,
+   "frames": [
+    {
+     "x": 2,
+     "y": 2,
+     "w": 160,
+     "h": 160,
+     "durationMs": 250,
+     "sourceBox": [
+      62,
+      19,
+      206,
+      305
+     ]
+    },
+    {
+     "x": 166,
+     "y": 2,
+     "w": 160,
+     "h": 160,
+     "durationMs": 250,
+     "sourceBox": [
+      317,
+      20,
+      459,
+      305
+     ]
+    }
+   ]
+  },
+  {
+   "id": "walk-down-right",
+   "action": "walk",
+   "direction": "down-right",
+   "loop": true,
+   "fps": 9,
+   "frames": [
+    {
+     "x": 2,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      544,
+      29,
+      713,
+      304
+     ]
+    },
+    {
+     "x": 166,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      828,
+      21,
+      951,
+      303
+     ]
+    },
+    {
+     "x": 330,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      1037,
+      31,
+      1221,
+      303
+     ]
+    },
+    {
+     "x": 494,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      73,
+      342,
+      204,
+      612
+     ]
+    }
+   ]
+  },
+  {
+   "id": "run-down-right",
+   "action": "run",
+   "direction": "down-right",
+   "loop": true,
+   "fps": 13,
+   "frames": [
+    {
+     "x": 2,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      274,
+      354,
+      462,
+      612
+     ]
+    },
+    {
+     "x": 166,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      521,
+      352,
+      727,
+      573
+     ]
+    },
+    {
+     "x": 330,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      780,
+      358,
+      963,
+      615
+     ]
+    },
+    {
+     "x": 494,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      1030,
+      348,
+      1221,
+      570
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dodge-down-right",
+   "action": "dodge",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 12,
+   "frames": [
+    {
+     "x": 2,
+     "y": 494,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      17,
+      692,
+      207,
+      905
+     ]
+    },
+    {
+     "x": 166,
+     "y": 494,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      242,
+      692,
+      483,
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "attack-down-right",
+   "action": "attack",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 12,
+   "frames": [
+    {
+     "x": 2,
+     "y": 658,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      531,
+      652,
+      712,
+      906
+     ]
+    },
+    {
+     "x": 166,
+     "y": 658,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      765,
+      653,
+      996,
+      907
+     ]
+    },
+    {
+     "x": 330,
+     "y": 658,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      1008,
+      660,
+      1208,
+      908
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hurt-down-right",
+   "action": "hurt",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 9,
+   "frames": [
+    {
+     "x": 2,
+     "y": 822,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      25,
+      963,
+      218,
+      1229
+     ]
+    },
+    {
+     "x": 166,
+     "y": 822,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      280,
+      983,
+      454,
+      1230
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interact-down-right",
+   "action": "interact",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 6,
+   "frames": [
+    {
+     "x": 2,
+     "y": 986,
+     "w": 160,
+     "h": 160,
+     "durationMs": 166.66666666666666,
+     "sourceBox": [
+      515,
+      974,
+      748,
+      1233
+     ]
+    },
+    {
+     "x": 166,
+     "y": 986,
+     "w": 160,
+     "h": 160,
+     "durationMs": 166.66666666666666,
+     "sourceBox": [
+      782,
+      970,
+      932,
+      1238
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": {
+  "status": "candidate",
+  "pixelsInspected": false,
+  "gameplayVerified": false
+ },
+ "note": "Motion candidate; visual review pending. Last idle variant excluded. Source reference is the original Marin group; individual PNG is a normalized derivative.",
+ "source": ".ohmygame/media/codex/codex-2026-12-28-1a622e7415.png",
+ "sourceHash": "1a622e7415c36c8e1fc44d490f9dd0f00c5667e60d6c95b14d7f192bc0de577b",
+ "prompt": "A sprite atlas of ONLY the LEFTMOST mustachioed dockworker in straw hat from the first reference. Keep his exact face, clothing, waist belt, shoes, age, colors, physique and pixel-painted HD-2D texture throughout. Generate exactly twenty isolated small full bodies in a strict 5 columns x 4 rows rectangular grid, all same height, consistent ground level within each cell with space on all four sides, no text, no numbers, no lines, blank flat solid chroma key vivid pure green #00ff00 background, no shadows. Each pose faces screen right and slightly toward camera. Row one neutral idle, idle exhale, walk left foot leading, walk passing, walk right leading. Row two walk passing opposite, run left contact, run airborne, run right contact, run airborne opposite. Row three duck into dodge, dodge dash, unarmed attack windup, punch extension, follow through. Row four hurt recoil, recover, reach out for object, pull hand back, relaxed idle. No effects. Do not include either other person or scenery.",
+ "provider": "codex/codex-image",
+ "image": "tomas.png",
+ "sha256": "2d8320eda678a683f677f52634899a697312c3f5e085cfd95b61720b73a6b41b"
+}

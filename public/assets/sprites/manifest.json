@@ -1,0 +1,390 @@
+{
+  "sheets": {
+    "hero-down": {
+      "file": "hero-down.png",
+      "frameW": 56,
+      "frameH": 56,
+      "cols": 6,
+      "rows": 8,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 6,
+          "loop": true
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6,
+          "fps": 11,
+          "loop": true
+        },
+        "run": {
+          "row": 2,
+          "frames": 6,
+          "fps": 15,
+          "loop": true
+        },
+        "dodge": {
+          "row": 3,
+          "frames": 4,
+          "fps": 15,
+          "loop": false
+        },
+        "attack1": {
+          "row": 4,
+          "frames": 5,
+          "fps": 24,
+          "loop": false
+        },
+        "attack2": {
+          "row": 5,
+          "frames": 5,
+          "fps": 24,
+          "loop": false
+        },
+        "attack3": {
+          "row": 6,
+          "frames": 6,
+          "fps": 20,
+          "loop": false
+        },
+        "hurt": {
+          "row": 7,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    "hero-side": {
+      "file": "hero-side.png",
+      "frameW": 56,
+      "frameH": 56,
+      "cols": 6,
+      "rows": 8,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 6,
+          "loop": true
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6,
+          "fps": 11,
+          "loop": true
+        },
+        "run": {
+          "row": 2,
+          "frames": 6,
+          "fps": 15,
+          "loop": true
+        },
+        "dodge": {
+          "row": 3,
+          "frames": 4,
+          "fps": 15,
+          "loop": false
+        },
+        "attack1": {
+          "row": 4,
+          "frames": 5,
+          "fps": 24,
+          "loop": false
+        },
+        "attack2": {
+          "row": 5,
+          "frames": 5,
+          "fps": 24,
+          "loop": false
+        },
+        "attack3": {
+          "row": 6,
+          "frames": 6,
+          "fps": 20,
+          "loop": false
+        },
+        "hurt": {
+          "row": 7,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    "hero-up": {
+      "file": "hero-up.png",
+      "frameW": 56,
+      "frameH": 56,
+      "cols": 6,
+      "rows": 8,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 6,
+          "loop": true
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6,
+          "fps": 11,
+          "loop": true
+        },
+        "run": {
+          "row": 2,
+          "frames": 6,
+          "fps": 15,
+          "loop": true
+        },
+        "dodge": {
+          "row": 3,
+          "frames": 4,
+          "fps": 15,
+          "loop": false
+        },
+        "attack1": {
+          "row": 4,
+          "frames": 5,
+          "fps": 24,
+          "loop": false
+        },
+        "attack2": {
+          "row": 5,
+          "frames": 5,
+          "fps": 24,
+          "loop": false
+        },
+        "attack3": {
+          "row": 6,
+          "frames": 6,
+          "fps": 20,
+          "loop": false
+        },
+        "hurt": {
+          "row": 7,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    "npc-carmen": {
+      "file": "npc-carmen.png",
+      "frameW": 56,
+      "frameH": 56,
+      "cols": 4,
+      "rows": 2,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "row": 1,
+          "frames": 4,
+          "fps": 7,
+          "loop": true
+        }
+      }
+    },
+    "npc-berto": {
+      "file": "npc-berto.png",
+      "frameW": 56,
+      "frameH": 56,
+      "cols": 4,
+      "rows": 2,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "row": 1,
+          "frames": 4,
+          "fps": 7,
+          "loop": true
+        }
+      }
+    },
+    "npc-maria": {
+      "file": "npc-maria.png",
+      "frameW": 56,
+      "frameH": 56,
+      "cols": 4,
+      "rows": 2,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "row": 1,
+          "frames": 4,
+          "fps": 7,
+          "loop": true
+        }
+      }
+    },
+    "npc-andres": {
+      "file": "npc-andres.png",
+      "frameW": 56,
+      "frameH": 56,
+      "cols": 4,
+      "rows": 2,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "row": 1,
+          "frames": 4,
+          "fps": 7,
+          "loop": true
+        }
+      }
+    },
+    "enemy-rumor": {
+      "file": "enemy-rumor.png",
+      "frameW": 56,
+      "frameH": 56,
+      "cols": 4,
+      "rows": 4,
+      "anims": {
+        "move": {
+          "row": 0,
+          "frames": 4,
+          "fps": 9,
+          "loop": true
+        },
+        "attack": {
+          "row": 1,
+          "frames": 4,
+          "fps": 14,
+          "loop": false
+        },
+        "hurt": {
+          "row": 2,
+          "frames": 2,
+          "fps": 12,
+          "loop": false
+        },
+        "die": {
+          "row": 3,
+          "frames": 4,
+          "fps": 16,
+          "loop": false
+        }
+      }
+    },
+    "enemy-watcher": {
+      "file": "enemy-watcher.png",
+      "frameW": 64,
+      "frameH": 64,
+      "cols": 4,
+      "rows": 5,
+      "anims": {
+        "move": {
+          "row": 0,
+          "frames": 4,
+          "fps": 8,
+          "loop": true
+        },
+        "windup": {
+          "row": 1,
+          "frames": 3,
+          "fps": 9,
+          "loop": true
+        },
+        "attack": {
+          "row": 2,
+          "frames": 3,
+          "fps": 14,
+          "loop": false
+        },
+        "hurt": {
+          "row": 3,
+          "frames": 2,
+          "fps": 12,
+          "loop": false
+        },
+        "die": {
+          "row": 4,
+          "frames": 4,
+          "fps": 16,
+          "loop": false
+        }
+      }
+    },
+    "boss-censor": {
+      "file": "boss-censor.png",
+      "frameW": 128,
+      "frameH": 128,
+      "cols": 6,
+      "rows": 6,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 6,
+          "fps": 8,
+          "loop": true
+        },
+        "slam": {
+          "row": 1,
+          "frames": 6,
+          "fps": 10,
+          "loop": false
+        },
+        "sweep": {
+          "row": 2,
+          "frames": 6,
+          "fps": 12,
+          "loop": false
+        },
+        "summon": {
+          "row": 3,
+          "frames": 6,
+          "fps": 10,
+          "loop": false
+        },
+        "hurt": {
+          "row": 4,
+          "frames": 2,
+          "fps": 12,
+          "loop": false
+        },
+        "phase": {
+          "row": 5,
+          "frames": 6,
+          "fps": 12,
+          "loop": false
+        }
+      }
+    }
+  },
+  "icons": {
+    "compass": "assets/icons/compass.png",
+    "antenna": "assets/icons/antenna.png",
+    "lantern": "assets/icons/lantern.png",
+    "saltstar": "assets/icons/saltstar.png",
+    "conch": "assets/icons/conch.png",
+    "hibiscus": "assets/icons/hibiscus.png",
+    "cassette": "assets/icons/cassette.png",
+    "suncoin": "assets/icons/suncoin.png",
+    "anchor": "assets/icons/anchor.png",
+    "eye": "assets/icons/eye.png"
+  },
+  "portrait": "assets/sprites/portrait-sol.png",
+  "license": "CC0-1.0"
+}

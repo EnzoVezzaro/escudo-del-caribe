@@ -1,0 +1,95 @@
+{
+  "image": "protagonist-pilot.png",
+  "frames": [
+    {
+      "id": "idle",
+      "x": 0,
+      "y": 0,
+      "w": 192,
+      "h": 240,
+      "pivot": [
+        96,
+        232
+      ]
+    },
+    {
+      "id": "walk-contact-a",
+      "x": 192,
+      "y": 0,
+      "w": 192,
+      "h": 240,
+      "pivot": [
+        96,
+        232
+      ]
+    },
+    {
+      "id": "walk-passing",
+      "x": 384,
+      "y": 0,
+      "w": 192,
+      "h": 240,
+      "pivot": [
+        96,
+        232
+      ]
+    },
+    {
+      "id": "walk-contact-b",
+      "x": 576,
+      "y": 0,
+      "w": 192,
+      "h": 240,
+      "pivot": [
+        96,
+        232
+      ]
+    },
+    {
+      "id": "ready",
+      "x": 0,
+      "y": 240,
+      "w": 192,
+      "h": 240,
+      "pivot": [
+        96,
+        232
+      ]
+    },
+    {
+      "id": "quick-step",
+      "x": 192,
+      "y": 240,
+      "w": 192,
+      "h": 240,
+      "pivot": [
+        96,
+        232
+      ]
+    },
+    {
+      "id": "interact",
+      "x": 384,
+      "y": 240,
+      "w": 192,
+      "h": 240,
+      "pivot": [
+        96,
+        232
+      ]
+    },
+    {
+      "id": "recover",
+      "x": 576,
+      "y": 240,
+      "w": 192,
+      "h": 240,
+      "pivot": [
+        96,
+        232
+      ]
+    }
+  ],
+  "direction": "right three-quarter only; further poses/directions required before release",
+  "sha256": "56bd13c6ae7c9bed1beadacf850623872d7d64e8836455fac239a4f298f6c8c3"
+}

@@ -1,0 +1,88 @@
+{
+ "status": "static candidates only; identities and era pending Dot review",
+ "rights": "project Canvas generations; no separate licence supplied",
+ "atlas": "masters.png",
+ "sha256": "89ca692b1a7d196ff30692c54be77a90df7fd035dfc28d0e2280a306ebd9c2d7",
+ "size": [
+  492,
+  164
+ ],
+ "root": [
+  80,
+  150
+ ],
+ "padding": 2,
+ "filter": "nearest",
+ "frames": {
+  "enemy-1": {
+   "node": "gen-enemy",
+   "sourceBox": [
+    18,
+    198,
+    600,
+    761
+   ],
+   "file": "enemy-1.png",
+   "sha256": "20e02b19082d4c9400f6a8f33cf02271cec9e55acdf3894d3cf6cf0e6ab4c05e",
+   "rect": [
+    2,
+    2,
+    160,
+    160
+   ]
+  },
+  "enemy-2": {
+   "node": "gen-enemy",
+   "sourceBox": [
+    616,
+    313,
+    976,
+    747
+   ],
+   "file": "enemy-2.png",
+   "sha256": "863fd89bad4c1748dfea7913cd989016c1e648d10a304f278ab6d9ac84b114a6",
+   "rect": [
+    166,
+    2,
+    160,
+    160
+   ]
+  },
+  "enemy-3": {
+   "node": "gen-enemy",
+   "sourceBox": [
+    994,
+    312,
+    1523,
+    765
+   ],
+   "file": "enemy-3.png",
+   "sha256": "1e3e2abf9c038177241165a4fa90031325fbdf423c9dc93c5650d349b0396639",
+   "rect": [
+    330,
+    2,
+    160,
+    160
+   ]
+  }
+ },
+ "sources": {
+  "gen-enemy": {
+   "node": "gen-enemy",
+   "title": "PRODUCIR · Enemigos ficticios",
+   "source": ".ohmygame/media/codex/codex-2026-12-28-63d2a3ad63.png",
+   "sourceHash": "63d2a3ad639195633bda58f0b9feb47843482207df739f44d4f0c4495c8e8bcd",
+   "mode": "RGB",
+   "provider": {
+    "provider": "codex-cli",
+    "id": "codex-image"
+   },
+   "prompt": "Original fantasy RPG creatures, three visually distinct roles (slow sentinel, fast evasive wisp, shield creature), HD-2D pixel-painted game sprite sheet with readable silhouettes, transparent, no human real-world targets or real weapons. Design fictional only and consistent with sunny tropical game.",
+   "references": [
+    "docs/production-reference/02-combat.jpg",
+    "docs/production-reference/11-boss-encounter-1.jpg"
+   ],
+   "status": "candidate-review"
+  }
+ }
+}

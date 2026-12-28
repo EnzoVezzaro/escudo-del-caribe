@@ -1,0 +1,72 @@
+{
+  "status": "candidate-review, static only, no historical likeness or reenactment",
+  "period": "1965–1984 visual studies; exact date and occupation must be checked against historical sources before use",
+  "sourceHash": "7e1158d0d4070716aac728f41e437eaabc1a3396f54c574e10e6d909f54ab121",
+  "provider": "chatgpt-imagegen—not Codex",
+  "root": [
+    80,
+    150
+  ],
+  "frames": {
+    "bureaucrat": {
+      "file": "bureaucrat.png",
+      "role": "Obstáculo burocrático ficticio",
+      "fictional": true,
+      "size": [
+        160,
+        160
+      ],
+      "sha256": "521c3239a88b1c41bbb20b262e386a10dfc265316b8540cbbed329191645b386"
+    },
+    "checkpoint-official": {
+      "file": "checkpoint-official.png",
+      "role": "Funcionario ficticio de acceso; diálogo y protección civil",
+      "fictional": true,
+      "size": [
+        160,
+        160
+      ],
+      "sha256": "fcf20e60a7923cd384460404e4fcb08471231782d1cacfb94cad65349a17c4f3"
+    },
+    "merchant": {
+      "file": "merchant.png",
+      "role": "Comerciante ficticio; economía y negociación",
+      "fictional": true,
+      "size": [
+        160,
+        160
+      ],
+      "sha256": "fee68182632b220c1f8dca67c4d97649ab1a7a2b786e2a3463f35efeb3f81ad5"
+    },
+    "collector": {
+      "file": "collector.png",
+      "role": "Cobrador ficticio; deuda y negociación",
+      "fictional": true,
+      "size": [
+        160,
+        160
+      ],
+      "sha256": "b348e712df61efbfa3bdbc7dcf73ce514891d40fa2f50469ac42a3d738865379"
+    },
+    "censor": {
+      "file": "censor.png",
+      "role": "Censor ficticio; memoria documental",
+      "fictional": true,
+      "size": [
+        160,
+        160
+      ],
+      "sha256": "5251cddd1be5e4587a1829521641399d5b5b72d2cc9cd016a0af4bd38a8eb094"
+    },
+    "masked-memory": {
+      "file": "masked-memory.png",
+      "role": "Figura simbólica de la memoria (fantasía contenida)",
+      "fictional": true,
+      "size": [
+        160,
+        160
+      ],
+      "sha256": "efb207d8c8c62c84b3768932e8e23dff361adf5972ab5f86583aad684fd1f201"
+    }
+  }
+}

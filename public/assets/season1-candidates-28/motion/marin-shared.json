@@ -1,0 +1,951 @@
+{
+ "atlas": "marin-shared.png",
+ "size": [
+  1968,
+  1148
+ ],
+ "sha256": "b8ab4e9edd0f14a7042d0fc24618b3259e01dd575c5558b06b94d2dab445e6c5",
+ "cell": [
+  160,
+  160
+ ],
+ "root": [
+  80,
+  150
+ ],
+ "padding": 2,
+ "filter": "nearest",
+ "clips": {
+  "tomas/idle-down-right": {
+   "id": "idle-down-right",
+   "action": "idle",
+   "direction": "down-right",
+   "loop": true,
+   "fps": 4,
+   "frames": [
+    {
+     "x": 2,
+     "y": 2,
+     "w": 160,
+     "h": 160,
+     "durationMs": 250,
+     "sourceBox": [
+      62,
+      19,
+      206,
+      305
+     ]
+    },
+    {
+     "x": 166,
+     "y": 2,
+     "w": 160,
+     "h": 160,
+     "durationMs": 250,
+     "sourceBox": [
+      317,
+      20,
+      459,
+      305
+     ]
+    }
+   ]
+  },
+  "tomas/walk-down-right": {
+   "id": "walk-down-right",
+   "action": "walk",
+   "direction": "down-right",
+   "loop": true,
+   "fps": 9,
+   "frames": [
+    {
+     "x": 2,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      544,
+      29,
+      713,
+      304
+     ]
+    },
+    {
+     "x": 166,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      828,
+      21,
+      951,
+      303
+     ]
+    },
+    {
+     "x": 330,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      1037,
+      31,
+      1221,
+      303
+     ]
+    },
+    {
+     "x": 494,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      73,
+      342,
+      204,
+      612
+     ]
+    }
+   ]
+  },
+  "tomas/run-down-right": {
+   "id": "run-down-right",
+   "action": "run",
+   "direction": "down-right",
+   "loop": true,
+   "fps": 13,
+   "frames": [
+    {
+     "x": 2,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      274,
+      354,
+      462,
+      612
+     ]
+    },
+    {
+     "x": 166,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      521,
+      352,
+      727,
+      573
+     ]
+    },
+    {
+     "x": 330,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      780,
+      358,
+      963,
+      615
+     ]
+    },
+    {
+     "x": 494,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      1030,
+      348,
+      1221,
+      570
+     ]
+    }
+   ]
+  },
+  "tomas/dodge-down-right": {
+   "id": "dodge-down-right",
+   "action": "dodge",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 12,
+   "frames": [
+    {
+     "x": 2,
+     "y": 494,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      17,
+      692,
+      207,
+      905
+     ]
+    },
+    {
+     "x": 166,
+     "y": 494,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      242,
+      692,
+      483,
+      900
+     ]
+    }
+   ]
+  },
+  "tomas/attack-down-right": {
+   "id": "attack-down-right",
+   "action": "attack",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 12,
+   "frames": [
+    {
+     "x": 2,
+     "y": 658,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      531,
+      652,
+      712,
+      906
+     ]
+    },
+    {
+     "x": 166,
+     "y": 658,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      765,
+      653,
+      996,
+      907
+     ]
+    },
+    {
+     "x": 330,
+     "y": 658,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      1008,
+      660,
+      1208,
+      908
+     ]
+    }
+   ]
+  },
+  "tomas/hurt-down-right": {
+   "id": "hurt-down-right",
+   "action": "hurt",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 9,
+   "frames": [
+    {
+     "x": 2,
+     "y": 822,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      25,
+      963,
+      218,
+      1229
+     ]
+    },
+    {
+     "x": 166,
+     "y": 822,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      280,
+      983,
+      454,
+      1230
+     ]
+    }
+   ]
+  },
+  "tomas/interact-down-right": {
+   "id": "interact-down-right",
+   "action": "interact",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 6,
+   "frames": [
+    {
+     "x": 2,
+     "y": 986,
+     "w": 160,
+     "h": 160,
+     "durationMs": 166.66666666666666,
+     "sourceBox": [
+      515,
+      974,
+      748,
+      1233
+     ]
+    },
+    {
+     "x": 166,
+     "y": 986,
+     "w": 160,
+     "h": 160,
+     "durationMs": 166.66666666666666,
+     "sourceBox": [
+      782,
+      970,
+      932,
+      1238
+     ]
+    }
+   ]
+  },
+  "lucia/idle-down-right": {
+   "id": "idle-down-right",
+   "action": "idle",
+   "direction": "down-right",
+   "loop": true,
+   "fps": 4,
+   "frames": [
+    {
+     "x": 658,
+     "y": 2,
+     "w": 160,
+     "h": 160,
+     "durationMs": 250,
+     "sourceBox": [
+      77,
+      20,
+      194,
+      303
+     ]
+    },
+    {
+     "x": 822,
+     "y": 2,
+     "w": 160,
+     "h": 160,
+     "durationMs": 250,
+     "sourceBox": [
+      330,
+      19,
+      445,
+      303
+     ]
+    }
+   ]
+  },
+  "lucia/walk-down-right": {
+   "id": "walk-down-right",
+   "action": "walk",
+   "direction": "down-right",
+   "loop": true,
+   "fps": 9,
+   "frames": [
+    {
+     "x": 658,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      545,
+      31,
+      701,
+      303
+     ]
+    },
+    {
+     "x": 822,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      813,
+      26,
+      935,
+      303
+     ]
+    },
+    {
+     "x": 986,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      1047,
+      32,
+      1222,
+      302
+     ]
+    },
+    {
+     "x": 1150,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      67,
+      342,
+      181,
+      614
+     ]
+    }
+   ]
+  },
+  "lucia/run-down-right": {
+   "id": "run-down-right",
+   "action": "run",
+   "direction": "down-right",
+   "loop": true,
+   "fps": 13,
+   "frames": [
+    {
+     "x": 658,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      274,
+      355,
+      453,
+      612
+     ]
+    },
+    {
+     "x": 822,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      519,
+      352,
+      720,
+      574
+     ]
+    },
+    {
+     "x": 986,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      780,
+      356,
+      947,
+      614
+     ]
+    },
+    {
+     "x": 1150,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      1029,
+      352,
+      1222,
+      575
+     ]
+    }
+   ]
+  },
+  "lucia/dodge-down-right": {
+   "id": "dodge-down-right",
+   "action": "dodge",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 12,
+   "frames": [
+    {
+     "x": 658,
+     "y": 494,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      16,
+      699,
+      208,
+      907
+     ]
+    },
+    {
+     "x": 822,
+     "y": 494,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      248,
+      694,
+      476,
+      906
+     ]
+    }
+   ]
+  },
+  "lucia/attack-down-right": {
+   "id": "attack-down-right",
+   "action": "attack",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 12,
+   "frames": [
+    {
+     "x": 658,
+     "y": 658,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      535,
+      660,
+      709,
+      907
+     ]
+    },
+    {
+     "x": 822,
+     "y": 658,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      766,
+      661,
+      985,
+      906
+     ]
+    },
+    {
+     "x": 986,
+     "y": 658,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      1015,
+      669,
+      1212,
+      908
+     ]
+    }
+   ]
+  },
+  "lucia/hurt-down-right": {
+   "id": "hurt-down-right",
+   "action": "hurt",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 9,
+   "frames": [
+    {
+     "x": 658,
+     "y": 822,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      37,
+      970,
+      227,
+      1236
+     ]
+    },
+    {
+     "x": 822,
+     "y": 822,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      261,
+      987,
+      436,
+      1236
+     ]
+    }
+   ]
+  },
+  "lucia/interact-down-right": {
+   "id": "interact-down-right",
+   "action": "interact",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 6,
+   "frames": [
+    {
+     "x": 658,
+     "y": 986,
+     "w": 160,
+     "h": 160,
+     "durationMs": 166.66666666666666,
+     "sourceBox": [
+      499,
+      983,
+      735,
+      1237
+     ]
+    },
+    {
+     "x": 822,
+     "y": 986,
+     "w": 160,
+     "h": 160,
+     "durationMs": 166.66666666666666,
+     "sourceBox": [
+      776,
+      977,
+      927,
+      1240
+     ]
+    }
+   ]
+  },
+  "samuel/idle-down-right": {
+   "id": "idle-down-right",
+   "action": "idle",
+   "direction": "down-right",
+   "loop": true,
+   "fps": 4,
+   "frames": [
+    {
+     "x": 1314,
+     "y": 2,
+     "w": 160,
+     "h": 160,
+     "durationMs": 250,
+     "sourceBox": [
+      79,
+      17,
+      189,
+      305
+     ]
+    },
+    {
+     "x": 1478,
+     "y": 2,
+     "w": 160,
+     "h": 160,
+     "durationMs": 250,
+     "sourceBox": [
+      330,
+      17,
+      432,
+      305
+     ]
+    }
+   ]
+  },
+  "samuel/walk-down-right": {
+   "id": "walk-down-right",
+   "action": "walk",
+   "direction": "down-right",
+   "loop": true,
+   "fps": 9,
+   "frames": [
+    {
+     "x": 1314,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      544,
+      26,
+      700,
+      306
+     ]
+    },
+    {
+     "x": 1478,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      818,
+      24,
+      917,
+      304
+     ]
+    },
+    {
+     "x": 1642,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      1034,
+      28,
+      1218,
+      305
+     ]
+    },
+    {
+     "x": 1806,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      70,
+      341,
+      170,
+      615
+     ]
+    }
+   ]
+  },
+  "samuel/run-down-right": {
+   "id": "run-down-right",
+   "action": "run",
+   "direction": "down-right",
+   "loop": true,
+   "fps": 13,
+   "frames": [
+    {
+     "x": 1314,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      275,
+      347,
+      442,
+      614
+     ]
+    },
+    {
+     "x": 1478,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      519,
+      347,
+      709,
+      584
+     ]
+    },
+    {
+     "x": 1642,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      781,
+      352,
+      933,
+      617
+     ]
+    },
+    {
+     "x": 1806,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      1025,
+      344,
+      1213,
+      577
+     ]
+    }
+   ]
+  },
+  "samuel/dodge-down-right": {
+   "id": "dodge-down-right",
+   "action": "dodge",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 12,
+   "frames": [
+    {
+     "x": 1314,
+     "y": 494,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      18,
+      688,
+      188,
+      906
+     ]
+    },
+    {
+     "x": 1478,
+     "y": 494,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      246,
+      685,
+      467,
+      906
+     ]
+    }
+   ]
+  },
+  "samuel/attack-down-right": {
+   "id": "attack-down-right",
+   "action": "attack",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 12,
+   "frames": [
+    {
+     "x": 1314,
+     "y": 658,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      527,
+      648,
+      706,
+      907
+     ]
+    },
+    {
+     "x": 1478,
+     "y": 658,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      762,
+      651,
+      980,
+      909
+     ]
+    },
+    {
+     "x": 1642,
+     "y": 658,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      1007,
+      658,
+      1199,
+      910
+     ]
+    }
+   ]
+  },
+  "samuel/hurt-down-right": {
+   "id": "hurt-down-right",
+   "action": "hurt",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 9,
+   "frames": [
+    {
+     "x": 1314,
+     "y": 822,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      32,
+      965,
+      206,
+      1235
+     ]
+    },
+    {
+     "x": 1478,
+     "y": 822,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      277,
+      978,
+      425,
+      1233
+     ]
+    }
+   ]
+  },
+  "samuel/interact-down-right": {
+   "id": "interact-down-right",
+   "action": "interact",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 6,
+   "frames": [
+    {
+     "x": 1314,
+     "y": 986,
+     "w": 160,
+     "h": 160,
+     "durationMs": 166.66666666666666,
+     "sourceBox": [
+      513,
+      972,
+      726,
+      1236
+     ]
+    },
+    {
+     "x": 1478,
+     "y": 986,
+     "w": 160,
+     "h": 160,
+     "durationMs": 166.66666666666666,
+     "sourceBox": [
+      781,
+      972,
+      927,
+      1238
+     ]
+    }
+   ]
+  }
+ },
+ "status": "directional candidates; source hashes and prompts in respective sidecars"
+}

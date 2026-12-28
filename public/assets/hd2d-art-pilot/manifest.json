@@ -1,0 +1,65 @@
+{
+  "source": "Original generated concept asset sheet following approved art direction; cropped assets are pilot, not yet integrated into runtime.",
+  "assets": {
+    "colonial-facade": {
+      "file": "public/assets/hd2d-art-pilot/colonial-facade.png",
+      "width": 439,
+      "height": 466,
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "e09aca64d4789afe909040b0f89864eec4cda73a6fccce8a0fb47ed1ca5038f9"
+    },
+    "terracotta-roof": {
+      "file": "public/assets/hd2d-art-pilot/terracotta-roof.png",
+      "width": 454,
+      "height": 331,
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "ab3535003b0ec1d76004b1bf93b4cbf149060b5e6c74d64b607f7410e9391789"
+    },
+    "market-stall": {
+      "file": "public/assets/hd2d-art-pilot/market-stall.png",
+      "width": 487,
+      "height": 365,
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "475868f691146e4301e4b5436942ae29f99c384961100a147823ea3f25700742"
+    },
+    "stone-fountain": {
+      "file": "public/assets/hd2d-art-pilot/stone-fountain.png",
+      "width": 442,
+      "height": 451,
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "sha256": "9a43fb851634b57111c32089c73fb1f2486385a0e7aedb3809c2f0079da5331b"
+    },
+    "caribbean-palm": {
+      "file": "public/assets/hd2d-art-pilot/caribbean-palm.png",
+      "width": 385,
+      "height": 523,
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "0f21ed475c4bb2a9742805b2b1441bf2ea75bd998bcc771ac108381a0080d5a3"
+    },
+    "bougainvillea-planter": {
+      "file": "public/assets/hd2d-art-pilot/bougainvillea-planter.png",
+      "width": 462,
+      "height": 412,
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "sha256": "f437b700da348349d160179696f51784ebf085f621e3a9a26f074513830ca2ae"
+    }
+  }
+}

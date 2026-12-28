@@ -1,0 +1,13 @@
+{
+  "logo": "logo.png",
+  "icon": "icon.png",
+  "favicon": "favicon.png",
+  "cover": "cover.jpg",
+  "source": "Approved cover 14; isolated regenerated emblem matching its composition, color and exact title. This is canonical artwork, not previous standalone mark.",
+  "hashes": {
+    "icon.png": "f96cd4674880472a50e07de1956c14bf26686406822c3899f9b805060835684f",
+    "favicon.png": "8b3f5ab79b5cd3763a5147412128e01c0290ff1ced3e70e74664bc9502695982",
+    "logo.png": "ec42a86d19eaa75d38164d801d9c05d66cc21402844b7058a0293c4e9ca60534",
+    "cover.jpg": "428fc3606dfa3fc55263171e8d02ac0332012b88137e31f1d6e828739842df42"
+  }
+}

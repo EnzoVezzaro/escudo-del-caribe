@@ -1,0 +1,342 @@
+{
+ "schema": "omg-sprite-atlas.v1",
+ "character": "lucia",
+ "reference": "public/assets/season1-candidates-28/cast/lucia.png",
+ "atlas": {
+  "width": 656,
+  "height": 1148,
+  "padding": 2,
+  "cellWidth": 160,
+  "cellHeight": 160,
+  "root": {
+   "x": 80,
+   "y": 150
+  },
+  "rgba": true,
+  "filter": "nearest"
+ },
+ "clips": [
+  {
+   "id": "idle-down-right",
+   "action": "idle",
+   "direction": "down-right",
+   "loop": true,
+   "fps": 4,
+   "frames": [
+    {
+     "x": 2,
+     "y": 2,
+     "w": 160,
+     "h": 160,
+     "durationMs": 250,
+     "sourceBox": [
+      77,
+      20,
+      194,
+      303
+     ]
+    },
+    {
+     "x": 166,
+     "y": 2,
+     "w": 160,
+     "h": 160,
+     "durationMs": 250,
+     "sourceBox": [
+      330,
+      19,
+      445,
+      303
+     ]
+    }
+   ]
+  },
+  {
+   "id": "walk-down-right",
+   "action": "walk",
+   "direction": "down-right",
+   "loop": true,
+   "fps": 9,
+   "frames": [
+    {
+     "x": 2,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      545,
+      31,
+      701,
+      303
+     ]
+    },
+    {
+     "x": 166,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      813,
+      26,
+      935,
+      303
+     ]
+    },
+    {
+     "x": 330,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      1047,
+      32,
+      1222,
+      302
+     ]
+    },
+    {
+     "x": 494,
+     "y": 166,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      67,
+      342,
+      181,
+      614
+     ]
+    }
+   ]
+  },
+  {
+   "id": "run-down-right",
+   "action": "run",
+   "direction": "down-right",
+   "loop": true,
+   "fps": 13,
+   "frames": [
+    {
+     "x": 2,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      274,
+      355,
+      453,
+      612
+     ]
+    },
+    {
+     "x": 166,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      519,
+      352,
+      720,
+      574
+     ]
+    },
+    {
+     "x": 330,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      780,
+      356,
+      947,
+      614
+     ]
+    },
+    {
+     "x": 494,
+     "y": 330,
+     "w": 160,
+     "h": 160,
+     "durationMs": 76.92307692307692,
+     "sourceBox": [
+      1029,
+      352,
+      1222,
+      575
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dodge-down-right",
+   "action": "dodge",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 12,
+   "frames": [
+    {
+     "x": 2,
+     "y": 494,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      16,
+      699,
+      208,
+      907
+     ]
+    },
+    {
+     "x": 166,
+     "y": 494,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      248,
+      694,
+      476,
+      906
+     ]
+    }
+   ]
+  },
+  {
+   "id": "attack-down-right",
+   "action": "attack",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 12,
+   "frames": [
+    {
+     "x": 2,
+     "y": 658,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      535,
+      660,
+      709,
+      907
+     ]
+    },
+    {
+     "x": 166,
+     "y": 658,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      766,
+      661,
+      985,
+      906
+     ]
+    },
+    {
+     "x": 330,
+     "y": 658,
+     "w": 160,
+     "h": 160,
+     "durationMs": 83.33333333333333,
+     "sourceBox": [
+      1015,
+      669,
+      1212,
+      908
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hurt-down-right",
+   "action": "hurt",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 9,
+   "frames": [
+    {
+     "x": 2,
+     "y": 822,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      37,
+      970,
+      227,
+      1236
+     ]
+    },
+    {
+     "x": 166,
+     "y": 822,
+     "w": 160,
+     "h": 160,
+     "durationMs": 111.11111111111111,
+     "sourceBox": [
+      261,
+      987,
+      436,
+      1236
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interact-down-right",
+   "action": "interact",
+   "direction": "down-right",
+   "loop": false,
+   "fps": 6,
+   "frames": [
+    {
+     "x": 2,
+     "y": 986,
+     "w": 160,
+     "h": 160,
+     "durationMs": 166.66666666666666,
+     "sourceBox": [
+      499,
+      983,
+      735,
+      1237
+     ]
+    },
+    {
+     "x": 166,
+     "y": 986,
+     "w": 160,
+     "h": 160,
+     "durationMs": 166.66666666666666,
+     "sourceBox": [
+      776,
+      977,
+      927,
+      1240
+     ]
+    }
+   ]
+  }
+ ],
+ "qa": {
+  "status": "candidate",
+  "pixelsInspected": false,
+  "gameplayVerified": false
+ },
+ "note": "Motion candidate; visual review pending. Last idle variant excluded. Source reference is the original Marin group; individual PNG is a normalized derivative.",
+ "source": ".ohmygame/media/codex/codex-2026-12-28-edc2507569.png",
+ "sourceHash": "edc25075695b99bc171b91fdd51b47a8e2157fa26c636a834157cc5b7673f124",
+ "prompt": "Create a sprite sheet showing ONLY the middle woman in red kerchief and red floral skirt from the FIRST reference. Exact same identity and wardrobe as first image. Use SECOND image for poses and spacing ONLY, no traits of the man, no hat no moustache. Twenty separated full body figures, 5 across x 4 rows, green screen solid pure #00ff00, no shadows no labels or grid. Same height and direction three-quarter toward right. Match poses and order in second image exactly: idle pair then three walking poses, next row fourth walk then four runs, next row two dodges then three unarmed punch poses, last row recoil, recover, reach, withdraw, idle. Painted pixel HD-2D, each silhouette separate. ",
+ "provider": "codex/codex-image",
+ "image": "lucia.png",
+ "sha256": "365cc8203ce961091bfb37bff50bf14e93f53b6166fcbb240f2536a5667611fb"
+}

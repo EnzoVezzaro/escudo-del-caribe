@@ -1,1 +1,24 @@
-{"name":"escudo-del-caribe","version":"0.3.1","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.js","check":"node --check src/app.js && node --check src/engine.js && node --check src/progression.js && node --check content/campaign-do.js && node --check content/season-one-finale.js"},"engines":{"node":">=20"}}
+{
+  "name": "escudo-del-caribe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Escudo del Caribe — aventura de acción roguelite HD-2D (Three.js + pixel art CC0) sobre memoria histórica caribeña verificada (1965–2026).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js",
+    "check": "node scripts/check-syntax.mjs",
+    "sprites": "python3 scripts/generate-sprites.py && python3 scripts/reparto.py && python3 scripts/ecos.py"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.6"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

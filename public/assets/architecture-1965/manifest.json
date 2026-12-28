@@ -1,0 +1,121 @@
+{
+  "provider": "Google Flow, Create Image, original material atlas generated with user-authorized style reference (not copied into runtime)",
+  "source": ".ohmygame/media/dot/architecture-1965-original.png",
+  "sourceSha256": "e81d5986946bd791de94ae81777edeb9afdfaacc7a3f5b19c6ce6191e81f76ae",
+  "rights": "Generated for Escudo del Caribe; commercial terms review pending before public release",
+  "reference": "docs/production-reference/01-city-exploration.jpg",
+  "materials": {
+    "ivory-facade": {
+      "path": "ivory-facade.webp",
+      "sourceBox": [
+        1,
+        76,
+        511,
+        511
+      ],
+      "size": [
+        510,
+        435
+      ],
+      "sha256": "4c85440c81a07514e18be86778d22a0d2693f86420513e5bdc932a924979ebba"
+    },
+    "market-facade": {
+      "path": "market-facade.webp",
+      "sourceBox": [
+        513,
+        0,
+        1023,
+        511
+      ],
+      "size": [
+        510,
+        511
+      ],
+      "sha256": "574ae2d7092e23d4ad60a4ca0a7978bcdd6c8a58757ad6a54d6da14f8a62811c"
+    },
+    "roof-tiles": {
+      "path": "roof-tiles.webp",
+      "sourceBox": [
+        6,
+        517,
+        506,
+        1018
+      ],
+      "size": [
+        500,
+        501
+      ],
+      "sha256": "d4a965d46dff1726c70dae408e2eb9221715dbe1700763892e95b472efef700f"
+    },
+    "cobblestone": {
+      "path": "cobblestone.webp",
+      "sourceBox": [
+        517,
+        518,
+        1018,
+        1018
+      ],
+      "size": [
+        501,
+        500
+      ],
+      "sha256": "61318f86bfaef13ee63a87587e7961fc338710081574e2463aaab9b81c378892"
+    },
+    "plaster": {
+      "path": "plaster.webp",
+      "sourceBox": [
+        1,
+        83,
+        31,
+        195
+      ],
+      "size": [
+        30,
+        112
+      ],
+      "sha256": "9bc49235c4d38a67ee875e61db9accd75325b91a3ba82a89d4c419c4c22246d9"
+    },
+    "awning": {
+      "path": "awning.webp",
+      "sourceBox": [
+        541,
+        305,
+        845,
+        357
+      ],
+      "size": [
+        304,
+        52
+      ],
+      "sha256": "12f1915bcbde5cfa26d48920fc103dc70fd3273e6e767713b7d38d8fee3fbd67"
+    },
+    "stone-base": {
+      "path": "stone-base.webp",
+      "sourceBox": [
+        6,
+        454,
+        505,
+        510
+      ],
+      "size": [
+        499,
+        56
+      ],
+      "sha256": "c3a8e2ce19c1bac78681582a8304bfb064cd45b046e248b8555a316b579cd9db"
+    },
+    "weathered-side": {
+      "path": "weathered-side.webp",
+      "sourceBox": [
+        519,
+        74,
+        539,
+        283
+      ],
+      "size": [
+        20,
+        209
+      ],
+      "sha256": "b93f9296a7126fcdc9085f213e519dd67d7cc7009c808e94f77314b98d144aa8"
+    }
+  }
+}

@@ -1,0 +1,962 @@
+{
+ "node": "gen-level-m2",
+ "title": "PRODUCIR · 1966 · Santo Domingo",
+ "source": ".ohmygame/media/codex/codex-2026-12-28-51f16c6b17.png",
+ "sourceHash": "51f16c6b17495557fc9c23d4b477e57ba788ba5702ac346bf07c9d42045209ca",
+ "mode": "RGB",
+ "provider": {
+  "provider": "codex-cli",
+  "id": "codex-image"
+ },
+ "prompt": "Original HD-2D modular environment asset design sheet for an adventure game, Santo Domingo 1966: archivo, radio, correos, calles. Isolated architectural facade modules, props, roads, vegetation and terrain elevations, not a screenshot or static background. Painted rich material, coherent human scale, warm light, period-appropriate detail, use as source for navigable 3D scene, no text. Gameplay mood: memoria y documentación. Historical context documented separately; fictional gameplay, never recreate a real-world attack.",
+ "references": [
+  "docs/production-reference/01-city-exploration.jpg",
+  "docs/production-reference/18-wide-world.jpg"
+ ],
+ "status": "candidate-review",
+ "items": [
+  {
+   "file": "003.png",
+   "box": [
+    1369,
+    354,
+    1525,
+    481
+   ],
+   "size": [
+    164,
+    135
+   ],
+   "anchor": [
+    82,
+    131
+   ],
+   "sha256": "bc0edc7ef5e72cb24737eb8159f6163c5f60dfedcb6a5b0e0132a3c896030b25",
+   "area": 13719,
+   "id": "m2-003"
+  },
+  {
+   "file": "004.png",
+   "box": [
+    638,
+    359,
+    754,
+    521
+   ],
+   "size": [
+    124,
+    170
+   ],
+   "anchor": [
+    62,
+    166
+   ],
+   "sha256": "0b5731b6639819586fb119b11a70534b18e7a8f8261cd4afe46e34a7b65f653d",
+   "area": 13199,
+   "id": "m2-004"
+  },
+  {
+   "file": "005.png",
+   "box": [
+    157,
+    362,
+    283,
+    523
+   ],
+   "size": [
+    134,
+    169
+   ],
+   "anchor": [
+    67,
+    165
+   ],
+   "sha256": "1946615eb175584e9310ab3e1594d3f8418e306ec854ea3d054e413e09025f8e",
+   "area": 13008,
+   "id": "m2-005"
+  },
+  {
+   "file": "006.png",
+   "box": [
+    1063,
+    364,
+    1221,
+    501
+   ],
+   "size": [
+    166,
+    145
+   ],
+   "anchor": [
+    83,
+    141
+   ],
+   "sha256": "38ad96bc1049ac5be12a0d2bfd28210dabf8b3bce5aada55666ea5722d1d643c",
+   "area": 9870,
+   "id": "m2-006"
+  },
+  {
+   "file": "007.png",
+   "box": [
+    1222,
+    365,
+    1373,
+    484
+   ],
+   "size": [
+    159,
+    127
+   ],
+   "anchor": [
+    79,
+    123
+   ],
+   "sha256": "50628e30151f3f92c0e59bb270320312574d376935572416e95245efddaeb67a",
+   "area": 12730,
+   "id": "m2-007"
+  },
+  {
+   "file": "008.png",
+   "box": [
+    396,
+    368,
+    487,
+    513
+   ],
+   "size": [
+    99,
+    153
+   ],
+   "anchor": [
+    49,
+    149
+   ],
+   "sha256": "0ae6e9a0bc7200c7afb060c9e54e7f7f3b6c92bee678838a00d46d4df3f7a20e",
+   "area": 9844,
+   "id": "m2-008"
+  },
+  {
+   "file": "009.png",
+   "box": [
+    504,
+    370,
+    625,
+    500
+   ],
+   "size": [
+    129,
+    138
+   ],
+   "anchor": [
+    64,
+    134
+   ],
+   "sha256": "99e3968078facf1f87849c4f6714d6c86ef687e86d5698d49452690fa0125b1e",
+   "area": 12480,
+   "id": "m2-009"
+  },
+  {
+   "file": "010.png",
+   "box": [
+    772,
+    370,
+    895,
+    512
+   ],
+   "size": [
+    131,
+    150
+   ],
+   "anchor": [
+    65,
+    146
+   ],
+   "sha256": "019ab56377d3f7ee45e74629ff9f9aa591e1572eea26f1482928ff948040be3d",
+   "area": 11335,
+   "id": "m2-010"
+  },
+  {
+   "file": "011.png",
+   "box": [
+    976,
+    378,
+    1055,
+    498
+   ],
+   "size": [
+    87,
+    128
+   ],
+   "anchor": [
+    43,
+    124
+   ],
+   "sha256": "105aa427f79a91612dc73819aa7f7d457eb12ee7bbf29693ba15fcf48d90abfd",
+   "area": 7564,
+   "id": "m2-011"
+  },
+  {
+   "file": "012.png",
+   "box": [
+    284,
+    381,
+    389,
+    519
+   ],
+   "size": [
+    113,
+    146
+   ],
+   "anchor": [
+    56,
+    142
+   ],
+   "sha256": "d6b23dcb9bff2567d5d9efe58b6a6c347554518bc93bee504950308f8fa36717",
+   "area": 10088,
+   "id": "m2-012"
+  },
+  {
+   "file": "013.png",
+   "box": [
+    905,
+    384,
+    965,
+    494
+   ],
+   "size": [
+    68,
+    118
+   ],
+   "anchor": [
+    34,
+    114
+   ],
+   "sha256": "8de89218b87359463dfb38b4f8ecc46036e17e8eda24eca42515b7803784fdfe",
+   "area": 5244,
+   "id": "m2-013"
+  },
+  {
+   "file": "014.png",
+   "box": [
+    1235,
+    487,
+    1306,
+    662
+   ],
+   "size": [
+    79,
+    183
+   ],
+   "anchor": [
+    39,
+    179
+   ],
+   "sha256": "3ec463aa3659ac19b259b1d40e78b294bd1bcc4864310b72ecabba27d1117be4",
+   "area": 3929,
+   "id": "m2-014"
+  },
+  {
+   "file": "015.png",
+   "box": [
+    1292,
+    494,
+    1352,
+    673
+   ],
+   "size": [
+    68,
+    187
+   ],
+   "anchor": [
+    34,
+    183
+   ],
+   "sha256": "94165c18c7752609bc37f2da572fcb1215c6e3e1aab77554e3c60fabe843516e",
+   "area": 3296,
+   "id": "m2-015"
+  },
+  {
+   "file": "016.png",
+   "box": [
+    1360,
+    505,
+    1460,
+    649
+   ],
+   "size": [
+    108,
+    152
+   ],
+   "anchor": [
+    54,
+    148
+   ],
+   "sha256": "5014522c67a39ad7b43f0f0e9149496e4a4936ce81601548f69dca260f19afae",
+   "area": 4548,
+   "id": "m2-016"
+  },
+  {
+   "file": "017.png",
+   "box": [
+    1457,
+    525,
+    1527,
+    662
+   ],
+   "size": [
+    78,
+    145
+   ],
+   "anchor": [
+    39,
+    141
+   ],
+   "sha256": "1db56e72c451f1aabdb6d321fd0a5ddfa69ff20bada3e9d3047ce144d6f749d6",
+   "area": 2831,
+   "id": "m2-017"
+  },
+  {
+   "file": "018.png",
+   "box": [
+    463,
+    526,
+    545,
+    631
+   ],
+   "size": [
+    90,
+    113
+   ],
+   "anchor": [
+    45,
+    109
+   ],
+   "sha256": "c0556ad59d5333b7fe501e78c404049292ead75379ffc371b237148d55b6a849",
+   "area": 3899,
+   "id": "m2-018"
+  },
+  {
+   "file": "019.png",
+   "box": [
+    549,
+    533,
+    697,
+    630
+   ],
+   "size": [
+    156,
+    105
+   ],
+   "anchor": [
+    78,
+    101
+   ],
+   "sha256": "5464cf763ddafefb1390786f159fdb2f540beffc4a6e412f443c74befffc2f11",
+   "area": 9144,
+   "id": "m2-019"
+  },
+  {
+   "file": "020.png",
+   "box": [
+    180,
+    538,
+    322,
+    633
+   ],
+   "size": [
+    150,
+    103
+   ],
+   "anchor": [
+    75,
+    99
+   ],
+   "sha256": "5ea5b6e94ee70f5da593c55d23dfa7cd31edcfbb71785315a6a078d71d3c0fa1",
+   "area": 9056,
+   "id": "m2-020"
+  },
+  {
+   "file": "021.png",
+   "box": [
+    703,
+    541,
+    860,
+    633
+   ],
+   "size": [
+    165,
+    100
+   ],
+   "anchor": [
+    82,
+    96
+   ],
+   "sha256": "9fbf17985cd17e55b4eb5d5cb11837c132f63504bfd004521302342bbfcd5c14",
+   "area": 9247,
+   "id": "m2-021"
+  },
+  {
+   "file": "022.png",
+   "box": [
+    8,
+    542,
+    169,
+    644
+   ],
+   "size": [
+    169,
+    110
+   ],
+   "anchor": [
+    84,
+    106
+   ],
+   "sha256": "462dd4ac972d3f8e25372e1c7fffd4b8dc833108ba00cf396f98fd3dcae31b62",
+   "area": 12672,
+   "id": "m2-022"
+  },
+  {
+   "file": "023.png",
+   "box": [
+    981,
+    544,
+    1173,
+    630
+   ],
+   "size": [
+    200,
+    94
+   ],
+   "anchor": [
+    100,
+    90
+   ],
+   "sha256": "aa004563be7ee7188fa513284d8ccc4e641af593b02de8ba46ff95b290836302",
+   "area": 11132,
+   "id": "m2-023"
+  },
+  {
+   "file": "024.png",
+   "box": [
+    326,
+    563,
+    456,
+    634
+   ],
+   "size": [
+    138,
+    79
+   ],
+   "anchor": [
+    69,
+    75
+   ],
+   "sha256": "c6df0943ccf9a5806a9c7f5dcc408c42f538cb25be312476dfdc4a8b70efc0e8",
+   "area": 6265,
+   "id": "m2-024"
+  },
+  {
+   "file": "025.png",
+   "box": [
+    862,
+    566,
+    984,
+    624
+   ],
+   "size": [
+    130,
+    66
+   ],
+   "anchor": [
+    65,
+    62
+   ],
+   "sha256": "5cc2d6d2920f340b9ab9b8a750f8ab867a5d2fe7beb7f7cad7fdb71a7ea271f3",
+   "area": 3925,
+   "id": "m2-025"
+  },
+  {
+   "file": "026.png",
+   "box": [
+    1167,
+    583,
+    1256,
+    646
+   ],
+   "size": [
+    97,
+    71
+   ],
+   "anchor": [
+    48,
+    67
+   ],
+   "sha256": "aa3ddddefd14b8d8aeca6ae073d3425365d17e5ab05e73ce00e99fa8893edfff",
+   "area": 2620,
+   "id": "m2-026"
+  },
+  {
+   "file": "027.png",
+   "box": [
+    9,
+    640,
+    358,
+    754
+   ],
+   "size": [
+    357,
+    122
+   ],
+   "anchor": [
+    178,
+    118
+   ],
+   "sha256": "3c986ace4837452670beecc13cb3dd02aa6e5efdb3f21e22e342a44a6c4d50be",
+   "area": 21463,
+   "id": "m2-027"
+  },
+  {
+   "file": "028.png",
+   "box": [
+    915,
+    646,
+    1091,
+    736
+   ],
+   "size": [
+    184,
+    98
+   ],
+   "anchor": [
+    92,
+    94
+   ],
+   "sha256": "eed903bb6b49e8cf72b0c3af53bfe0d8ed6ab97372e8324b6e8a2a921184583c",
+   "area": 4389,
+   "id": "m2-028"
+  },
+  {
+   "file": "029.png",
+   "box": [
+    563,
+    648,
+    748,
+    747
+   ],
+   "size": [
+    193,
+    107
+   ],
+   "anchor": [
+    96,
+    103
+   ],
+   "sha256": "d876af407c2fb9a3a878727f5589badfee742821f69be5962dd974020abbbe22",
+   "area": 9719,
+   "id": "m2-029"
+  },
+  {
+   "file": "030.png",
+   "box": [
+    340,
+    652,
+    572,
+    750
+   ],
+   "size": [
+    240,
+    106
+   ],
+   "anchor": [
+    120,
+    102
+   ],
+   "sha256": "d876cdd17cbd86872872c397e0f2ffd8d4643391818f3e03d528bd3c4286c22b",
+   "area": 11970,
+   "id": "m2-030"
+  },
+  {
+   "file": "031.png",
+   "box": [
+    743,
+    653,
+    916,
+    730
+   ],
+   "size": [
+    181,
+    85
+   ],
+   "anchor": [
+    90,
+    81
+   ],
+   "sha256": "2bd6436eb77466c4d1b0af94794442cc57c3f4e6a21c89def9378893cd727c88",
+   "area": 6136,
+   "id": "m2-031"
+  },
+  {
+   "file": "032.png",
+   "box": [
+    1099,
+    657,
+    1266,
+    748
+   ],
+   "size": [
+    175,
+    99
+   ],
+   "anchor": [
+    87,
+    95
+   ],
+   "sha256": "540d6bbe802ba8511f44b96f3bd12ce244b6dac5f9e6dcfac0c6187819826f16",
+   "area": 4922,
+   "id": "m2-032"
+  },
+  {
+   "file": "033.png",
+   "box": [
+    1270,
+    673,
+    1513,
+    740
+   ],
+   "size": [
+    251,
+    75
+   ],
+   "anchor": [
+    125,
+    71
+   ],
+   "sha256": "9689beec5802bd0b7a95ab31fb862fbd0062aaa73c2b153ec54c4d71b3f727bc",
+   "area": 8649,
+   "id": "m2-033"
+  },
+  {
+   "file": "034.png",
+   "box": [
+    1037,
+    744,
+    1296,
+    848
+   ],
+   "size": [
+    267,
+    112
+   ],
+   "anchor": [
+    133,
+    108
+   ],
+   "sha256": "f9b7764ea9e44b57b13b869c119076b6b06e71deb5186415ef4d0353507a8586",
+   "area": 12331,
+   "id": "m2-034"
+  },
+  {
+   "file": "035.png",
+   "box": [
+    27,
+    750,
+    239,
+    840
+   ],
+   "size": [
+    220,
+    98
+   ],
+   "anchor": [
+    110,
+    94
+   ],
+   "sha256": "fb4bbe2d84f5f0647eac869c8e6417cb5ce13b8caf33dfbf56bc4fab55330f6b",
+   "area": 9984,
+   "id": "m2-035"
+  },
+  {
+   "file": "036.png",
+   "box": [
+    493,
+    753,
+    739,
+    850
+   ],
+   "size": [
+    254,
+    105
+   ],
+   "anchor": [
+    127,
+    101
+   ],
+   "sha256": "64ff0bd3b3a0d17188d74a8ea5cfc5c22fe5eb5ae4b71b71bb8e74615032e172",
+   "area": 13776,
+   "id": "m2-036"
+  },
+  {
+   "file": "037.png",
+   "box": [
+    755,
+    756,
+    1032,
+    851
+   ],
+   "size": [
+    285,
+    103
+   ],
+   "anchor": [
+    142,
+    99
+   ],
+   "sha256": "95d12946505db6366ab29d33b5c8c460135395d57049815a82641da6ba04ffd9",
+   "area": 18317,
+   "id": "m2-037"
+  },
+  {
+   "file": "038.png",
+   "box": [
+    253,
+    762,
+    489,
+    855
+   ],
+   "size": [
+    244,
+    101
+   ],
+   "anchor": [
+    122,
+    97
+   ],
+   "sha256": "0d519b45f7ad30bece1bcf9eff16687ee8eacc5d370f281800c21be195ec3862",
+   "area": 12600,
+   "id": "m2-038"
+  },
+  {
+   "file": "039.png",
+   "box": [
+    1322,
+    767,
+    1508,
+    814
+   ],
+   "size": [
+    194,
+    55
+   ],
+   "anchor": [
+    97,
+    51
+   ],
+   "sha256": "bf9f2ad4c51053348c6605cbf21409fe7d6f3535cc276444042de27b78aa731f",
+   "area": 5534,
+   "id": "m2-039"
+  },
+  {
+   "file": "040.png",
+   "box": [
+    15,
+    834,
+    237,
+    1018
+   ],
+   "size": [
+    230,
+    192
+   ],
+   "anchor": [
+    115,
+    188
+   ],
+   "sha256": "e8518594ac2739e565a0dcfc1077245a37970eac48906000f260bc8c0104f964",
+   "area": 21477,
+   "id": "m2-040"
+  },
+  {
+   "file": "041.png",
+   "box": [
+    379,
+    856,
+    586,
+    1010
+   ],
+   "size": [
+    215,
+    162
+   ],
+   "anchor": [
+    107,
+    158
+   ],
+   "sha256": "ce82af0586a1abe9c8813630b91ccf915e3387270a3f86f3f99625428b8e735b",
+   "area": 18234,
+   "id": "m2-041"
+  },
+  {
+   "file": "042.png",
+   "box": [
+    240,
+    877,
+    365,
+    1008
+   ],
+   "size": [
+    133,
+    139
+   ],
+   "anchor": [
+    66,
+    135
+   ],
+   "sha256": "18a11ffbe0061c1f0d8a74ed46f5b7325c82bed7f05fdef53c812f3d20d2a087",
+   "area": 8921,
+   "id": "m2-042"
+  },
+  {
+   "file": "043.png",
+   "box": [
+    1156,
+    877,
+    1307,
+    1000
+   ],
+   "size": [
+    159,
+    131
+   ],
+   "anchor": [
+    79,
+    127
+   ],
+   "sha256": "c4013136e30ed6fc0215de519f7db0d6d778a7cda1f6489c7e64e287fcb0dc3e",
+   "area": 10892,
+   "id": "m2-043"
+  },
+  {
+   "file": "044.png",
+   "box": [
+    1033,
+    878,
+    1162,
+    1004
+   ],
+   "size": [
+    137,
+    134
+   ],
+   "anchor": [
+    68,
+    130
+   ],
+   "sha256": "a7c158b3302ac2c9639201c07e1664d9e67695e0cdcc17f83a6d31e74cab5ce7",
+   "area": 9764,
+   "id": "m2-044"
+  },
+  {
+   "file": "045.png",
+   "box": [
+    1434,
+    878,
+    1516,
+    997
+   ],
+   "size": [
+    90,
+    127
+   ],
+   "anchor": [
+    45,
+    123
+   ],
+   "sha256": "0997c4c98d0d5f0678d733984023f6b2d1c10ae62734cb16c2d6c6f5b787f2b1",
+   "area": 5315,
+   "id": "m2-045"
+  },
+  {
+   "file": "046.png",
+   "box": [
+    575,
+    888,
+    760,
+    1007
+   ],
+   "size": [
+    193,
+    127
+   ],
+   "anchor": [
+    96,
+    123
+   ],
+   "sha256": "3fbe4e842da075203d0ed8f9ef94f8a2329351393d101824957b771578f600b1",
+   "area": 13808,
+   "id": "m2-046"
+  },
+  {
+   "file": "047.png",
+   "box": [
+    892,
+    888,
+    1018,
+    995
+   ],
+   "size": [
+    134,
+    115
+   ],
+   "anchor": [
+    67,
+    111
+   ],
+   "sha256": "1c099a017c37e26b3993d60820dcd8e880a1f6b4c21333ca9f4ee8fb2e8b501f",
+   "area": 8192,
+   "id": "m2-047"
+  },
+  {
+   "file": "048.png",
+   "box": [
+    1297,
+    891,
+    1440,
+    1000
+   ],
+   "size": [
+    151,
+    117
+   ],
+   "anchor": [
+    75,
+    113
+   ],
+   "sha256": "e4386e4b30d754aa13c227d131c6d9ff7013612fb8b9e1aa9e908fecc91b8a80",
+   "area": 9804,
+   "id": "m2-048"
+  },
+  {
+   "file": "049.png",
+   "box": [
+    762,
+    907,
+    888,
+    998
+   ],
+   "size": [
+    134,
+    99
+   ],
+   "anchor": [
+    67,
+    95
+   ],
+   "sha256": "bd21cc52620298a0ac382f92a3f5f6b0c5377f58c210d18a9ec0bde580f073a3",
+   "area": 7904,
+   "id": "m2-049"
+  }
+ ],
+ "anchorUnits": "pixels top left; base center suggested",
+ "review": "individual RGBA candidates; reject fragments and merged clusters before integration",
+ "method": "background colour segmentation and connected components; no redraw"
+}

@@ -1,0 +1,175 @@
+{
+  "status": "candidate; compare identity to cast masters before visual approval",
+  "usage": "rectangular illustrated portrait with intentional gradient background, HUD and family cards; never use as world sprite",
+  "sourceSha256": "20a46e9723766257dfe47e0e7ad571fbd89002fac5b77e1f5dfb2959460f8509",
+  "portraits": {
+    "tomas": {
+      "file": "tomas.webp",
+      "size": [
+        340,
+        256
+      ],
+      "sourceBox": [
+        273,
+        0,
+        613,
+        256
+      ],
+      "sha256": "b2e845ea00ecf2a503a30da4754ad1249a1ab5ca7ec7bf5cde579415c17be41b"
+    },
+    "lucia": {
+      "file": "lucia.webp",
+      "size": [
+        340,
+        256
+      ],
+      "sourceBox": [
+        602,
+        0,
+        942,
+        256
+      ],
+      "sha256": "92cbc42bd89a0a182d09736d72de7961ca01373c9d8840c1b26bbc154e2a0f24"
+    },
+    "samuel": {
+      "file": "samuel.webp",
+      "size": [
+        340,
+        256
+      ],
+      "sourceBox": [
+        912,
+        0,
+        1252,
+        256
+      ],
+      "sha256": "1901482330018ef5cda1ca08ebf2cec865b01c4b46d0e00516814be95caf7193"
+    },
+    "efrain": {
+      "file": "efrain.webp",
+      "size": [
+        340,
+        256
+      ],
+      "sourceBox": [
+        273,
+        256,
+        613,
+        512
+      ],
+      "sha256": "06f93301390d0023a77d05010c5300f81ab7161bd2516a3de804871d14890178"
+    },
+    "valentina": {
+      "file": "valentina.webp",
+      "size": [
+        340,
+        256
+      ],
+      "sourceBox": [
+        602,
+        256,
+        942,
+        512
+      ],
+      "sha256": "a339d210957c551493efd7e6f1397cfeed504d83401cb494b74b81a3af8b4d7c"
+    },
+    "camila": {
+      "file": "camila.webp",
+      "size": [
+        340,
+        256
+      ],
+      "sourceBox": [
+        912,
+        256,
+        1252,
+        512
+      ],
+      "sha256": "e3933bfbbd6bfc1e4d3df5af8d3830a11caaff6408f33a8c90be771aad000173"
+    },
+    "aurora": {
+      "file": "aurora.webp",
+      "size": [
+        340,
+        256
+      ],
+      "sourceBox": [
+        273,
+        512,
+        613,
+        768
+      ],
+      "sha256": "dfb9f99cd6fbc6e98c90f4d9fe77e0540b4b8b499e96615e9b8e312933bc7e78"
+    },
+    "anibal": {
+      "file": "anibal.webp",
+      "size": [
+        340,
+        256
+      ],
+      "sourceBox": [
+        602,
+        512,
+        942,
+        768
+      ],
+      "sha256": "3375f5e7fe0d731e0a7eee4c3b9a5658acaa5306af055752364ebaa0781172ee"
+    },
+    "beatriz": {
+      "file": "beatriz.webp",
+      "size": [
+        340,
+        256
+      ],
+      "sourceBox": [
+        912,
+        512,
+        1252,
+        768
+      ],
+      "sha256": "4822aee5f7231c379544b2818b84a0d7b6ddadc29a11833ca6f7f96ddb3ca042"
+    },
+    "lora1934": {
+      "file": "lora1934.webp",
+      "size": [
+        340,
+        256
+      ],
+      "sourceBox": [
+        273,
+        768,
+        613,
+        1024
+      ],
+      "sha256": "f65a8f89678e442e2c3b505a1d4277b60d7bfcb01a42448c2554825145383bed"
+    },
+    "lora1938": {
+      "file": "lora1938.webp",
+      "size": [
+        340,
+        256
+      ],
+      "sourceBox": [
+        602,
+        768,
+        942,
+        1024
+      ],
+      "sha256": "708a206e355f31d056618090bd6fbb89ff9a59406699249cda887cabcba58783"
+    },
+    "lora1943": {
+      "file": "lora1943.webp",
+      "size": [
+        340,
+        256
+      ],
+      "sourceBox": [
+        912,
+        768,
+        1252,
+        1024
+      ],
+      "sha256": "2d4189eb9f5ec1b37109dc4096cf219fad20c1c0d9ad378f0b74ced167b91de2"
+    }
+  }
+}

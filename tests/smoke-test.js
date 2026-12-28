@@ -1,1 +1,0 @@
-import{campaign as c}from'../content/campaign-do.js';import{newGame,validateCampaign,choose,eventChoice}from'../src/engine.js';validateCampaign(c);let s=newGame(c);for(const id of ['relief','dialogue','audit','regional'])choose(c,s,id);if(!s.pending)throw Error('Round/event smoke failed');eventChoice(s,0);console.log('PASS: campaign, policy loop and event resolution');

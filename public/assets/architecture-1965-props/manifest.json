@@ -1,0 +1,90 @@
+{
+  "sourceSha256": "99818a35b6dd1b5d5b2501beec4d19c2b9f0ba954aa0c943aab7dce8d90527a1",
+  "sourceSize": [
+    1024,
+    1024
+  ],
+  "provider": "Google Flow; original generated keyed art; references used only to inform art direction",
+  "items": {
+    "palm": {
+      "path": "palm.png",
+      "sourceCell": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "trim": [
+        97,
+        32,
+        424,
+        479
+      ],
+      "size": [
+        339,
+        459
+      ],
+      "sha256": "1092671feed651283bd9f2cb2139b540ada9a7344ef83f8c4ee7b3c4ce819228"
+    },
+    "fountain": {
+      "path": "fountain.png",
+      "sourceCell": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "trim": [
+        56,
+        71,
+        456,
+        463
+      ],
+      "size": [
+        412,
+        404
+      ],
+      "sha256": "15351d0f19f92318898e5154e0c8ce4f187b97adaaa5f7494791f13adeacce1a"
+    },
+    "market": {
+      "path": "market.png",
+      "sourceCell": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "trim": [
+        43,
+        67,
+        468,
+        462
+      ],
+      "size": [
+        437,
+        407
+      ],
+      "sha256": "9bb851cefa38cfbfe19fb49863db50db71e3e2608c3e39a2f2f3d30767c752ee"
+    },
+    "fence": {
+      "path": "fence.png",
+      "sourceCell": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "trim": [
+        40,
+        81,
+        468,
+        451
+      ],
+      "size": [
+        440,
+        382
+      ],
+      "sha256": "d4cf1898b926453297ae55cb92b98afd68b3ea259f386312dcce449d8eab0966"
+    }
+  }
+}
