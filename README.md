@@ -1,18 +1,26 @@
 # Escudo del Caribe
 
-**La soberanía no se hereda.** Juego de estrategia política histórica sobre instituciones, presión exterior, protección civil y cooperación regional en el Caribe.
+**La soberanía no se hereda.** Juego de estrategia, aventura narrativa y aprendizaje histórico sobre instituciones, presión exterior, protección civil y cooperación regional en el Caribe.
 
-## Jugar
-Abre `index.html` en un navegador moderno con soporte para ES modules. Para desarrollo local: `python3 -m http.server 8000`, después visita `http://localhost:8000`. No hay dependencias runtime externas.
+## Jugar en la web
+Cuando el workflow de Pages complete su primer despliegue, el juego estará disponible en:
+https://enzovezzaro.github.io/escudo-del-caribe/
 
-## Build 0.2.0 — primera campaña completa
-- 6 etapas, 12 rondas de políticas y dos acciones por ronda.
-- Tesoro limitado, ocho indicadores nacionales y cinco facciones.
-- 14 políticas de economía, seguridad, diplomacia, justicia, instituciones y protección social.
-- Ocho acontecimientos con decisiones y consecuencias.
-- Confrontación final de cuatro frentes: económico, diplomático, político y social.
-- Cinco desenlaces, mapa esquemático, archivo histórico, guardado/carga local.
-- Motor determinista y datos de campaña separados de UI.
+También puedes ejecutar localmente: `python3 -m http.server 8000` y abrir `http://localhost:8000`. No hay dependencias runtime externas.
+
+## Build 0.3.0 — RPG estratégico con minijuegos
+- Campaña de 12 rondas, seis etapas, economía y ocho indicadores.
+- Cinco facciones y catorce políticas con consecuencias.
+- Progresión RPG: XP, niveles y puntos de habilidad.
+- Cinco ramas: investigación, diplomacia, logística, comunicaciones y organización popular.
+- Taller para comprar y equipar herramientas con fichas obtenidas durante la campaña.
+- Cinco minijuegos con mecánicas diferentes: deducción de archivo, descifrado de señales, planificación logística, negociación y verificación periodística.
+- Minijuegos rotativos: un reto por ronda, recompensas y registro de logros.
+- Ocho acontecimientos, cuatro frentes finales y cinco desenlaces.
+- Archivo histórico, mapa esquemático y guardado local compatible con partidas anteriores.
+
+## Filosofía de diseño
+No es un shooter ni una secuencia repetitiva de preguntas. Las herramientas mejoran la forma de resolver retos y las habilidades desarrollan estilos de juego distintos. El equipo defensivo se representa de manera abstracta y no letal, coherente con el foco en protección civil y estrategia política.
 
 ## Integridad histórica
 La campaña documenta el contexto dominicano de 1965–1966. El consejo civil, personajes, diálogos, decisiones del jugador y trayectoria posterior a 1966 son ficción / historia alternativa. Los indicadores son abstracciones lúdicas, no estadísticas históricas. Las fuentes oficiales estadounidenses documentan la perspectiva de Washington, pero no bastan para representar por sí solas la experiencia dominicana. Ver [investigación](docs/HISTORICAL_RESEARCH.md).
@@ -26,13 +34,14 @@ python3 -m http.server 8000
 
 ## Estructura
 - `index.html`: interfaz responsive.
-- `content/campaign-do.js`: datos de campaña, políticas, facciones, eventos y fuentes.
-- `src/engine.js`: reglas, transiciones, finales y persistencia.
+- `content/campaign-do.js`: contenido de campaña.
+- `src/engine.js`: reglas, simulación, finales y persistencia.
+- `src/progression.js`: XP, habilidades, tienda y minijuegos.
 - `src/app.js`: interfaz e interacciones.
-- `tests/`: pruebas del motor y smoke test.
+- `tests/`: pruebas del motor y progresión.
 - `docs/`: diseño, lifecycle e investigación.
 
 ## Alcance
-Esta build completa una campaña jugable, no el catálogo multinacional original. Guatemala, Cuba, Chile, Nicaragua y Panamá requieren campañas independientes, investigación local y pruebas propias. No se deben reciclar eventos dominicanos como sustitutos de sus historias.
+Esta build ofrece una campaña jugable con una capa RPG inicial. No es todavía el catálogo multinacional completo ni una versión 1.0. Guatemala, Cuba, Chile, Nicaragua y Panamá requieren campañas independientes e investigación local. Pendientes: pruebas E2E reales, balance con jugadores, más variedad de minijuegos por campaña, arte/audio, accesibilidad y revisión histórica externa.
 
 Licencia pendiente de decisión. No se incluyen imágenes ni audio de terceros.
