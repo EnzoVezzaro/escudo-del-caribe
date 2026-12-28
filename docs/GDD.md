@@ -30,5 +30,20 @@ Leer etapa → revisar indicadores y facciones → resolver minijuego → elegir
 ## Frase final
 **«Quien confunde obediencia con alianza, termina sentado debajo de la mesa.»**
 
-## Cronología de las once misiones tácticas\n1. 1965 — crisis constitucional dominicana y protección de civiles.\n2. 1966 — transición vigilada y preservación de registros.\n3. 1978 — crisis electoral y transición pacífica.\n4. 1984 — protestas contra la austeridad y protección civil.\n5. 1994 — crisis electoral, compromiso político y reformas institucionales.\n6. 2003–2005 — crisis bancaria dominicana, transparencia y protección de depositantes.\n7. 2010 — terremoto de Haití y asistencia humanitaria transfronteriza.\n8. 2017 — huracanes Irma y María, aislamiento y reconstrucción en Puerto Rico y el Caribe.\n9. 2020–2021 — COVID-19, salud pública y redes comunitarias de cuidado.\n10. 2023 — disputa del río Dajabón/Masacre, agua compartida y diálogo binacional.\n11. 28 de diciembre de 2026 — protección civil y verificación independiente tras el ataque reportado contra Cuba.\n\nLas misiones 2–5 dramatizan tareas civiles alrededor de hitos documentados; sus personajes, mapas y acciones tácticas son ficción, no recreaciones literales. Las cinco operaciones añadidas cubren 2003–2023; los saltos entre ellas son deliberados, pero ya no existe un vacío narrativo de 32 años. El epílogo del 29 de diciembre de 2026 en Mar-a-Lago es el cierre de temporada, no una séptima misión ambientada en 1975.\n\n## Alcance pendiente
+## Cronología de las once misiones tácticas
+1. 1965 — crisis constitucional dominicana y protección de civiles.
+2. 1966 — transición vigilada y preservación de registros.
+3. 1978 — crisis electoral y transición pacífica.
+4. 1984 — protestas contra la austeridad y protección civil.
+5. 1994 — crisis electoral, compromiso político y reformas institucionales.
+6. 2003–2005 — crisis bancaria dominicana, transparencia y protección de depositantes.
+7. 2010 — terremoto de Haití y asistencia humanitaria transfronteriza.
+8. 2017 — huracanes Irma y María, aislamiento y reconstrucción en Puerto Rico y el Caribe.
+9. 2020–2021 — COVID-19, salud pública y redes comunitarias de cuidado.
+10. 2023 — disputa del río Dajabón/Masacre, agua compartida y diálogo binacional.
+11. 28 de diciembre de 2026 — protección civil y verificación independiente tras el ataque reportado contra Cuba.
+
+Las misiones dramatizan tareas civiles alrededor de hitos documentados; sus personajes, mapas y acciones tácticas son ficción, no recreaciones literales. Las cinco operaciones añadidas cubren 2003–2023; los saltos entre ellas son deliberados, pero ya no existe un vacío narrativo de 32 años. El epílogo del 29 de diciembre de 2026 en Mar-a-Lago es el cierre de temporada, no una séptima misión ambientada en 1975.
+
+## Alcance pendiente
 La build actual sigue siendo una campaña dominicana con un epílogo regional; todavía no contiene campañas completas e independientes para todos los países de América Latina.
