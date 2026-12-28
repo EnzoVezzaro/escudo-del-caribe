@@ -1,37 +1,36 @@
-# Development Lifecycle
+# Development lifecycle
 
-## Release objective
-Ship a complete, independently playable first campaign before expanding the country catalogue. A campaign is complete only when it has a beginning, middle, ending, save/load, onboarding, accessible controls, credits/source archive, and verified no-blocker playthrough.
+## Milestone 0.2.0 — primera campaña jugable
+- [x] Definición de producto y alcance.
+- [x] Datos de campaña separados del motor y UI.
+- [x] Loop de políticas con tesoro y puntos de acción.
+- [x] Modelo de confianza e influencia de facciones.
+- [x] Ocho indicadores y eventos recurrentes.
+- [x] Seis etapas y cinco finales.
+- [x] Confrontación final de cuatro frentes.
+- [x] Archivo histórico y límite explícito de historia alternativa.
+- [x] Guardado/carga local con versión.
+- [x] Pruebas unitarias del motor y smoke test.
+- [ ] E2E real en navegador y regresión visual.
+- [ ] Auditoría completa de accesibilidad y matriz de dispositivos.
+- [ ] Revisión histórica externa con investigadores dominicanos.
 
-## Stages and gates
-| Stage | Deliverable | Exit gate |
-|---|---|---|
-| 0 Product definition | Vision, audience, pillars, scope | Scope and success criteria documented |
-| 1 Research | Timeline, source ledger, uncertainty notes | Every historical claim traceable |
-| 2 Design | GDD, systems, campaign outline | Core loop and endings specified |
-| 3 Architecture | State model, content schema, persistence | Data validation and save contract defined |
-| 4 Vertical slice | One complete campaign | Start-to-ending playable |
-| 5 Content production | Additional campaigns | Each campaign independently sourced and tested |
-| 6 QA | Smoke, logic, save/load, accessibility | No blocker/critical defects |
-| 7 Playtest | First-run and replay reports | Dominant exploits and confusion addressed |
-| 8 Release | Build, docs, license, release notes | Clean launch and full playthrough verified |
+## Ciclo completo
+1. Discovery: audiencia, brief, pilares, plataformas y métricas.
+2. Research: fuentes primarias, perspectivas locales, historiografía e incertidumbres.
+3. Design: GDD, sistemas, UI, esquema de contenido y balance.
+4. Architecture: motor determinista, campañas modulares, persistencia y validación.
+5. Production: contenido, mapa, archivo, UX y pipeline de arte/audio.
+6. Verification: unit, integración, E2E, accesibilidad, localización y migraciones.
+7. Playtesting: comprensión inicial, diversidad estratégica, exploits y sensibilidad histórica.
+8. Release: builds, notas, licencia, atribuciones, packaging y soporte.
+9. Live development: nuevas campañas investigadas y regresión continua.
 
-## Current build 0.1.0
-Implemented: title screen; Dominican Republic campaign; seven decision nodes; six state variables; five conditional endings; local save/load; archive panel; source references; responsive layout; keyboard focus styles.
+## Definition of done por campaña
+Dossier histórico trazable, arco completo, estrategias viables, finales probados, guardado cubierto, cero bloqueantes, controles accesibles y reporte externo de playtest.
 
-Known limitations: single campaign; no audio; no localization; no settings panel; save data is browser-local; archive is a compact starter bibliography rather than a complete primary-source database; not yet tested across a broad device/browser matrix.
-
-## Acceptance checklist
-- [x] Start new campaign.
-- [x] Complete all seven narrative nodes.
-- [x] Decisions alter multiple state variables.
-- [x] Five endings are reachable by state combinations.
-- [x] Save and load current state.
-- [x] Archive opens and links to historical references.
-- [x] Restart campaign.
-- [x] Responsive narrow layout.
-- [ ] Automated browser end-to-end test in CI.
-- [ ] Full accessibility audit.
-- [ ] Multiple campaigns.
-- [ ] Audio, settings, localization and credits screen.
-- [ ] License decision and release packaging.
+## Siguientes hitos
+- 0.3: E2E, polish, settings de audio y accesibilidad.
+- 0.4: profundizar confrontación final y comportamiento de facciones.
+- 0.5: registro modular y segunda campaña tras revisión histórica.
+- 1.0: varias campañas completas, QA, licencia y distribución.
