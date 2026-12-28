@@ -9,3 +9,6 @@ test('unaffordable actions are rejected',()=>{let s=newGame(c);s.budget=0;assert
 test('last round opens four-front sovereignty showdown',()=>{let s=newGame(c);s.turn=11;choose(c,s,'audit');choose(c,s,'regional');assert.equal(s.pending.id,'final-alignment');eventChoice(s,1);assert.equal(s.ended,true)});
 
 test('no campaign ending grants a revolutionary regional takeover',()=>{const b={sovereignty:100,legitimacy:100,stability:100,lives:100,regional:100,dependency:0};assert.equal(ending(b),'solidarity');assert.notEqual(ending(b),'confederation')});
+
+import{seasonOneFinale}from'../content/season-one-finale.js';
+test('Season One finale is dated, sourced and labels the political endorsement as fiction',()=>{assert.match(seasonOneFinale.date,/29 de diciembre de 2026/);assert.ok(seasonOneFinale.sources.some(x=>x.url.includes('reuters.com')));assert.ok(seasonOneFinale.sources.some(x=>x.url.includes('bloomberglinea')));assert.match(seasonOneFinale.paragraphs.join(' '),/ficción dramática/);assert.match(seasonOneFinale.quote,/obediencia con alianza/)});
