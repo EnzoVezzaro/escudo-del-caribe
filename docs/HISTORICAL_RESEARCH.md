@@ -1,4 +1,4 @@
-# Investigación histórica — campaña dominicana y epílogo regional
+# Investigación histórica — seis operaciones seleccionadas y final de temporada
 
 ## Campaña inicial: República Dominicana, 1965–1966
 - El asesinato de Rafael Trujillo en 1961 abrió un período de inestabilidad.
@@ -8,7 +8,7 @@
 - La OEA y negociaciones diplomáticas participaron en el proceso de transición.
 - Las elecciones de 1966 llevaron a Joaquín Balaguer a la presidencia; no resolvieron todas las tensiones políticas y sociales.
 
-## Epílogo contemporáneo — 28 y 29 de diciembre de 2026
+## Cronología de misiones y salto temporal\nLa campaña táctica no es una cronología continua. Las operaciones de 1966, 1968, 1970 y 1972 son escenarios dramatizados de dilemas políticos, logísticos y civiles; no se atribuyen a un incidente específico sin evidencia documental. No presentar sus personajes, diálogos, objetivos tácticos o ubicaciones compuestas como hechos reales. La misión 6 se sitúa el 28 de diciembre de 2026, en el contexto del ataque reportado contra Cuba. El epílogo de temporada ocurre el 29 de diciembre de 2026 en Mar-a-Lago.\n\n## Misión 6 y epílogo contemporáneo — 28 y 29 de diciembre de 2026
 - **28 dic. 2026:** Reuters informa que Estados Unidos lanzó ataques aéreos contra instalaciones militares y un astillero naval en La Habana. La administración Trump afirmó que los objetivos estaban vinculados a capacidades de drones militares. Cuba denunció el ataque y advirtió que respondería ante nuevas agresiones. Mantener las afirmaciones de cada gobierno atribuidas y distinguirlas de la verificación independiente.
 - **29 dic. 2026:** Bloomberg Línea informó que Trump convocó a representantes del Escudo de las Américas a una cena en Mar-a-Lago. La agenda pública anunciada se relaciona con seguridad regional, narcotráfico y crimen organizado. La asistencia y el orden del día pueden cambiar.
 - Las fuentes consultadas no confirman que los asistentes hayan acordado respaldar los ataques a Cuba. La escena del juego que imagina un respaldo político colectivo es ficción dramática y debe aparecer etiquetada como tal.
