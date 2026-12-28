@@ -66,45 +66,45 @@ export const MISSIONS=[
  goal:{evidence:2,checkpoint:1},goalText:"Documenta 2 pruebas y negocia el acceso al depósito.",reward:3
  },
  {
- id:"m3",year:"1968",chapter:"03",title:"Una ruta para el suministro",subtitle:"Cibao · logística civil y continuidad",
- briefing:"Las comunidades rurales reciben alimentos y medicinas de forma irregular. Recupera dos cargamentos y acompaña a quienes esperan en el camino. Las rutas son estrechas: mover al equipo en bloque puede llamar la atención.",
+ id:"m3",year:"1978",chapter:"03",title:"El voto bajo vigilancia",subtitle:"República Dominicana · transición y garantías electorales",
+ briefing:"Mayo de 1978. La oposición desafía la continuidad de Joaquín Balaguer y los resultados apuntan a la victoria de Antonio Guzmán. Protege los registros electorales, conecta observadores civiles y facilita una salida institucional. La misión dramatiza la protección de la evidencia y la presión ciudadana; no altera el resultado histórico ni inventa un operativo real.",
  map:CITY_C,spawn:[[1,1],[2,1],[1,2],[2,2]],
  guards:[{id:"g1",x:10,y:1,route:[[10,1],[10,2],[9,2],[8,2],[8,3],[9,3]]},{id:"g2",x:5,y:7,route:[[5,7],[6,7],[7,7],[8,7],[8,6],[8,5]]}],
  targets:[
-  {id:"s1",type:"supply",x:5,y:2,label:"Depósito cooperativo",detail:"Medicinas y alimentos registrados.",role:"medic"},
-  {id:"s2",type:"supply",x:10,y:5,label:"Punto de distribución",detail:"Un segundo cargamento espera autorización.",role:"organizer"},
-  {id:"c1",type:"civilian",x:9,y:6,label:"Familia del camino",detail:"Necesita acompañamiento hasta el refugio.",role:"medic"},
-  {id:"c2",type:"civilian",x:3,y:5,label:"Comunidad aislada",detail:"Pide un enlace de ayuda.",role:"organizer"},
-  {id:"n1",type:"network",x:2,y:7,label:"Cooperativa local",detail:"Puede organizar la distribución.",role:"organizer"}
+  {id:"e1",type:"evidence",x:5,y:2,label:"Acta del escrutinio",detail:"Registro que debe conservarse y verificarse.",role:"journalist"},
+  {id:"e2",type:"evidence",x:10,y:5,label:"Copia de resultados",detail:"Una segunda copia para cotejar el conteo.",role:"journalist"},
+  {id:"c1",type:"civilian",x:9,y:6,label:"Delegados electorales",detail:"Necesitan llegar a un lugar seguro.",role:"medic"},
+  {id:"n1",type:"network",x:2,y:7,label:"Red de observación ciudadana",detail:"Coordina la verificación pública.",role:"organizer"},
+  {id:"k1",type:"checkpoint",x:3,y:5,label:"Mesa de garantías",detail:"Negocia acceso y preservación de las actas.",role:"negotiator"}
  ],
- goal:{supply:2,civilian:1},goalText:"Recupera 2 cargamentos y evacúa 1 grupo.",reward:4
+ goal:{evidence:2,network:1},goalText:"Preserva 2 registros electorales y establece 1 red de observación.",reward:4
  },
  {
- id:"m4",year:"1970",chapter:"04",title:"El precio del puerto",subtitle:"Santo Domingo · contratos y autonomía",
- briefing:"Un contrato de operación portuaria promete inversión rápida, pero deja las condiciones fuera del escrutinio público. Reúne los documentos, habla con quienes trabajan allí y consigue una mesa de negociación con garantías.",
+ id:"m4",year:"1984",chapter:"04",title:"El costo del ajuste",subtitle:"Santo Domingo · austeridad, protesta y protección civil",
+ briefing:"Abril de 1984. El aumento de los precios básicos y la incertidumbre alrededor de las medidas de austeridad provocan protestas y disturbios. Protege a residentes, facilita suministros esenciales y documenta de forma independiente lo ocurrido. No conviertas a quienes protestan en enemigos ni presentes cifras de víctimas sin fuente.",
  map:CITY_A,spawn:[[1,1],[2,1],[1,2],[2,2]],
  guards:[{id:"g1",x:10,y:1,route:[[10,1],[10,2],[11,2],[11,3],[10,3],[9,3]]},{id:"g2",x:5,y:7,route:[[5,7],[6,7],[7,7],[7,6],[7,5],[6,5]]}],
  targets:[
-  {id:"e1",type:"evidence",x:2,y:6,label:"Borrador del contrato",detail:"Condiciones de exclusividad y control.",role:"journalist"},
-  {id:"e2",type:"evidence",x:9,y:5,label:"Registro de concesiones",detail:"Pagos, plazos y obligaciones públicas.",role:"journalist"},
-  {id:"n1",type:"network",x:3,y:6,label:"Asamblea de trabajadores",detail:"La comunidad necesita voz en la mesa.",role:"organizer"},
-  {id:"k1",type:"checkpoint",x:10,y:7,label:"Oficina de negociación",detail:"Presenta una propuesta auditada.",role:"negotiator"}
+  {id:"e1",type:"evidence",x:2,y:6,label:"Registro de precios básicos",detail:"Documenta los cambios que afectan a los hogares.",role:"journalist"},
+  {id:"e2",type:"evidence",x:9,y:5,label:"Actas de respuesta pública",detail:"Registra decisiones oficiales y su justificación.",role:"journalist"},
+  {id:"n1",type:"network",x:3,y:6,label:"Red de ayuda vecinal",detail:"Organiza asistencia sin criminalizar la protesta.",role:"organizer"},
+  {id:"k1",type:"checkpoint",x:10,y:7,label:"Mesa de mediación",detail:"Negocia corredores para asistencia y observación.",role:"negotiator"}
  ],
- goal:{evidence:2,network:1,checkpoint:1},goalText:"Reúne 2 documentos, conecta a los trabajadores y negocia garantías.",reward:4
+ goal:{evidence:2,network:1,checkpoint:1},goalText:"Documenta 2 registros, conecta la red de ayuda y negocia acceso humanitario.",reward:4
  },
  {
- id:"m5",year:"1972",chapter:"05",title:"La red que permanece",subtitle:"Caribe · cooperación sin subordinación",
- briefing:"Los gobiernos negocian por separado mientras las comunidades necesitan ayuda compartida. Establece tres enlaces civiles entre el refugio, el centro de salud y la cooperativa. Una red no sustituye al poder institucional, pero puede sostener a quienes quedan fuera.",
+ id:"m5",year:"1994",chapter:"05",title:"El pacto que acorta el poder",subtitle:"República Dominicana · crisis electoral y compromiso constitucional",
+ briefing:"La elección presidencial de 1994 queda marcada por denuncias de fraude y una profunda disputa sobre la legitimidad del resultado. La presión política e internacional conduce a un compromiso que acorta el mandato y abre reformas institucionales. Protege copias de los registros, conecta observadores y facilita una mesa de mediación. No decidas el resultado electoral: el desenlace histórico está fijado.",
  map:CITY_B,spawn:[[1,1],[2,1],[1,2],[2,2]],
  guards:[{id:"g1",x:10,y:1,route:[[10,1],[9,1],[8,1],[8,2],[8,3],[9,3]]},{id:"g2",x:4,y:7,route:[[4,7],[5,7],[6,7],[7,7],[7,6],[7,5]]}],
  targets:[
-  {id:"n1",type:"network",x:5,y:2,label:"Centro vecinal",detail:"Primer nodo de coordinación.",role:"organizer"},
-  {id:"n2",type:"network",x:9,y:5,label:"Clínica comunitaria",detail:"Segundo nodo: asistencia y registros.",role:"organizer"},
-  {id:"n3",type:"network",x:2,y:7,label:"Cooperativa del muelle",detail:"Tercer nodo: suministros compartidos.",role:"organizer"},
-  {id:"c1",type:"civilian",x:10,y:6,label:"Familia sin transporte",detail:"Necesita llegar a un punto seguro.",role:"medic"},
-  {id:"k1",type:"checkpoint",x:10,y:7,label:"Paso regional",detail:"Una tregua permite conectar la última ruta.",role:"negotiator"}
+  {id:"n1",type:"network",x:5,y:2,label:"Observadores electorales",detail:"Primer nodo: cotejo de registros.",role:"organizer"},
+  {id:"n2",type:"network",x:9,y:5,label:"Organizaciones cívicas",detail:"Segundo nodo: seguimiento público y garantías.",role:"organizer"},
+  {id:"n3",type:"network",x:2,y:7,label:"Mesa de mediación",detail:"Tercer nodo: interlocución para el compromiso institucional.",role:"organizer"},
+  {id:"c1",type:"civilian",x:10,y:6,label:"Personal electoral amenazado",detail:"Necesita llegar a un lugar seguro.",role:"medic"},
+  {id:"k1",type:"checkpoint",x:10,y:7,label:"Comisión de diálogo",detail:"Negocia el acceso y la preservación de los documentos.",role:"negotiator"}
  ],
- goal:{network:3,civilian:1},goalText:"Conecta 3 nodos civiles y evacúa 1 grupo.",reward:5
+ goal:{network:3,civilian:1,checkpoint:1},goalText:"Conecta 3 nodos cívicos, protege a 1 grupo y negocia acceso a los registros.",reward:5
  },
  {
  id:"m6",year:"28 DIC 2026",chapter:"06",title:"La noche en que cambió el Caribe",subtitle:"La Habana · protección civil y verificación pública",
