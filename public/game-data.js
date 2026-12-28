@@ -107,17 +107,17 @@ export const MISSIONS=[
  goal:{network:3,civilian:1},goalText:"Conecta 3 nodos civiles y evacúa 1 grupo.",reward:5
  },
  {
- id:"m6",year:"1975",chapter:"06",title:"El equilibrio que permanece",subtitle:"República Dominicana · proteger, registrar, resistir",
- briefing:"La temporada llega a su última operación. Protege a las personas que aún esperan ayuda, conserva los testimonios y asegura un canal de observación. Las estructuras de poder no desaparecen al final de esta misión. Tu medida de éxito será lo que lograste preservar.",
+ id:"m6",year:"28 DIC 2026",chapter:"06",title:"La noche en que cambió el Caribe",subtitle:"La Habana · protección civil y verificación pública",
+ briefing:"28 de diciembre de 2026. Tras los ataques estadounidenses reportados contra objetivos en La Habana, la región entra en una nueva crisis. Las versiones oficiales de Washington y La Habana deben mantenerse atribuidas y separadas de lo que pueda verificarse. En esta operación ficticia de protección civil, preserva testimonios, ayuda a los vecinos a llegar a un lugar seguro y abre un canal independiente de observación. No puedes cambiar el ataque ni decidir el rumbo de los gobiernos; sí puedes impedir que la población y la evidencia desaparezcan de la historia.",
  map:CITY_C,spawn:[[1,1],[2,1],[1,2],[2,2]],
  guards:[{id:"g1",x:10,y:1,route:[[10,1],[10,2],[9,2],[8,2],[8,3],[9,3]]},{id:"g2",x:5,y:7,route:[[5,7],[6,7],[7,7],[8,7],[8,6],[8,5]]}],
  targets:[
-  {id:"e1",type:"evidence",x:2,y:6,label:"Testimonio comunitario",detail:"Un relato directo que debe preservarse.",role:"journalist"},
-  {id:"e2",type:"evidence",x:10,y:4,label:"Registro de observación",detail:"Una cadena de custodia para el archivo público.",role:"journalist"},
-  {id:"c1",type:"civilian",x:9,y:6,label:"Vecinos del corredor",detail:"Necesitan asistencia para ponerse a salvo.",role:"medic"},
-  {id:"k1",type:"checkpoint",x:10,y:7,label:"Puesto de observación",detail:"Negocia un canal civil de verificación.",role:"negotiator"}
+  {id:"e1",type:"evidence",x:2,y:6,label:"Testimonio de los residentes",detail:"Un relato directo sobre las consecuencias del ataque que debe preservarse.",role:"journalist"},
+  {id:"e2",type:"evidence",x:10,y:4,label:"Registro independiente",detail:"Una cadena de custodia para verificar hechos y atribuir declaraciones.",role:"journalist"},
+  {id:"c1",type:"civilian",x:9,y:6,label:"Familias del barrio",detail:"Necesitan asistencia y un corredor civil seguro.",role:"medic"},
+  {id:"k1",type:"checkpoint",x:10,y:7,label:"Centro de coordinación civil",detail:"Negocia acceso para observadores y personal de ayuda.",role:"negotiator"}
  ],
- goal:{evidence:2,civilian:1,checkpoint:1},goalText:"Preserva 2 pruebas, evacúa 1 grupo y abre el canal de observación.",reward:6
+ goal:{evidence:2,civilian:1,checkpoint:1},goalText:"Preserva 2 registros, evacúa 1 grupo y abre un canal independiente de observación.",reward:6
  }
 ];
 export const TERRAIN={
