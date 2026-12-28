@@ -120,3 +120,10 @@ test("mission goals are measurable, not just flavour text", () => {
   assert.ok(status.every(x=>Number.isInteger(x.current) && Number.isInteger(x.target)));
   assert.ok(status.every(x=>x.current <= x.target));
 });
+
+test("campaign chronology ends on December 28, 2026 before the December 29 finale", () => {
+  assert.deepEqual(MISSIONS.map(m => m.year), ["1965","1966","1978","1984","1994","28 DIC 2026"]);
+  assert.match(MISSIONS.at(-1).briefing, /28 de diciembre de 2026/);
+  assert.match(MISSIONS.at(-1).briefing, /Cuba|La Habana/);
+  assert.doesNotMatch(MISSIONS.at(-1).briefing, /1975/);
+});
