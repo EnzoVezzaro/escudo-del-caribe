@@ -96,7 +96,7 @@ export const MISSIONS=[
  id:"m5",year:"1994",chapter:"05",title:"El pacto que acorta el poder",subtitle:"República Dominicana · crisis electoral y compromiso constitucional",
  briefing:"La elección presidencial de 1994 queda marcada por denuncias de fraude y una profunda disputa sobre la legitimidad del resultado. La presión política e internacional conduce a un compromiso que acorta el mandato y abre reformas institucionales. Protege copias de los registros, conecta observadores y facilita una mesa de mediación. No decidas el resultado electoral: el desenlace histórico está fijado.",
  map:CITY_B,spawn:[[1,1],[2,1],[1,2],[4,1]],
- guards:[{id:"g1",x:10,y:1,route:[[10,1],[9,1],[8,1],[8,2],[8,3],[9,3]]},{id:"g2",x:4,y:7,route:[[4,7],[5,7],[6,7],[7,7],[7,6],[7,5]]}],
+ guards:[{id:"g1",x:10,y:1,route:[[10,1],[9,1],[8,1],[8,2],[8,3],[9,3]]},{id:"g2",x:4,y:7,route:[[4,7],[5,7],[6,7],[7,7],[7,6],[8,5]]}],
  targets:[
   {id:"n1",type:"network",x:5,y:2,label:"Observadores electorales",detail:"Primer nodo: cotejo de registros.",role:"organizer"},
   {id:"n2",type:"network",x:9,y:5,label:"Organizaciones cívicas",detail:"Segundo nodo: seguimiento público y garantías.",role:"organizer"},
