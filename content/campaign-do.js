@@ -42,11 +42,11 @@ events:[
 ["disinfo","Rumores y campaña de miedo","Mensajes anónimos amenazan el diálogo.",[["Verificación y diálogo comunitario",{legitimacy:3,stability:2,lives:1}],["Restringir información",{stability:3,legitimacy:-5,sovereignty:-1}]]],
 ["youth","La juventud exige futuro","Estudiantes piden educación, empleo y participación.",[["Consejo juvenil y becas",{jobs:3,legitimacy:3,budget:-2}],["Aplazar la demanda",{stability:1,legitimacy:-3,jobs:-2}]]]
 ],
-final:{id:"final-sovereignty",title:"La prueba de la soberanía",text:"Acreedores condicionan el presupuesto, intereses comerciales amenazan con retirar inversiones, actores diplomáticos cuestionan el pacto regional y sectores internos exigen garantías. No estás en guerra contra una población: negocias las reglas de una relación desigual.",choices:[
-["Frente económico: auditoría y diversificación",{sovereignty:7,dependency:-8,economy:2,budget:-2,stability:-2}],
-["Frente diplomático: pacto regional",{regional:9,sovereignty:5,dependency:-5,budget:-2}],
-["Frente político: mandato democrático",{legitimacy:8,sovereignty:3,stability:-1,lives:2,budget:-1}],
-["Frente social: derechos como línea roja",{lives:8,legitimacy:5,stability:-2,budget:-2}]
+final:{id:"final-alignment",title:"El equilibrio que no se rompe",text:"Las redes disidentes han documentado abusos, protegido comunidades y mantenido canales de solidaridad. Pero los gobiernos conservan el control institucional y estrechan su cooperación de seguridad con Washington. Tu última decisión no cambia quién gobierna la región: define qué logras preservar antes de que cierre la temporada.",choices:[
+["Auditoría pública y protección de recursos",{sovereignty:7,dependency:-8,economy:2,budget:-2,stability:-2}],
+["Red regional de observación y solidaridad",{regional:9,sovereignty:5,dependency:-5,budget:-2}],
+["Mandato democrático y archivo público",{legitimacy:8,sovereignty:3,stability:-1,lives:2,budget:-1}],
+["Protección civil y continuidad comunitaria",{lives:8,legitimacy:5,stability:-2,budget:-2}]
 ]},
 archive:[
 ["La crisis constitucional dominicana","Hecho histórico","En abril de 1965 comenzó una guerra civil entre fuerzas constitucionalistas y lealistas, en el contexto posterior al derrocamiento de Juan Bosch en 1963.","https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/Armed-Forces-Expeditions/Dominican-Republic/"],
