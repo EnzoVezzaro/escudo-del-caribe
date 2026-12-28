@@ -37,6 +37,13 @@ const CITY_C=[
 "#A.........C#",
 "#############"
 ];
+
+const BANK_DISTRICT=["#############","#...........#","#.##...#....#","#....#......#","#....+..##..#","#..M...#....#","#....#...S..#","#A........C.#","#############"];
+const BORDER_ROUTE=["#############","#...........#","#..##.......#","#......#....#","#..+...#.....#","#....M.......#","#..##....S...#","#A........C.#","#############"];
+const ISLAND_GRID=["#############","#...........#","#..#.....#..#","#...........#","#..+...#.....#","#....M.......#","#..##....S...#","#A.........C#","#############"];
+const HEALTH_DISTRICT=["#############","#...........#","#.##........#","#....#......#","#....+......#","#..M...#....#","#......#..S.#","#A.........C#","#############"];
+const RIVER_BORDER=["#############","#...........#","#..#.....#..#","#...........#","#....+......#","#..M....#...#","#....#...S..#","#A.........C#","#############"];
+
 export const MISSIONS=[
  {
  id:"m1",year:"1965",chapter:"01",title:"Un corredor para la ciudad",subtitle:"Santo Domingo · proteger antes que prevalecer",
@@ -106,8 +113,49 @@ export const MISSIONS=[
  ],
  goal:{network:3,civilian:1,checkpoint:1},goalText:"Conecta 3 nodos cívicos, protege a 1 grupo y negocia acceso a los registros.",reward:5
  },
+
  {
- id:"m6",year:"28 DIC 2026",chapter:"06",title:"La noche en que cambió el Caribe",subtitle:"La Habana · protección civil y verificación pública",
+ id:"m6",year:"2003–2005",chapter:"06",title:"El precio de la confianza",subtitle:"Santo Domingo · crisis bancaria, depósitos y rendición de cuentas",
+ briefing:"2003–2005. La intervención de Baninter tras revelarse un fraude y pasivos ocultos desencadena una crisis bancaria, depreciación, inflación y una profunda pérdida de confianza. La crisis se extiende y el país negocia apoyo y reestructuración financiera. Esta operación dramatizada protege registros de depositantes, verifica documentos, conecta asistencia vecinal y facilita una audiencia pública. No atribuyas delitos a personas no condenadas ni inventes operaciones reales.",
+ map:BANK_DISTRICT,spawn:[[1,1],[5,1],[1,3],[4,3]],
+ guards:[{id:"g1",x:10,y:1,route:[[10,1],[10,2],[9,2],[8,2],[8,3],[9,3]]},{id:"g2",x:5,y:7,route:[[5,7],[6,7],[7,7],[8,7],[9,7],[9,6]]}],
+ targets:[{id:"e1",type:"evidence",x:2,y:6,label:"Registro de depositantes",detail:"Conserva una copia verificable de las cuentas y reclamaciones.",role:"journalist"},{id:"e2",type:"evidence",x:10,y:4,label:"Libro de operaciones",detail:"Documenta la trazabilidad de las decisiones financieras.",role:"journalist"},{id:"n1",type:"network",x:3,y:6,label:"Red de orientación a depositantes",detail:"Conecta a las familias con información y asesoría independiente.",role:"organizer"},{id:"c1",type:"civilian",x:5,y:2,label:"Familias ahorradoras",detail:"Necesitan acompañamiento y orientación segura.",role:"medic"},{id:"k1",type:"checkpoint",x:10,y:7,label:"Audiencia de transparencia",detail:"Negocia acceso a registros y garantías de información.",role:"negotiator"}],
+ goal:{evidence:2,network:1,civilian:1,checkpoint:1},goalText:"Preserva 2 registros, conecta a depositantes, protege a 1 grupo y consigue una audiencia pública.",reward:4
+ },
+ {
+ id:"m7",year:"2010",chapter:"07",title:"Un puente de solidaridad",subtitle:"Jimaní · asistencia humanitaria transfronteriza",
+ briefing:"12 de enero de 2010. Un terremoto devastador golpea Haití. La República Dominicana se convierte en un corredor fundamental de asistencia médica, logística y humanitaria. Organizaciones de ambos lados de la isla coordinan el paso de suministros, transporte y atención en la frontera. La misión dramatiza el trabajo civil de respuesta: organiza carga, habilita rutas, atiende a personas desplazadas y evita que los trámites bloqueen la ayuda. No presenta a Haití como un territorio sin agencia ni reduce la respuesta a un solo gobierno.",
+ map:BORDER_ROUTE,spawn:[[1,1],[5,1],[1,3],[4,3]],
+ guards:[{id:"g1",x:10,y:1,route:[[10,1],[10,2],[9,2],[8,2],[8,3],[9,3]]},{id:"g2",x:5,y:7,route:[[5,7],[6,7],[7,7],[8,7],[9,7],[9,6]]}],
+ targets:[{id:"s1",type:"supply",x:3,y:2,label:"Centro de acopio",detail:"Clasifica medicamentos, agua y materiales de refugio.",role:"medic"},{id:"s2",type:"supply",x:9,y:4,label:"Carga humanitaria",detail:"Prepara el envío y registra su destino.",role:"medic"},{id:"c1",type:"civilian",x:10,y:6,label:"Familias en tránsito",detail:"Necesitan atención y acompañamiento en la frontera.",role:"medic"},{id:"n1",type:"network",x:2,y:7,label:"Coordinación binacional",detail:"Conecta organizaciones haitianas y dominicanas.",role:"organizer"},{id:"k1",type:"checkpoint",x:10,y:7,label:"Paso humanitario",detail:"Negocia el tránsito de ayuda y personal médico.",role:"negotiator"}],
+ goal:{supply:2,civilian:1,network:1,checkpoint:1},goalText:"Organiza 2 cargamentos, protege a familias, conecta la coordinación binacional y abre el paso humanitario.",reward:5
+ },
+ {
+ id:"m8",year:"2017",chapter:"08",title:"Cuando se apagaron las islas",subtitle:"Puerto Rico · huracanes, comunicaciones y reconstrucción",
+ briefing:"Septiembre de 2017. Tras el paso de Irma, el huracán María golpea Dominica y Puerto Rico. Las redes eléctricas y de comunicación quedan gravemente dañadas; comunidades quedan aisladas y las rutas terrestres se vuelven difíciles. La misión se sitúa en una localidad puertorriqueña compuesta y dramatizada. Reconecta puntos de comunicación, lleva suministros a zonas aisladas, ayuda a residentes y documenta necesidades para una recuperación transparente. No simules el huracán como espectáculo ni inventes cifras de víctimas.",
+ map:ISLAND_GRID,spawn:[[1,1],[5,1],[1,3],[4,3]],
+ guards:[{id:"g1",x:10,y:1,route:[[10,1],[10,2],[9,2],[8,2],[8,3],[9,3]]},{id:"g2",x:5,y:7,route:[[5,7],[6,7],[7,7],[8,7],[9,7],[9,6]]}],
+ targets:[{id:"s1",type:"supply",x:3,y:2,label:"Depósito de agua y medicinas",detail:"Distribuye recursos esenciales a los sectores aislados.",role:"medic"},{id:"s2",type:"supply",x:9,y:4,label:"Puesto de energía temporal",detail:"Organiza baterías y equipos de emergencia.",role:"medic"},{id:"n1",type:"network",x:2,y:7,label:"Radio comunitaria",detail:"Restablece comunicación entre comunidades aisladas.",role:"organizer"},{id:"e1",type:"evidence",x:6,y:2,label:"Registro de daños",detail:"Documenta necesidades verificables para la reconstrucción.",role:"journalist"},{id:"c1",type:"civilian",x:10,y:6,label:"Vecinos incomunicados",detail:"Necesitan llegar al punto de asistencia.",role:"medic"},{id:"k1",type:"checkpoint",x:10,y:7,label:"Centro de coordinación",detail:"Negocia acceso para equipos y suministros.",role:"negotiator"}],
+ goal:{supply:2,network:1,evidence:1,civilian:1,checkpoint:1},goalText:"Entrega 2 suministros, restablece la radio, documenta daños, protege a vecinos y coordina el acceso.",reward:5
+ },
+ {
+ id:"m9",year:"2020–2021",chapter:"09",title:"La distancia entre nosotros",subtitle:"Santo Domingo · pandemia, salud pública y redes de cuidado",
+ briefing:"2020–2021. La pandemia de COVID-19 transforma la vida cotidiana en el Caribe. La República Dominicana confirma su primer caso en marzo de 2020; las restricciones de movilidad, la presión sobre los servicios sanitarios y la pérdida de ingresos afectan de forma desigual a las comunidades. La misión es una dramatización de respuesta comunitaria: coordina suministros, protege al personal sanitario, verifica información pública y mantiene redes de apoyo a distancia. No conviertas la enfermedad en un enemigo visible ni presentes decisiones sanitarias complejas como simples elecciones morales.",
+ map:HEALTH_DISTRICT,spawn:[[1,1],[5,1],[1,3],[4,3]],
+ guards:[{id:"g1",x:10,y:1,route:[[10,1],[10,2],[9,2],[8,2],[8,3],[9,3]]},{id:"g2",x:5,y:7,route:[[5,7],[6,7],[7,7],[8,7],[9,7],[9,6]]}],
+ targets:[{id:"s1",type:"supply",x:3,y:2,label:"Puesto de equipos médicos",detail:"Distribuye equipos de protección y suministros esenciales.",role:"medic"},{id:"s2",type:"supply",x:9,y:4,label:"Centro de medicamentos",detail:"Organiza entregas a hogares con movilidad limitada.",role:"medic"},{id:"n1",type:"network",x:2,y:7,label:"Red de cuidado vecinal",detail:"Conecta voluntarios y hogares que necesitan apoyo.",role:"organizer"},{id:"n2",type:"network",x:9,y:6,label:"Canal de información verificada",detail:"Distribuye avisos fiables y corrige rumores.",role:"organizer"},{id:"e1",type:"evidence",x:6,y:2,label:"Boletín epidemiológico",detail:"Verifica datos y separa evidencia de especulación.",role:"journalist"},{id:"c1",type:"civilian",x:10,y:6,label:"Hogar en aislamiento",detail:"Necesita una entrega segura y apoyo comunitario.",role:"medic"},{id:"k1",type:"checkpoint",x:10,y:7,label:"Mesa de coordinación sanitaria",detail:"Negocia acceso y cooperación con los servicios locales.",role:"negotiator"}],
+ goal:{supply:2,network:2,evidence:1,civilian:1,checkpoint:1},goalText:"Entrega 2 lotes médicos, conecta 2 redes, verifica información, protege un hogar y coordina con salud pública.",reward:5
+ },
+ {
+ id:"m10",year:"2023",chapter:"10",title:"El río no tiene una sola orilla",subtitle:"Dajabón · agua compartida, frontera y diálogo",
+ briefing:"2023. La construcción de un canal haitiano en el río Dajabón o Masacre provoca una disputa entre Haití y la República Dominicana. El río y sus recursos son compartidos; la controversia se agrava en un contexto de sequía, tensiones fronterizas y cierres de frontera que afectan a comunidades y comercio. La OEA pide diálogo y recuerda los derechos de ambos países sobre el uso del río. La misión dramatiza una mediación civil: documenta necesidades de agua, conecta agricultores y residentes de ambas orillas, protege a comerciantes y facilita una mesa de diálogo. No presentes a haitianos o dominicanos como bloques homogéneos ni resuelvas por la fuerza una disputa internacional.",
+ map:RIVER_BORDER,spawn:[[1,1],[5,1],[1,3],[4,3]],
+ guards:[{id:"g1",x:10,y:1,route:[[10,1],[10,2],[9,2],[8,2],[8,3],[9,3]]},{id:"g2",x:5,y:7,route:[[5,7],[6,7],[7,7],[8,7],[9,7],[9,6]]}],
+ targets:[{id:"e1",type:"evidence",x:2,y:6,label:"Acuerdo sobre el río",detail:"Verifica los compromisos y documentos disponibles.",role:"journalist"},{id:"e2",type:"evidence",x:9,y:4,label:"Registro de necesidades de agua",detail:"Documenta el impacto en hogares y productores de ambas orillas.",role:"journalist"},{id:"n1",type:"network",x:2,y:7,label:"Comité de usuarios del agua",detail:"Conecta comunidades y agricultores sin borrar sus diferencias.",role:"organizer"},{id:"n2",type:"network",x:9,y:6,label:"Red de comerciantes fronterizos",detail:"Registra necesidades y mantiene comunicación civil.",role:"organizer"},{id:"c1",type:"civilian",x:6,y:5,label:"Familias de la frontera",detail:"Necesitan acceso seguro a agua y servicios.",role:"medic"},{id:"k1",type:"checkpoint",x:10,y:7,label:"Mesa de diálogo binacional",detail:"Facilita una conversación basada en tratados y derechos compartidos.",role:"negotiator"}],
+ goal:{evidence:2,network:2,civilian:1,checkpoint:1},goalText:"Documenta 2 registros, conecta a ambas comunidades, protege a familias y facilita el diálogo binacional.",reward:6
+ },
+ {
+ id:"m11",year:"28 DIC 2026",chapter:"11",title:"La noche en que cambió el Caribe",subtitle:"La Habana · protección civil y verificación pública",
  briefing:"28 de diciembre de 2026. Tras los ataques estadounidenses reportados contra objetivos en La Habana, la región entra en una nueva crisis. Las versiones oficiales de Washington y La Habana deben mantenerse atribuidas y separadas de lo que pueda verificarse. En esta operación ficticia de protección civil, preserva testimonios, ayuda a los vecinos a llegar a un lugar seguro y abre un canal independiente de observación. No puedes cambiar el ataque ni decidir el rumbo de los gobiernos; sí puedes impedir que la población y la evidencia desaparezcan de la historia.",
  map:CITY_C,spawn:[[1,1],[5,1],[1,3],[4,3]],
  guards:[{id:"g1",x:10,y:1,route:[[10,1],[10,2],[9,2],[8,2],[8,3],[9,3]]},{id:"g2",x:5,y:7,route:[[5,7],[6,7],[7,7],[8,7],[8,6],[8,5]]}],
