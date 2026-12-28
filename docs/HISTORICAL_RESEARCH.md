@@ -1,12 +1,12 @@
 # Investigación histórica — seis operaciones seleccionadas y final de temporada
 
-## Campaña inicial: República Dominicana, 1965–1966
+## Campaña inicial: República Dominicana, 1965–1994
 - El asesinato de Rafael Trujillo en 1961 abrió un período de inestabilidad.
 - Juan Bosch fue derrocado en 1963; la restauración del orden constitucional fue central en la crisis de 1965.
 - En abril de 1965 comenzó una guerra civil entre fuerzas constitucionalistas y lealistas.
 - Estados Unidos intervino. La historia oficial del Ejército estadounidense menciona la evacuación de ciudadanos y las preocupaciones de Washington sobre un posible desenlace comunista como contexto de la decisión. Es evidencia de la justificación oficial, no prueba de que toda preocupación fuera objetiva ni explicación completa de las causas dominicanas.
 - La OEA y negociaciones diplomáticas participaron en el proceso de transición.
-- Las elecciones de 1966 llevaron a Joaquín Balaguer a la presidencia; no resolvieron todas las tensiones políticas y sociales.
+- Las elecciones de junio de 1966 llevaron a Joaquín Balaguer a la presidencia; su período entre 1966 y 1978 estuvo marcado por restricciones a la oposición.\n- En 1978, Antonio Guzmán derrotó a Balaguer; su investidura en agosto marcó una transferencia pacífica de poder.\n- En 1984, medidas de austeridad y el aumento de precios básicos precedieron disturbios en abril.\n- En 1994, denuncias de fraude electoral llevaron a un acuerdo para acortar el mandato de Balaguer y a reformas institucionales.
 
 ## Cronología de misiones y salto temporal\nLa campaña táctica no es una cronología continua. Las operaciones de 1966, 1968, 1970 y 1972 son escenarios dramatizados de dilemas políticos, logísticos y civiles; no se atribuyen a un incidente específico sin evidencia documental. No presentar sus personajes, diálogos, objetivos tácticos o ubicaciones compuestas como hechos reales. La misión 6 se sitúa el 28 de diciembre de 2026, en el contexto del ataque reportado contra Cuba. El epílogo de temporada ocurre el 29 de diciembre de 2026 en Mar-a-Lago.\n\n## Misión 6 y epílogo contemporáneo — 28 y 29 de diciembre de 2026
 - **28 dic. 2026:** Reuters informa que Estados Unidos lanzó ataques aéreos contra instalaciones militares y un astillero naval en La Habana. La administración Trump afirmó que los objetivos estaban vinculados a capacidades de drones militares. Cuba denunció el ataque y advirtió que respondería ante nuevas agresiones. Mantener las afirmaciones de cada gobierno atribuidas y distinguirlas de la verificación independiente.
