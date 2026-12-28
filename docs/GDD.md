@@ -1,38 +1,29 @@
-# Game Design Document — Escudo del Caribe
+# GDD — Escudo del Caribe 0.2.0
 
-**Versión:** 0.1.0 · **Estado:** vertical slice jugable · **Género:** estrategia narrativa histórica · **Plataforma inicial:** navegador/PC.
-
-## High concept
-Un juego de estrategia narrativa en el que el jugador administra decisiones políticas durante crisis históricas latinoamericanas. Comienza dentro de instituciones que buscan estabilidad y respaldo exterior; descubre progresivamente el costo de la dependencia y debe equilibrar soberanía, legitimidad, protección civil y cooperación regional.
-
-## Fantasía del jugador
-«Gobernar bajo presión, comprender las consecuencias de las decisiones y decidir qué significa recuperar la capacidad colectiva de elegir».
+## Concepto
+Estrategia política histórica para un jugador. El jugador forma parte de un consejo civil ficticio durante la crisis dominicana de 1965. Administra recursos limitados, elige políticas, equilibra facciones, responde a acontecimientos y construye instituciones capaces de defender la autodeterminación.
 
 ## Pilares
-1. **Historia con trazabilidad:** hechos, interpretaciones y ficción se identifican por separado.
-2. **Consecuencias sistémicas:** ninguna decisión importante afecta una sola variable.
-3. **Agencia latinoamericana:** las sociedades, instituciones y élites locales tienen agencia propia.
-4. **Contradicción moral:** estabilidad, soberanía, legitimidad y protección civil pueden entrar en conflicto.
-5. **Rejugabilidad:** finales y estados emergentes dependen de las decisiones acumuladas.
+1. Soberanía sistémica: deuda, contratos, comercio, instituciones, legitimidad y alianzas.
+2. Protección civil como obligación central, no como simple multiplicador.
+3. Agencia local: las facciones domésticas tienen intereses y capacidad de veto.
+4. Integridad histórica: hecho, justificación oficial, controversia, ficción y contrafactual se distinguen.
+5. Victoria sin conquista: el final enfrenta mecanismos de poder, no a la población de otro país.
 
-## Loop principal
-Leer situación → evaluar indicadores → elegir política → aplicar consecuencias → desbloquear contexto documental → avanzar al siguiente capítulo → evaluar desenlace.
+## Loop
+Leer etapa → revisar indicadores y facciones → gastar hasta dos acciones → resolver evento → recibir tesoro → avanzar → confrontación final → desenlace.
 
-## Sistemas
-- Soberanía: margen de decisión nacional.
-- Legitimidad: confianza pública e institucional.
-- Estabilidad: capacidad de evitar una ruptura inmediata.
-- Protección civil: prioridad dada a vidas, servicios y asistencia.
-- Integración regional: capacidad de cooperación con vecinos.
-- Dependencia externa: exposición a condiciones impuestas por actores externos.
+## Simulación
+Soberanía, legitimidad, estabilidad, protección civil, integración regional, dependencia externa, economía, empleo y tesoro. Los créditos son unidades abstractas de juego. Facciones: organizaciones civiles, instituciones públicas, mandos de seguridad, productores/comerciantes y red diplomática caribeña.
 
-Todos los valores son abstracciones lúdicas de 0 a 100, no estadísticas históricas.
+## Campaña
+12 rondas en seis etapas (1965, 1966, 1968, 1970, 1972, 1975). El marco documentado termina en 1966; 1968–1975 es historia alternativa explícita. La confrontación final ofrece cuatro mandatos estratégicos.
 
-## Campaña inicial
-República Dominicana, 1965–1966. Siete nodos narrativos: crisis constitucional; llamada de Washington; protección civil y libertades; negociación; paz bajo vigilancia; memoria y reformas; epílogo. El jugador es un asesor civil ficticio, no una figura histórica.
+## Finales
+Confederación del Caribe; estabilidad dependiente; isla solitaria; colapso institucional; transición incompleta.
 
-## Condición de cierre
-La campaña termina tras el epílogo. Cinco finales evalúan combinaciones de legitimidad, protección civil, soberanía, estabilidad, integración regional y dependencia. Guardar/cargar conserva el estado.
+## UX
+Interfaz responsive, controles de teclado, foco visible, diálogos accesibles y guardado local. Pendiente auditoría WCAG y matriz de navegadores.
 
-## Contenido futuro
-Campañas separadas para Guatemala, Chile, Cuba, Nicaragua y Panamá, cada una con cronología, dossier de fuentes, actores locales, decisiones y finales investigados individualmente. No reutilizar mecánicamente una misma historia entre países.
+## Fuera de alcance 0.2.0
+Otras campañas nacionales, multijugador, combate en tiempo real, actuación de voz y guardado en nube.
