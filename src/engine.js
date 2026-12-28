@@ -1,7 +1,7 @@
 import{awardXP}from'./progression.js';
 const clamp=n=>Math.max(0,Math.min(100,Math.round(n))),clone=x=>JSON.parse(JSON.stringify(x));
 const keys=['sovereignty','legitimacy','stability','lives','regional','dependency','economy','jobs'];
-export const validateCampaign=c=>{if(!c.id||c.stages.length!==6||c.actions.length<12||!c.final?.choices?.length)throw Error('Campaña incompleta');return true};
+export const validateCampaign=c=>{if(!c.id||c.stages.length!==11||c.actions.length<12||!c.final?.choices?.length)throw Error('Campaña incompleta');return true};
 export const newGame=c=>({version:3,turn:0,ap:2,budget:12,sovereignty:48,legitimacy:50,stability:46,lives:58,regional:22,dependency:42,economy:42,jobs:38,factions:c.factions.map(f=>({id:f[0],name:f[1],description:f[2],power:f[3],trust:f[4]})),log:[],unlocked:[],pending:null,ended:false,ending:null,xp:0,level:1,skillPoints:0,skills:{investigator:0,diplomat:0,logistician:0,technician:0,organizer:0},credits:20,inventory:[],equipped:[],challenge:null,challengeHistory:[]});
 export const apply=(s,e)=>{for(const [k,v] of Object.entries(e||{})){if(k==='budget')s.budget=Math.max(-10,Math.min(40,s.budget+v));else if(keys.includes(k))s[k]=clamp(s[k]+v)}};
 const faction=(s,e)=>{for(const [id,d] of Object.entries(e||{})){const f=s.factions.find(x=>x.id===id);if(f){f.trust=clamp(f.trust+d);f.power=clamp(f.power+(d<0?Math.ceil(-d/3):Math.floor(d/4)))}}};
