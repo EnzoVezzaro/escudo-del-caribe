@@ -1,0 +1,974 @@
+{
+  "edits": [
+    {
+      "op": "add",
+      "id": "cast-marin",
+      "type": "group",
+      "title": "MARIN · 3 generations / 9 identities",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "width": 1740,
+      "height": 1850
+    },
+    {
+      "op": "add",
+      "id": "master-tomas",
+      "type": "image",
+      "title": "MASTER PENDING · Tomás | Estibador y timonel",
+      "position": {
+        "x": 40,
+        "y": 65
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Tomás, adult fictional Estibador y timonel, born 1938, Carga fardos como si fueran plumas y conoce cada corriente del puerto.. Family marin, gen 1. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-marin"
+    },
+    {
+      "op": "add",
+      "id": "master-lucia",
+      "type": "image",
+      "title": "MASTER PENDING · Lucía | Curandera del barrio",
+      "position": {
+        "x": 590,
+        "y": 65
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Lucía, adult fictional Curandera del barrio, born 1942, Sana con hierbas y palabras; nadie discute con ella en la plaza.. Family marin, gen 1. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-marin"
+    },
+    {
+      "op": "add",
+      "id": "master-samuel",
+      "type": "image",
+      "title": "MASTER PENDING · Samuel | Radioaficionado",
+      "position": {
+        "x": 1140,
+        "y": 65
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Samuel, adult fictional Radioaficionado, born 1946, Anota frecuencias y noticias en cuadernos que nadie más conserva.. Family marin, gen 1. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-marin"
+    },
+    {
+      "op": "add",
+      "id": "master-elena",
+      "type": "image",
+      "title": "MASTER PENDING · Elena | Maestra y sindicalista",
+      "position": {
+        "x": 40,
+        "y": 575
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Elena, adult fictional Maestra y sindicalista, born 1962, Hija de Lucía. Organiza asambleas y guarda actas con celo.. Family marin, gen 2. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-marin"
+    },
+    {
+      "op": "add",
+      "id": "master-nicolas",
+      "type": "image",
+      "title": "MASTER PENDING · Nicolás | Mecánico naval",
+      "position": {
+        "x": 590,
+        "y": 575
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Nicolás, adult fictional Mecánico naval, born 1966, Hijo de Tomás. Resucita motores que otros dan por perdidos.. Family marin, gen 2. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-marin"
+    },
+    {
+      "op": "add",
+      "id": "master-rosa",
+      "type": "image",
+      "title": "MASTER PENDING · Rosa | Enfermera comunitaria",
+      "position": {
+        "x": 1140,
+        "y": 575
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Rosa, adult fictional Enfermera comunitaria, born 1969, Sobrina de Lucía. Lleva un botiquín y un registro de cada casa.. Family marin, gen 2. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-marin"
+    },
+    {
+      "op": "add",
+      "id": "master-diego",
+      "type": "image",
+      "title": "MASTER PENDING · Diego | Buzo y rescatista",
+      "position": {
+        "x": 40,
+        "y": 1085
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Diego, adult fictional Buzo y rescatista, born 1988, Hijo de Nicolás. Baja al agua turbia sin dudar.. Family marin, gen 3. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-marin"
+    },
+    {
+      "op": "add",
+      "id": "master-lua",
+      "type": "image",
+      "title": "MASTER PENDING · Lua | Ingeniera de redes",
+      "position": {
+        "x": 590,
+        "y": 1085
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Lua, adult fictional Ingeniera de redes, born 1993, Hija de Elena. Conecta antenas y respalda archivos comunitarios.. Family marin, gen 3. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-marin"
+    },
+    {
+      "op": "add",
+      "id": "master-amara",
+      "type": "image",
+      "title": "MASTER PENDING · Amara | Gestora cultural",
+      "position": {
+        "x": 1140,
+        "y": 1085
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Amara, adult fictional Gestora cultural, born 1999, Nieta de Rosa. Teje acuerdos entre vecinos y visitantes.. Family marin, gen 3. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-marin"
+    },
+    {
+      "op": "add",
+      "id": "cast-montalvo",
+      "type": "group",
+      "title": "MONTALVO · 3 generations / 9 identities",
+      "position": {
+        "x": 1800,
+        "y": 0
+      },
+      "width": 1740,
+      "height": 1850
+    },
+    {
+      "op": "add",
+      "id": "master-valentina",
+      "type": "image",
+      "title": "MASTER PENDING · Valentina | Bodeguera",
+      "position": {
+        "x": 40,
+        "y": 65
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Valentina, adult fictional Bodeguera, born 1936, Lleva las cuentas de la bodega en la cabeza y los bultos en los brazos.. Family montalvo, gen 1. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-montalvo"
+    },
+    {
+      "op": "add",
+      "id": "master-efrain",
+      "type": "image",
+      "title": "MASTER PENDING · Efraín | Contador",
+      "position": {
+        "x": 590,
+        "y": 65
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Efraín, adult fictional Contador, born 1940, Revisa libros ajenos con la misma paciencia con que remienda los propios.. Family montalvo, gen 1. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-montalvo"
+    },
+    {
+      "op": "add",
+      "id": "master-camila",
+      "type": "image",
+      "title": "MASTER PENDING · Camila | Costurera y mediadora",
+      "position": {
+        "x": 1140,
+        "y": 65
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Camila, adult fictional Costurera y mediadora, born 1944, Remienda vestidos y enemistades con la misma aguja.. Family montalvo, gen 1. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-montalvo"
+    },
+    {
+      "op": "add",
+      "id": "master-hector",
+      "type": "image",
+      "title": "MASTER PENDING · Héctor | Comerciante y concejal",
+      "position": {
+        "x": 40,
+        "y": 575
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Héctor, adult fictional Comerciante y concejal, born 1958, Hijo de Valentina. Aprendió a negociar entre arrobas de arroz y actas municipales.. Family montalvo, gen 2. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-montalvo"
+    },
+    {
+      "op": "add",
+      "id": "master-teresa",
+      "type": "image",
+      "title": "MASTER PENDING · Teresa | Farmacéutica",
+      "position": {
+        "x": 590,
+        "y": 575
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Teresa, adult fictional Farmacéutica, born 1964, Hija de Camila. Sabe qué medicina falta antes de que se acabe.. Family montalvo, gen 2. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-montalvo"
+    },
+    {
+      "op": "add",
+      "id": "master-oscar",
+      "type": "image",
+      "title": "MASTER PENDING · Óscar | Transportista",
+      "position": {
+        "x": 1140,
+        "y": 575
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Óscar, adult fictional Transportista, born 1968, Sobrino de Efraín. Mueve camiones y contactos por toda la isla.. Family montalvo, gen 2. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-montalvo"
+    },
+    {
+      "op": "add",
+      "id": "master-ines",
+      "type": "image",
+      "title": "MASTER PENDING · Inés | Abogada comunitaria",
+      "position": {
+        "x": 40,
+        "y": 1085
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Inés, adult fictional Abogada comunitaria, born 1987, Hija de Héctor. Defiende contratos de agua y causa común.. Family montalvo, gen 3. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-montalvo"
+    },
+    {
+      "op": "add",
+      "id": "master-mateo",
+      "type": "image",
+      "title": "MASTER PENDING · Mateo | Técnico solar",
+      "position": {
+        "x": 590,
+        "y": 1085
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Mateo, adult fictional Técnico solar, born 1992, Hijo de Teresa. Instala paneles donde la red eléctrica falla.. Family montalvo, gen 3. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-montalvo"
+    },
+    {
+      "op": "add",
+      "id": "master-clara",
+      "type": "image",
+      "title": "MASTER PENDING · Clara | Psicóloga social",
+      "position": {
+        "x": 1140,
+        "y": 1085
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Clara, adult fictional Psicóloga social, born 1997, Hija de Óscar. Acompaña duelos y documenta lo que la comunidad recuerda.. Family montalvo, gen 3. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-montalvo"
+    },
+    {
+      "op": "add",
+      "id": "cast-duverge",
+      "type": "group",
+      "title": "DUVERGE · 3 generations / 9 identities",
+      "position": {
+        "x": 3600,
+        "y": 0
+      },
+      "width": 1740,
+      "height": 1850
+    },
+    {
+      "op": "add",
+      "id": "master-aurora",
+      "type": "image",
+      "title": "MASTER PENDING · Aurora | Notaria",
+      "position": {
+        "x": 40,
+        "y": 65
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Aurora, adult fictional Notaria, born 1934, Conoce el valor exacto de una firma y el precio de guardar silencio.. Family duverge, gen 1. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-duverge"
+    },
+    {
+      "op": "add",
+      "id": "master-anibal",
+      "type": "image",
+      "title": "MASTER PENDING · Aníbal | Médico",
+      "position": {
+        "x": 590,
+        "y": 65
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Aníbal, adult fictional Médico, born 1938, Atiende en la casa y archiva cada historia clínica.. Family duverge, gen 1. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-duverge"
+    },
+    {
+      "op": "add",
+      "id": "master-beatriz",
+      "type": "image",
+      "title": "MASTER PENDING · Beatriz | Ingeniera civil",
+      "position": {
+        "x": 1140,
+        "y": 65
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Beatriz, adult fictional Ingeniera civil, born 1943, Calcula puentes y carga vigas sin pedir permiso.. Family duverge, gen 1. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-duverge"
+    },
+    {
+      "op": "add",
+      "id": "master-rafael",
+      "type": "image",
+      "title": "MASTER PENDING · Rafael | Diplomático",
+      "position": {
+        "x": 40,
+        "y": 575
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Rafael, adult fictional Diplomático, born 1957, Hijo de Aurora. Negocia con la misma libreta con que su madre redactaba.. Family duverge, gen 2. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-duverge"
+    },
+    {
+      "op": "add",
+      "id": "master-sofia",
+      "type": "image",
+      "title": "MASTER PENDING · Sofía | Arquitecta",
+      "position": {
+        "x": 590,
+        "y": 575
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Sofía, adult fictional Arquitecta, born 1962, Hija de Beatriz. Diseña refugios que resisten temporales.. Family duverge, gen 2. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-duverge"
+    },
+    {
+      "op": "add",
+      "id": "master-gabriel",
+      "type": "image",
+      "title": "MASTER PENDING · Gabriel | Médico salubrista",
+      "position": {
+        "x": 1140,
+        "y": 575
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Gabriel, adult fictional Médico salubrista, born 1966, Sobrino de Aníbal. Piensa en barrios enteros como si fueran un solo paciente.. Family duverge, gen 2. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-duverge"
+    },
+    {
+      "op": "add",
+      "id": "master-mariana",
+      "type": "image",
+      "title": "MASTER PENDING · Mariana | Periodista de datos",
+      "position": {
+        "x": 40,
+        "y": 1085
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Mariana, adult fictional Periodista de datos, born 1985, Hija de Rafael. Publica bases de datos que caben en un bolsillo.. Family duverge, gen 3. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-duverge"
+    },
+    {
+      "op": "add",
+      "id": "master-joaquin",
+      "type": "image",
+      "title": "MASTER PENDING · Joaquín | Ingeniero ambiental",
+      "position": {
+        "x": 590,
+        "y": 1085
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Joaquín, adult fictional Ingeniero ambiental, born 1990, Hijo de Sofía. Trabaja en agua, suelos y energía para comunidades.. Family duverge, gen 3. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-duverge"
+    },
+    {
+      "op": "add",
+      "id": "master-valeria",
+      "type": "image",
+      "title": "MASTER PENDING · Valeria | Cooperante",
+      "position": {
+        "x": 1140,
+        "y": 1085
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Valeria, adult fictional Cooperante, born 1995, Hija de Gabriel. Convencida de que los archivos sirven para curar.. Family duverge, gen 3. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-duverge"
+    },
+    {
+      "op": "add",
+      "id": "cast-lora",
+      "type": "group",
+      "title": "LORA · 3 generations / 9 identities",
+      "position": {
+        "x": 5400,
+        "y": 0
+      },
+      "width": 1740,
+      "height": 1850
+    },
+    {
+      "op": "add",
+      "id": "master-lora1934",
+      "type": "image",
+      "title": "MASTER PENDING · Octavio | Armador",
+      "position": {
+        "x": 40,
+        "y": 65
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Octavio, adult fictional Armador, born 1934, Le debe la concesión al ministro y tres nóminas al puerto.. Family lora, gen 1. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-lora"
+    },
+    {
+      "op": "add",
+      "id": "master-lora1938",
+      "type": "image",
+      "title": "MASTER PENDING · Alba | Médica de a bordo",
+      "position": {
+        "x": 590,
+        "y": 65
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Alba, adult fictional Médica de a bordo, born 1938, Lleva una segunda lista con los nombres de los polizones.. Family lora, gen 1. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-lora"
+    },
+    {
+      "op": "add",
+      "id": "master-lora1943",
+      "type": "image",
+      "title": "MASTER PENDING · René | Jefe de máquinas",
+      "position": {
+        "x": 1140,
+        "y": 65
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: René, adult fictional Jefe de máquinas, born 1943, Quiere abrir el depósito a los vecinos.. Family lora, gen 1. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-lora"
+    },
+    {
+      "op": "add",
+      "id": "master-lora1961",
+      "type": "image",
+      "title": "MASTER PENDING · Marcos | Perito naval",
+      "position": {
+        "x": 40,
+        "y": 575
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Marcos, adult fictional Perito naval, born 1961, Hijo de Octavio. Investiga las facturas de su padre.. Family lora, gen 2. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-lora"
+    },
+    {
+      "op": "add",
+      "id": "master-lora1964",
+      "type": "image",
+      "title": "MASTER PENDING · Petra | Delegada sindical",
+      "position": {
+        "x": 590,
+        "y": 575
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Petra, adult fictional Delegada sindical, born 1964, Hija de Alba. Habla en la asamblea del puerto.. Family lora, gen 2. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-lora"
+    },
+    {
+      "op": "add",
+      "id": "master-lora1966",
+      "type": "image",
+      "title": "MASTER PENDING · Joel | Buzo",
+      "position": {
+        "x": 1140,
+        "y": 575
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Joel, adult fictional Buzo, born 1966, Hijo de René. Repara el casco que nadie quiere asegurar.. Family lora, gen 2. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-lora"
+    },
+    {
+      "op": "add",
+      "id": "master-lora1986",
+      "type": "image",
+      "title": "MASTER PENDING · Nadia | Auditora",
+      "position": {
+        "x": 40,
+        "y": 1085
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Nadia, adult fictional Auditora, born 1986, Hija de Marcos. Busca al verdadero dueño del astillero.. Family lora, gen 3. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-lora"
+    },
+    {
+      "op": "add",
+      "id": "master-lora1989",
+      "type": "image",
+      "title": "MASTER PENDING · Ariel | Socorrista",
+      "position": {
+        "x": 590,
+        "y": 1085
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Ariel, adult fictional Socorrista, born 1989, Hijo de Petra. Usa las lanchas para rescates.. Family lora, gen 3. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-lora"
+    },
+    {
+      "op": "add",
+      "id": "master-lora1992",
+      "type": "image",
+      "title": "MASTER PENDING · Sol | Operadora de radio",
+      "position": {
+        "x": 1140,
+        "y": 1085
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSINGLE approved master still, not atlas yet: Sol, adult fictional Operadora de radio, born 1992, Hija de Joel. Conserva las llamadas de auxilio.. Family lora, gen 3. Side view facing RIGHT, relaxed neutral stance exactly at stated age in story, feet visible, medium 52 logical pixels high in future 64×80 frame. Historically accurate clothing relative to generation, distinctive face, natural hair and color ramps, simple pose with no weapon or action FX. Single full-body character centered with generous empty margin on solid pure magenta matte; no shadow outside feet, no other objects or text. Maintain one approved master for every animation. Original design; no reference screenshots.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      },
+      "parentId": "cast-lora"
+    },
+    {
+      "op": "add",
+      "id": "tomas-idle",
+      "type": "image",
+      "title": "TOMÁS · idle motion (after master approval)",
+      "position": {
+        "x": 40,
+        "y": 2030
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset. Act on the SAME approved Tomás master identity linked as actual image reference. Produce ONLY idle action key drawings: 6 distinct sequential poses, breathing, blink, small weight shift, stable feet. Side-on right, fixed scale and registered baseline, same costume, safe clear spacing, no text, no background other than uniform chroma. Use individual action pipeline; after selection normalize and export a real atlas with frame timing. This is a motion source, never single cutout.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      }
+    },
+    {
+      "op": "connect",
+      "from": "master-tomas",
+      "to": "tomas-idle"
+    },
+    {
+      "op": "add",
+      "id": "tomas-run",
+      "type": "image",
+      "title": "TOMÁS · run motion (after master approval)",
+      "position": {
+        "x": 590,
+        "y": 2030
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset. Act on the SAME approved Tomás master identity linked as actual image reference. Produce ONLY run action key drawings: 8 distinct sequential poses, distinct contact passing flight and opposing foot poses, planted ground contact. Side-on right, fixed scale and registered baseline, same costume, safe clear spacing, no text, no background other than uniform chroma. Use individual action pipeline; after selection normalize and export a real atlas with frame timing. This is a motion source, never single cutout.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      }
+    },
+    {
+      "op": "connect",
+      "from": "master-tomas",
+      "to": "tomas-run"
+    },
+    {
+      "op": "add",
+      "id": "tomas-jump-land",
+      "type": "image",
+      "title": "TOMÁS · jump-land motion (after master approval)",
+      "position": {
+        "x": 1140,
+        "y": 2030
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset. Act on the SAME approved Tomás master identity linked as actual image reference. Produce ONLY jump-land action key drawings: 7 distinct sequential poses, crouch, rise, apex, fall, bend on landing, recovery, root registered. Side-on right, fixed scale and registered baseline, same costume, safe clear spacing, no text, no background other than uniform chroma. Use individual action pipeline; after selection normalize and export a real atlas with frame timing. This is a motion source, never single cutout.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      }
+    },
+    {
+      "op": "connect",
+      "from": "master-tomas",
+      "to": "tomas-jump-land"
+    },
+    {
+      "op": "add",
+      "id": "tomas-dash-attack",
+      "type": "image",
+      "title": "TOMÁS · dash-attack motion (after master approval)",
+      "position": {
+        "x": 40,
+        "y": 2550
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset. Act on the SAME approved Tomás master identity linked as actual image reference. Produce ONLY dash-attack action key drawings: 6 distinct sequential poses, anticipation, action, follow-through, recovery, no drawn FX from body sheet. Side-on right, fixed scale and registered baseline, same costume, safe clear spacing, no text, no background other than uniform chroma. Use individual action pipeline; after selection normalize and export a real atlas with frame timing. This is a motion source, never single cutout.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      }
+    },
+    {
+      "op": "connect",
+      "from": "master-tomas",
+      "to": "tomas-dash-attack"
+    },
+    {
+      "op": "add",
+      "id": "tomas-interact-hurt",
+      "type": "image",
+      "title": "TOMÁS · interact-hurt motion (after master approval)",
+      "position": {
+        "x": 590,
+        "y": 2550
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset. Act on the SAME approved Tomás master identity linked as actual image reference. Produce ONLY interact-hurt action key drawings: 6 distinct sequential poses, reach and recoil as separate authored actions; no duplicate frame states. Side-on right, fixed scale and registered baseline, same costume, safe clear spacing, no text, no background other than uniform chroma. Use individual action pipeline; after selection normalize and export a real atlas with frame timing. This is a motion source, never single cutout.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      }
+    },
+    {
+      "op": "connect",
+      "from": "master-tomas",
+      "to": "tomas-interact-hurt"
+    }
+  ]
+}

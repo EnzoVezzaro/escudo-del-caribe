@@ -1,0 +1,177 @@
+{
+  "edits": [
+    {
+      "op": "add",
+      "id": "gdd",
+      "type": "document",
+      "title": "Main GDD — new pixel-action reconstruction",
+      "position": {
+        "x": 0,
+        "y": 30
+      },
+      "path": "docs/PIXEL-ACTION-RECONSTRUCTION.md",
+      "width": 560,
+      "height": 550
+    },
+    {
+      "op": "add",
+      "id": "research",
+      "type": "document",
+      "title": "Ten pixel-game references / no cutouts",
+      "position": {
+        "x": 620,
+        "y": 30
+      },
+      "path": "docs/PIXEL-ACTION-REFERENCE-MATRIX.md",
+      "width": 560,
+      "height": 550
+    },
+    {
+      "op": "add",
+      "id": "native",
+      "type": "document",
+      "title": "OhMyGame native lifecycle and Astra handoff",
+      "position": {
+        "x": 1240,
+        "y": 30
+      },
+      "path": "docs/pixel-action/OHMYGAME-HANDOFF.md",
+      "width": 560,
+      "height": 550
+    },
+    {
+      "op": "add",
+      "id": "m1-brief",
+      "type": "document",
+      "title": "M1: playable vertical slice",
+      "position": {
+        "x": 1860,
+        "y": 30
+      },
+      "path": "docs/pixel-action/M1-VERTICAL-SLICE.md",
+      "width": 560,
+      "height": 550
+    },
+    {
+      "op": "add",
+      "id": "asset-registry",
+      "type": "file",
+      "title": "Asset inventory and atlas plans: 36 identities / 14 locations",
+      "position": {
+        "x": 620,
+        "y": 680
+      },
+      "path": "docs/pixel-action/ASSET-PRODUCTION.json"
+    },
+    {
+      "op": "add",
+      "id": "gate-1",
+      "type": "text",
+      "title": "01 — Art approval",
+      "position": {
+        "x": 0,
+        "y": 1250
+      },
+      "width": 480,
+      "height": 250,
+      "data": {
+        "text": "One original character master; side-view pixel clusters; no outer halo, no photo cutout. Inspect before animation."
+      }
+    },
+    {
+      "op": "add",
+      "id": "gate-2",
+      "type": "text",
+      "title": "02 — Asset creation",
+      "position": {
+        "x": 520,
+        "y": 1250
+      },
+      "width": 480,
+      "height": 250,
+      "data": {
+        "text": "Master → pixel redraw → independent per-action animation → alpha and pivot QA → engine atlas. True original tiles and props; no static screenshot."
+      }
+    },
+    {
+      "op": "add",
+      "id": "gate-3",
+      "type": "text",
+      "title": "03 — Engine and gameplay",
+      "position": {
+        "x": 1040,
+        "y": 1250
+      },
+      "width": 480,
+      "height": 250,
+      "data": {
+        "text": "Phaser + Tiled native candidate; fixed-step simulation, room/scene graph, 2D parallax, movement and collision. Functional game loop."
+      }
+    },
+    {
+      "op": "add",
+      "id": "gate-4",
+      "type": "text",
+      "title": "04 — Actual QA",
+      "position": {
+        "x": 1560,
+        "y": 1250
+      },
+      "width": 480,
+      "height": 250,
+      "data": {
+        "text": "Title → route → family swap → encounter → regroup → save; inspect native gameplay captures and 60fps real measurements; reject flat cutouts."
+      }
+    },
+    {
+      "op": "add",
+      "id": "gate-5",
+      "type": "text",
+      "title": "05 — Full campaign",
+      "position": {
+        "x": 2080,
+        "y": 1250
+      },
+      "width": 480,
+      "height": 250,
+      "data": {
+        "text": "Only expand after visual and gameplay gate. Four family arcs and 11 chapters with interludes; all gameplay systems, minigames, original bosses and ending."
+      }
+    },
+    {
+      "op": "connect",
+      "from": "gate-1",
+      "to": "gate-2"
+    },
+    {
+      "op": "connect",
+      "from": "gate-2",
+      "to": "gate-3"
+    },
+    {
+      "op": "connect",
+      "from": "gate-3",
+      "to": "gate-4"
+    },
+    {
+      "op": "connect",
+      "from": "gate-4",
+      "to": "gate-5"
+    },
+    {
+      "op": "add",
+      "id": "quota",
+      "type": "text",
+      "title": "Execution gate",
+      "position": {
+        "x": 0,
+        "y": 680
+      },
+      "width": 560,
+      "height": 360,
+      "data": {
+        "text": "Astra paused; resume at quota return only after confirming ≥1GiB free and >3% remaining; no paid credits, no broad skills, no old runtime/asset reuse. PR #6 is draft; no merge or publish."
+      }
+    }
+  ]
+}

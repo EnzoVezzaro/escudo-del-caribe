@@ -2,7 +2,7 @@
   "$schema": "https://www.ohmygame.ai/schema/project-1.json",
   "type": "general",
   "title": "escudo del caribe",
-  "design": "docs/ESCUDO-HD2D-PRODUCTION.md",
+  "design": "docs/PIXEL-ACTION-RECONSTRUCTION.md",
   "cover": "public/assets/branding/cover.jpg",
   "icon": "public/assets/branding/icon.png",
   "skills": {

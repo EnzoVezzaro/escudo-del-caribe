@@ -1,0 +1,156 @@
+{
+  "edits": [
+    {
+      "op": "add",
+      "id": "approved-logo",
+      "type": "asset",
+      "title": "Approved standalone logo (only retained branding asset)",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "path": "public/assets/branding/logo.png"
+    },
+    {
+      "op": "add",
+      "id": "screen-title",
+      "type": "text",
+      "title": "Title and Start",
+      "position": {
+        "x": 620,
+        "y": 0
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Original animated street scene from real game layers, logo and accessible buttons; no cover/reference wallpaper."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-families",
+      "type": "text",
+      "title": "Family select and legacy",
+      "position": {
+        "x": 1170,
+        "y": 0
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Staged animated family characters in their distinct houses, social context and controlled information. Switching is an in-world mechanic, not static cards."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-hud",
+      "type": "text",
+      "title": "HUD and controls",
+      "position": {
+        "x": 1720,
+        "y": 0
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Small portrait, hearts, ability, role and objective, map, no full-screen cards. Pixel-snapped UI, actual font and DOM/text contrast."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-map",
+      "type": "text",
+      "title": "World map / inventory",
+      "position": {
+        "x": 620,
+        "y": 320
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Connected room map with discovered routes, readable item states, legible icons and actual navigation."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-defeat",
+      "type": "text",
+      "title": "Regroup and checkpoint",
+      "position": {
+        "x": 1170,
+        "y": 320
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Original shelter scene. Explain only lost attempt loot, keep family intact. Retry and switch, preserve banked resources."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-archive",
+      "type": "text",
+      "title": "Dialogue / historical archive",
+      "position": {
+        "x": 1720,
+        "y": 320
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "In-world brief conversation, verified public record separate from invented family narrative."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-epilogue",
+      "type": "text",
+      "title": "Original closing cinematic",
+      "position": {
+        "x": 620,
+        "y": 640
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Original satire based on historical sources and fictional framing; consistent logo; future event not asserted as fact."
+      }
+    },
+    {
+      "op": "add",
+      "id": "screen-qa",
+      "type": "text",
+      "title": "Native playtest gates",
+      "position": {
+        "x": 1170,
+        "y": 640
+      },
+      "width": 500,
+      "height": 280,
+      "data": {
+        "text": "Check actual game screenshots and motion at 30s; no placeholder, no source screenshot, no flat cutouts. 60fps measured."
+      }
+    },
+    {
+      "op": "add",
+      "id": "ui-icons",
+      "type": "image",
+      "title": "Original pixel HUD icon atlas (pending)",
+      "position": {
+        "x": 0,
+        "y": 620
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSeparate isolated icons on magenta: hearts/health, stamina, navigation, five family skill symbols, coins/resources, journal, pause, settings, save, confirmed route and locked route. Crisp 16/24/32 pixel grid. No text, single consistent palette, no screenshot or entire UI baked into image.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      }
+    }
+  ]
+}

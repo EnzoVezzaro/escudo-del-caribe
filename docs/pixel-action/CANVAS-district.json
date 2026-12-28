@@ -1,0 +1,382 @@
+{
+  "edits": [
+    {
+      "op": "add",
+      "id": "mission-m1",
+      "type": "text",
+      "title": "M1 · Un corredor para la ciudad",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "width": 510,
+      "height": 280,
+      "data": {
+        "text": "1965 | Santo Domingo\nProduction checklist: foreground-occluders, collidable-tiles, independent-props, midground-houses, far-skyline, lighting-vfx, NPC-animation, room-map, ambient-audio.\nAuthor side-scrolling room graph & separate tilemap with collision/ladders/interact/exits, original visual components and gameplay unique to chapter. Read main GDD; asset status NOT_GENERATED. Never turn a concept screenshot into a room."
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m2",
+      "type": "text",
+      "title": "M2 · Lo que debe quedar escrito",
+      "position": {
+        "x": 540,
+        "y": 0
+      },
+      "width": 510,
+      "height": 280,
+      "data": {
+        "text": "1966 | Santo Domingo\nProduction checklist: foreground-occluders, collidable-tiles, independent-props, midground-houses, far-skyline, lighting-vfx, NPC-animation, room-map, ambient-audio.\nAuthor side-scrolling room graph & separate tilemap with collision/ladders/interact/exits, original visual components and gameplay unique to chapter. Read main GDD; asset status NOT_GENERATED. Never turn a concept screenshot into a room."
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m3",
+      "type": "text",
+      "title": "M3 · El voto bajo vigilancia",
+      "position": {
+        "x": 1080,
+        "y": 0
+      },
+      "width": 510,
+      "height": 280,
+      "data": {
+        "text": "1978 | República Dominicana\nProduction checklist: foreground-occluders, collidable-tiles, independent-props, midground-houses, far-skyline, lighting-vfx, NPC-animation, room-map, ambient-audio.\nAuthor side-scrolling room graph & separate tilemap with collision/ladders/interact/exits, original visual components and gameplay unique to chapter. Read main GDD; asset status NOT_GENERATED. Never turn a concept screenshot into a room."
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m4",
+      "type": "text",
+      "title": "M4 · El costo del ajuste",
+      "position": {
+        "x": 1620,
+        "y": 0
+      },
+      "width": 510,
+      "height": 280,
+      "data": {
+        "text": "1984 | Santo Domingo\nProduction checklist: foreground-occluders, collidable-tiles, independent-props, midground-houses, far-skyline, lighting-vfx, NPC-animation, room-map, ambient-audio.\nAuthor side-scrolling room graph & separate tilemap with collision/ladders/interact/exits, original visual components and gameplay unique to chapter. Read main GDD; asset status NOT_GENERATED. Never turn a concept screenshot into a room."
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m5",
+      "type": "text",
+      "title": "M5 · El pacto que acorta el poder",
+      "position": {
+        "x": 0,
+        "y": 315
+      },
+      "width": 510,
+      "height": 280,
+      "data": {
+        "text": "1994 | República Dominicana\nProduction checklist: foreground-occluders, collidable-tiles, independent-props, midground-houses, far-skyline, lighting-vfx, NPC-animation, room-map, ambient-audio.\nAuthor side-scrolling room graph & separate tilemap with collision/ladders/interact/exits, original visual components and gameplay unique to chapter. Read main GDD; asset status NOT_GENERATED. Never turn a concept screenshot into a room."
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-i1996",
+      "type": "text",
+      "title": "I1996 · El traspaso que se repite",
+      "position": {
+        "x": 540,
+        "y": 315
+      },
+      "width": 510,
+      "height": 280,
+      "data": {
+        "text": "1996 | Santo Domingo · contexto transitable\nProduction checklist: foreground-occluders, collidable-tiles, independent-props, midground-houses, far-skyline, lighting-vfx, NPC-animation, room-map, ambient-audio.\nAuthor side-scrolling room graph & separate tilemap with collision/ladders/interact/exits, original visual components and gameplay unique to chapter. Read main GDD; asset status NOT_GENERATED. Never turn a concept screenshot into a room."
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-i1998",
+      "type": "text",
+      "title": "I1998 · Georges y la reconstrucción",
+      "position": {
+        "x": 1080,
+        "y": 315
+      },
+      "width": 510,
+      "height": 280,
+      "data": {
+        "text": "1998 | Santo Domingo y el sur · contexto transitable\nProduction checklist: foreground-occluders, collidable-tiles, independent-props, midground-houses, far-skyline, lighting-vfx, NPC-animation, room-map, ambient-audio.\nAuthor side-scrolling room graph & separate tilemap with collision/ladders/interact/exits, original visual components and gameplay unique to chapter. Read main GDD; asset status NOT_GENERATED. Never turn a concept screenshot into a room."
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m6",
+      "type": "text",
+      "title": "M6 · El precio de la confianza",
+      "position": {
+        "x": 1620,
+        "y": 315
+      },
+      "width": 510,
+      "height": 280,
+      "data": {
+        "text": "2003–2005 | Santo Domingo\nProduction checklist: foreground-occluders, collidable-tiles, independent-props, midground-houses, far-skyline, lighting-vfx, NPC-animation, room-map, ambient-audio.\nAuthor side-scrolling room graph & separate tilemap with collision/ladders/interact/exits, original visual components and gameplay unique to chapter. Read main GDD; asset status NOT_GENERATED. Never turn a concept screenshot into a room."
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m7",
+      "type": "text",
+      "title": "M7 · Un puente de solidaridad",
+      "position": {
+        "x": 0,
+        "y": 630
+      },
+      "width": 510,
+      "height": 280,
+      "data": {
+        "text": "2010 | Jimaní · frontera\nProduction checklist: foreground-occluders, collidable-tiles, independent-props, midground-houses, far-skyline, lighting-vfx, NPC-animation, room-map, ambient-audio.\nAuthor side-scrolling room graph & separate tilemap with collision/ladders/interact/exits, original visual components and gameplay unique to chapter. Read main GDD; asset status NOT_GENERATED. Never turn a concept screenshot into a room."
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m8",
+      "type": "text",
+      "title": "M8 · Cuando se apagaron las islas",
+      "position": {
+        "x": 540,
+        "y": 630
+      },
+      "width": 510,
+      "height": 280,
+      "data": {
+        "text": "2017 | Puerto Rico · localidad dramatizada\nProduction checklist: foreground-occluders, collidable-tiles, independent-props, midground-houses, far-skyline, lighting-vfx, NPC-animation, room-map, ambient-audio.\nAuthor side-scrolling room graph & separate tilemap with collision/ladders/interact/exits, original visual components and gameplay unique to chapter. Read main GDD; asset status NOT_GENERATED. Never turn a concept screenshot into a room."
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m9",
+      "type": "text",
+      "title": "M9 · La distancia entre nosotros",
+      "position": {
+        "x": 1080,
+        "y": 630
+      },
+      "width": 510,
+      "height": 280,
+      "data": {
+        "text": "2020–2021 | Santo Domingo\nProduction checklist: foreground-occluders, collidable-tiles, independent-props, midground-houses, far-skyline, lighting-vfx, NPC-animation, room-map, ambient-audio.\nAuthor side-scrolling room graph & separate tilemap with collision/ladders/interact/exits, original visual components and gameplay unique to chapter. Read main GDD; asset status NOT_GENERATED. Never turn a concept screenshot into a room."
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m10",
+      "type": "text",
+      "title": "M10 · El río no tiene una sola orilla",
+      "position": {
+        "x": 1620,
+        "y": 630
+      },
+      "width": 510,
+      "height": 280,
+      "data": {
+        "text": "2023 | Dajabón\nProduction checklist: foreground-occluders, collidable-tiles, independent-props, midground-houses, far-skyline, lighting-vfx, NPC-animation, room-map, ambient-audio.\nAuthor side-scrolling room graph & separate tilemap with collision/ladders/interact/exits, original visual components and gameplay unique to chapter. Read main GDD; asset status NOT_GENERATED. Never turn a concept screenshot into a room."
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-m11",
+      "type": "text",
+      "title": "M11 · La noche en que cambió el Caribe",
+      "position": {
+        "x": 0,
+        "y": 945
+      },
+      "width": 510,
+      "height": 280,
+      "data": {
+        "text": "28 DIC 2026 | La Habana · operación ficticia de protección civil\nProduction checklist: foreground-occluders, collidable-tiles, independent-props, midground-houses, far-skyline, lighting-vfx, NPC-animation, room-map, ambient-audio.\nAuthor side-scrolling room graph & separate tilemap with collision/ladders/interact/exits, original visual components and gameplay unique to chapter. Read main GDD; asset status NOT_GENERATED. Never turn a concept screenshot into a room."
+      }
+    },
+    {
+      "op": "add",
+      "id": "mission-sea",
+      "type": "text",
+      "title": "SEA · Maritime rescue and documentation",
+      "position": {
+        "x": 540,
+        "y": 945
+      },
+      "width": 510,
+      "height": 280,
+      "data": {
+        "text": "2026 | Mar Caribe (fictional civilian rescue)\nProduction checklist: sky, coast, water-layers, civilian-vessel, rescue-objects, navigation-vfx, audio.\nAuthor side-scrolling room graph & separate tilemap with collision/ladders/interact/exits, original visual components and gameplay unique to chapter. Read main GDD; asset status NOT_GENERATED. Never turn a concept screenshot into a room."
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-tilekit",
+      "type": "image",
+      "title": "M1 · collidable modular terrain",
+      "position": {
+        "x": 0,
+        "y": 1400
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\n16×16/32×32 modular tile atlas on a precisely aligned grid with limestone walls, weathered ochre brick, cobbles, terracotta roof caps, stairs, wood platforms. Side-view tiled surfaces, edge and corner variants, seamless matching edges, flat orthographic camera. Isolated individual tile cells; no complete scene, no perspective painted buildings, no player.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-far",
+      "type": "image",
+      "title": "M1 · far skyline parallax",
+      "position": {
+        "x": 540,
+        "y": 1400
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nWide noninteractive distant background layer, side-on 1965 Santo Domingo skyline and coastal horizon with authentic subtle silhouette and a warm sunset. Crisp tiny pixel clusters, muted values, no foreground or characters, horizontally tileable seam, meant only as distant layer.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "16:9"
+        }
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-mid",
+      "type": "image",
+      "title": "M1 · rear architecture layer",
+      "position": {
+        "x": 1080,
+        "y": 1400
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nWide side-on intermediate background with original colonial building backs, pitched terracotta roofs, balconies, arched shutters and lush Caribbean street greenery. Lower contrast than gameplay tiles, separately composable sections. NOT a collidable scene, no person, no perspective skew.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "16:9"
+        }
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-props",
+      "type": "image",
+      "title": "M1 · interactable modular props",
+      "position": {
+        "x": 1620,
+        "y": 1400
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nIndividual side-on sprite-sheet props with wide margin in explicit 4×3 equal slots against pure magenta: movable crate, stacked baskets, old period radio, open and closed shutter door, ladder, bench, lamp, awning, market table, water barrel, potted palm, stone arch fragment. Each is separate, same 2D scale and visual style, no whole scene or humans.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-foreground",
+      "type": "image",
+      "title": "M1 · foreground occluders",
+      "position": {
+        "x": 0,
+        "y": 1920
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSide-scrolling foreground modular art: hanging greenery, balcony posts, market awning, foliage silhouettes and railings. Isolated alpha-ready elements, deliberately dark local palette, independently placed to occlude characters only in correct areas. No background scene.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-enemy",
+      "type": "image",
+      "title": "M1 · original symbolic Rumor creature",
+      "position": {
+        "x": 540,
+        "y": 1920
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nOne original invented nonhuman shadow spirit, distinctly shaped ink-blue/amber silhouette like drifting paper and wind, no reference-game design, non-graphic and fictional. One side-view approved master sprite centered on magenta. Later animate separate anticipation, action, recoil and dissipate states.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-civilian",
+      "type": "image",
+      "title": "M1 · civilian master",
+      "position": {
+        "x": 1080,
+        "y": 1920
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nOne adult fictional neighborhood market worker in historically grounded 1965 clothing, side view, original distinct features and pose. Single full-body master with empty magenta margin; later animate walk and idle. No graphic injury or real person.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      }
+    },
+    {
+      "op": "add",
+      "id": "m1-vfx",
+      "type": "image",
+      "title": "M1 · independent game effects atlas",
+      "position": {
+        "x": 1620,
+        "y": 1920
+      },
+      "description": "PENDING — original generation only, not yet approved.",
+      "data": {
+        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nDiscrete pixel FX on regular cells, dusty footfalls, amber interaction sparkle, stylized symbolic hit flash, water glints, small soft-light lamp glow as separate sprites, no words, no characters or environment. Hard pixel edges, clean magenta background, generous padding.",
+        "model": {
+          "provider": "codex",
+          "id": "codex-image"
+        },
+        "params": {
+          "aspectRatio": "1:1"
+        }
+      }
+    }
+  ]
+}
