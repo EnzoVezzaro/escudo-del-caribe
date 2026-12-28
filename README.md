@@ -1,33 +1,38 @@
 # Escudo del Caribe
 
-**Una historia de soberanía.** Juego de estrategia narrativa histórica ambientado en la República Dominicana de 1965.
+**La soberanía no se hereda.** Juego de estrategia política histórica sobre instituciones, presión exterior, protección civil y cooperación regional en el Caribe.
 
-## Ejecutar
-Abre `index.html` en un navegador moderno. No requiere instalación, servidor, conexión a internet ni dependencias externas. El guardado utiliza `localStorage` del navegador.
+## Jugar
+Abre `index.html` en un navegador moderno con soporte para ES modules. Para desarrollo local: `python3 -m http.server 8000`, después visita `http://localhost:8000`. No hay dependencias runtime externas.
 
-## Estado
-Build `0.1.0`: primera campaña jugable de principio a fin. Incluye siete decisiones narrativas, seis indicadores políticos y sociales, cinco desenlaces, guardado/carga local y archivo de contexto histórico.
+## Build 0.2.0 — primera campaña completa
+- 6 etapas, 12 rondas de políticas y dos acciones por ronda.
+- Tesoro limitado, ocho indicadores nacionales y cinco facciones.
+- 14 políticas de economía, seguridad, diplomacia, justicia, instituciones y protección social.
+- Ocho acontecimientos con decisiones y consecuencias.
+- Confrontación final de cuatro frentes: económico, diplomático, político y social.
+- Cinco desenlaces, mapa esquemático, archivo histórico, guardado/carga local.
+- Motor determinista y datos de campaña separados de UI.
 
-## Diseño
-El jugador encarna a un asesor civil ficticio dentro de un consejo de gobierno durante la crisis dominicana de 1965. Los personajes y las decisiones son dramatizados. Los acontecimientos históricos y las fuentes están separados de la ficción en `docs/HISTORICAL_RESEARCH.md`.
+## Integridad histórica
+La campaña documenta el contexto dominicano de 1965–1966. El consejo civil, personajes, diálogos, decisiones del jugador y trayectoria posterior a 1966 son ficción / historia alternativa. Los indicadores son abstracciones lúdicas, no estadísticas históricas. Las fuentes oficiales estadounidenses documentan la perspectiva de Washington, pero no bastan para representar por sí solas la experiencia dominicana. Ver [investigación](docs/HISTORICAL_RESEARCH.md).
 
-## Principios editoriales
-- Diferenciar hechos documentados, interpretación histórica y ficción interactiva.
-- No atribuir órdenes o citas a personas reales sin evidencia primaria.
-- Representar la agencia de actores dominicanos, no solo la de potencias extranjeras.
-- Evitar convertir víctimas y sufrimiento histórico en puntuaciones triviales.
-- La soberanía no equivale automáticamente a justicia: también importan legitimidad, protección civil y rendición de cuentas.
-
-## Controles
-Todo se maneja con ratón, teclado y controles estándar del navegador. `Tab` permite recorrer controles; `Enter` activa botones.
+## Desarrollo
+```sh
+npm test
+npm run check
+python3 -m http.server 8000
+```
 
 ## Estructura
-- `index.html`: interfaz y estilos.
-- `src/game.js`: estado, simulación narrativa, guardado y finales.
-- `docs/GDD.md`: documento de diseño.
-- `docs/DEVELOPMENT_PLAN.md`: ciclo de desarrollo y criterios de aceptación.
-- `docs/HISTORICAL_RESEARCH.md`: base histórica y fuentes.
-- `tests/smoke-test.js`: pruebas de integridad de datos y lógica.
+- `index.html`: interfaz responsive.
+- `content/campaign-do.js`: datos de campaña, políticas, facciones, eventos y fuentes.
+- `src/engine.js`: reglas, transiciones, finales y persistencia.
+- `src/app.js`: interfaz e interacciones.
+- `tests/`: pruebas del motor y smoke test.
+- `docs/`: diseño, lifecycle e investigación.
 
-## Licencia
-Pendiente de decisión antes de publicar. No se incluyen imágenes ni documentos de terceros en esta build.
+## Alcance
+Esta build completa una campaña jugable, no el catálogo multinacional original. Guatemala, Cuba, Chile, Nicaragua y Panamá requieren campañas independientes, investigación local y pruebas propias. No se deben reciclar eventos dominicanos como sustitutos de sus historias.
+
+Licencia pendiente de decisión. No se incluyen imágenes ni audio de terceros.
