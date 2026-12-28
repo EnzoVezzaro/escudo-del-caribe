@@ -41,7 +41,7 @@ export const MISSIONS=[
  {
  id:"m1",year:"1965",chapter:"01",title:"Un corredor para la ciudad",subtitle:"Santo Domingo · proteger antes que prevalecer",
  briefing:"La ciudad está fragmentada. Tres familias esperan ayuda al otro lado de las calles vigiladas. Abre un corredor seguro y llévalas hasta el refugio. No puedes detener la crisis; sí puedes evitar que la población quede abandonada.",
- map:CITY_A,spawn:[[1,1],[2,1],[1,2],[2,2]],
+ map:CITY_A,spawn:[[1,1],[5,1],[1,3],[4,3]],
  guards:[{id:"g1",x:10,y:1,route:[[10,1],[10,2],[11,2],[11,3],[10,3],[9,3]]},{id:"g2",x:5,y:7,route:[[5,7],[6,7],[7,7],[7,6],[7,5],[6,5]]}],
  targets:[
   {id:"c1",type:"civilian",x:9,y:5,label:"Familia en la calle del puerto",detail:"Necesita acompañamiento médico.",role:"medic"},
@@ -68,7 +68,7 @@ export const MISSIONS=[
  {
  id:"m3",year:"1978",chapter:"03",title:"El voto bajo vigilancia",subtitle:"República Dominicana · transición y garantías electorales",
  briefing:"Mayo de 1978. La oposición desafía la continuidad de Joaquín Balaguer y los resultados apuntan a la victoria de Antonio Guzmán. Protege los registros electorales, conecta observadores civiles y facilita una salida institucional. La misión dramatiza la protección de la evidencia y la presión ciudadana; no altera el resultado histórico ni inventa un operativo real.",
- map:CITY_C,spawn:[[1,1],[2,1],[1,2],[2,2]],
+ map:CITY_C,spawn:[[1,1],[5,1],[1,3],[4,3]],
  guards:[{id:"g1",x:10,y:1,route:[[10,1],[10,2],[9,2],[8,2],[8,3],[9,3]]},{id:"g2",x:5,y:7,route:[[5,7],[6,7],[7,7],[8,7],[8,6],[8,5]]}],
  targets:[
   {id:"e1",type:"evidence",x:5,y:2,label:"Acta del escrutinio",detail:"Registro que debe conservarse y verificarse.",role:"journalist"},
@@ -82,7 +82,7 @@ export const MISSIONS=[
  {
  id:"m4",year:"1984",chapter:"04",title:"El costo del ajuste",subtitle:"Santo Domingo · austeridad, protesta y protección civil",
  briefing:"Abril de 1984. El aumento de los precios básicos y la incertidumbre alrededor de las medidas de austeridad provocan protestas y disturbios. Protege a residentes, facilita suministros esenciales y documenta de forma independiente lo ocurrido. No conviertas a quienes protestan en enemigos ni presentes cifras de víctimas sin fuente.",
- map:CITY_A,spawn:[[1,1],[2,1],[1,2],[2,2]],
+ map:CITY_A,spawn:[[1,1],[5,1],[1,3],[4,3]],
  guards:[{id:"g1",x:10,y:1,route:[[10,1],[10,2],[11,2],[11,3],[10,3],[9,3]]},{id:"g2",x:5,y:7,route:[[5,7],[6,7],[7,7],[7,6],[7,5],[6,5]]}],
  targets:[
   {id:"e1",type:"evidence",x:2,y:6,label:"Registro de precios básicos",detail:"Documenta los cambios que afectan a los hogares.",role:"journalist"},
@@ -109,7 +109,7 @@ export const MISSIONS=[
  {
  id:"m6",year:"28 DIC 2026",chapter:"06",title:"La noche en que cambió el Caribe",subtitle:"La Habana · protección civil y verificación pública",
  briefing:"28 de diciembre de 2026. Tras los ataques estadounidenses reportados contra objetivos en La Habana, la región entra en una nueva crisis. Las versiones oficiales de Washington y La Habana deben mantenerse atribuidas y separadas de lo que pueda verificarse. En esta operación ficticia de protección civil, preserva testimonios, ayuda a los vecinos a llegar a un lugar seguro y abre un canal independiente de observación. No puedes cambiar el ataque ni decidir el rumbo de los gobiernos; sí puedes impedir que la población y la evidencia desaparezcan de la historia.",
- map:CITY_C,spawn:[[1,1],[2,1],[1,2],[2,2]],
+ map:CITY_C,spawn:[[1,1],[5,1],[1,3],[4,3]],
  guards:[{id:"g1",x:10,y:1,route:[[10,1],[10,2],[9,2],[8,2],[8,3],[9,3]]},{id:"g2",x:5,y:7,route:[[5,7],[6,7],[7,7],[8,7],[8,6],[8,5]]}],
  targets:[
   {id:"e1",type:"evidence",x:2,y:6,label:"Testimonio de los residentes",detail:"Un relato directo sobre las consecuencias del ataque que debe preservarse.",role:"journalist"},
