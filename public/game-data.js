@@ -55,7 +55,7 @@ export const MISSIONS=[
  {
  id:"m2",year:"1966",chapter:"02",title:"Lo que debe quedar escrito",subtitle:"Santo Domingo · memoria, pruebas y verificación",
  briefing:"La transición política no borró lo sucedido. Dos registros pueden desaparecer durante el traslado de archivos. El equipo debe documentarlos y publicar una cadena de custodia verificable antes de que la patrulla cierre la manzana.",
- map:CITY_B,spawn:[[1,1],[2,1],[1,2],[2,2]],
+ map:CITY_B,spawn:[[1,1],[2,1],[1,2],[4,1]],
  guards:[{id:"g1",x:10,y:1,route:[[10,1],[9,1],[8,1],[8,2],[8,3],[9,3]]},{id:"g2",x:4,y:7,route:[[4,7],[5,7],[6,7],[6,6],[7,6],[8,6]]}],
  targets:[
   {id:"e1",type:"evidence",x:2,y:6,label:"Libro de guardia",detail:"Registro con fecha, firmas y entradas.",role:"journalist"},
