@@ -429,6 +429,32 @@
       },
       "width": 620,
       "height": 600
+    },
+    {
+      "op": "add",
+      "id": "recovered-register-doc",
+      "type": "document",
+      "title": "Recovered art · candidate inventory",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "docs/pixel-action/RECOVERED-ASSETS.md",
+      "position": {
+        "x": 0,
+        "y": 4300
+      },
+      "width": 520,
+      "height": 300
+    },
+    {
+      "op": "add",
+      "id": "recovered-register-json",
+      "type": "file",
+      "title": "Recovered art · source register",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "docs/pixel-action/RECOVERED-ASSET-REGISTER.json",
+      "position": {
+        "x": 580,
+        "y": 4300
+      }
     }
   ]
 }

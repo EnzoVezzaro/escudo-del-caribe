@@ -17,7 +17,7 @@
       "identity": "Carga fardos como si fueran plumas y conoce cada corriente del puerto.",
       "look": "hat",
       "master": "public/assets/pixel-action/characters/tomas/master.png",
-      "status": "NOT_GENERATED",
+      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
       "atlas": "public/assets/pixel-action/characters/tomas/atlas.png",
       "metadata": "public/assets/pixel-action/characters/tomas/atlas.json",
       "additionalClips": [
@@ -31,7 +31,14 @@
       "atlasPlanRef": "atlasTemplate",
       "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/tomas/master.png",
       "masterEra": 1965,
-      "masterAge": 27
+      "masterAge": 27,
+      "recoveredCandidate": {
+        "master": "public/assets/season1-candidates-28/cast/tomas.png",
+        "motion": "public/assets/season1-candidates-28/motion/tomas.png",
+        "motionMetadata": "public/assets/season1-candidates-28/motion/tomas.json",
+        "portrait": "public/assets/season1-candidates-28/portraits/tomas.webp",
+        "runtimeApproved": false
+      }
     },
     {
       "id": "lucia",
@@ -47,7 +54,7 @@
       "identity": "Sana con hierbas y palabras; nadie discute con ella en la plaza.",
       "look": "bandana",
       "master": "public/assets/pixel-action/characters/lucia/master.png",
-      "status": "NOT_GENERATED",
+      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
       "atlas": "public/assets/pixel-action/characters/lucia/atlas.png",
       "metadata": "public/assets/pixel-action/characters/lucia/atlas.json",
       "additionalClips": [
@@ -61,7 +68,14 @@
       "atlasPlanRef": "atlasTemplate",
       "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lucia/master.png",
       "masterEra": 1965,
-      "masterAge": 23
+      "masterAge": 23,
+      "recoveredCandidate": {
+        "master": "public/assets/season1-candidates-28/cast/lucia.png",
+        "motion": "public/assets/season1-candidates-28/motion/lucia.png",
+        "motionMetadata": "public/assets/season1-candidates-28/motion/lucia.json",
+        "portrait": "public/assets/season1-candidates-28/portraits/lucia.webp",
+        "runtimeApproved": false
+      }
     },
     {
       "id": "samuel",
@@ -77,7 +91,7 @@
       "identity": "Anota frecuencias y noticias en cuadernos que nadie más conserva.",
       "look": "glasses",
       "master": "public/assets/pixel-action/characters/samuel/master.png",
-      "status": "NOT_GENERATED",
+      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
       "atlas": "public/assets/pixel-action/characters/samuel/atlas.png",
       "metadata": "public/assets/pixel-action/characters/samuel/atlas.json",
       "additionalClips": [
@@ -91,7 +105,14 @@
       "atlasPlanRef": "atlasTemplate",
       "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/samuel/master.png",
       "masterEra": 1965,
-      "masterAge": 19
+      "masterAge": 19,
+      "recoveredCandidate": {
+        "master": "public/assets/season1-candidates-28/cast/samuel.png",
+        "motion": "public/assets/season1-candidates-28/motion/samuel.png",
+        "motionMetadata": "public/assets/season1-candidates-28/motion/samuel.json",
+        "portrait": "public/assets/season1-candidates-28/portraits/samuel.webp",
+        "runtimeApproved": false
+      }
     },
     {
       "id": "elena",
@@ -287,7 +308,7 @@
       "identity": "Lleva las cuentas de la bodega en la cabeza y los bultos en los brazos.",
       "look": "bun",
       "master": "public/assets/pixel-action/characters/valentina/master.png",
-      "status": "NOT_GENERATED",
+      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
       "atlas": "public/assets/pixel-action/characters/valentina/atlas.png",
       "metadata": "public/assets/pixel-action/characters/valentina/atlas.json",
       "additionalClips": [
@@ -301,7 +322,14 @@
       "atlasPlanRef": "atlasTemplate",
       "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/valentina/master.png",
       "masterEra": 1965,
-      "masterAge": 29
+      "masterAge": 29,
+      "recoveredCandidate": {
+        "master": "public/assets/season1-candidates-28/cast/valentina.png",
+        "motion": "public/assets/season1-candidates-28/motion/valentina.png",
+        "motionMetadata": "public/assets/season1-candidates-28/motion/valentina.json",
+        "portrait": "public/assets/season1-candidates-28/portraits/valentina.webp",
+        "runtimeApproved": false
+      }
     },
     {
       "id": "efrain",
@@ -317,7 +345,7 @@
       "identity": "Revisa libros ajenos con la misma paciencia con que remienda los propios.",
       "look": "glasses",
       "master": "public/assets/pixel-action/characters/efrain/master.png",
-      "status": "NOT_GENERATED",
+      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
       "atlas": "public/assets/pixel-action/characters/efrain/atlas.png",
       "metadata": "public/assets/pixel-action/characters/efrain/atlas.json",
       "additionalClips": [
@@ -331,7 +359,14 @@
       "atlasPlanRef": "atlasTemplate",
       "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/efrain/master.png",
       "masterEra": 1965,
-      "masterAge": 25
+      "masterAge": 25,
+      "recoveredCandidate": {
+        "master": "public/assets/season1-candidates-28/cast/efrain.png",
+        "motion": "public/assets/season1-candidates-28/motion/efrain.png",
+        "motionMetadata": "public/assets/season1-candidates-28/motion/efrain.json",
+        "portrait": "public/assets/season1-candidates-28/portraits/efrain.webp",
+        "runtimeApproved": false
+      }
     },
     {
       "id": "camila",
@@ -347,7 +382,7 @@
       "identity": "Remienda vestidos y enemistades con la misma aguja.",
       "look": "redhead",
       "master": "public/assets/pixel-action/characters/camila/master.png",
-      "status": "NOT_GENERATED",
+      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
       "atlas": "public/assets/pixel-action/characters/camila/atlas.png",
       "metadata": "public/assets/pixel-action/characters/camila/atlas.json",
       "additionalClips": [
@@ -361,7 +396,14 @@
       "atlasPlanRef": "atlasTemplate",
       "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/camila/master.png",
       "masterEra": 1965,
-      "masterAge": 21
+      "masterAge": 21,
+      "recoveredCandidate": {
+        "master": "public/assets/season1-candidates-28/cast/camila.png",
+        "motion": "public/assets/season1-candidates-28/motion/camila.png",
+        "motionMetadata": "public/assets/season1-candidates-28/motion/camila.json",
+        "portrait": "public/assets/season1-candidates-28/portraits/camila.webp",
+        "runtimeApproved": false
+      }
     },
     {
       "id": "hector",
@@ -557,7 +599,7 @@
       "identity": "Conoce el valor exacto de una firma y el precio de guardar silencio.",
       "look": "bun",
       "master": "public/assets/pixel-action/characters/aurora/master.png",
-      "status": "NOT_GENERATED",
+      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
       "atlas": "public/assets/pixel-action/characters/aurora/atlas.png",
       "metadata": "public/assets/pixel-action/characters/aurora/atlas.json",
       "additionalClips": [
@@ -571,7 +613,14 @@
       "atlasPlanRef": "atlasTemplate",
       "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/aurora/master.png",
       "masterEra": 1965,
-      "masterAge": 31
+      "masterAge": 31,
+      "recoveredCandidate": {
+        "master": "public/assets/season1-candidates-28/cast/aurora.png",
+        "motion": "public/assets/season1-candidates-28/motion/aurora.png",
+        "motionMetadata": "public/assets/season1-candidates-28/motion/aurora.json",
+        "portrait": "public/assets/season1-candidates-28/portraits/aurora.webp",
+        "runtimeApproved": false
+      }
     },
     {
       "id": "anibal",
@@ -587,7 +636,7 @@
       "identity": "Atiende en la casa y archiva cada historia clínica.",
       "look": "glasses",
       "master": "public/assets/pixel-action/characters/anibal/master.png",
-      "status": "NOT_GENERATED",
+      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
       "atlas": "public/assets/pixel-action/characters/anibal/atlas.png",
       "metadata": "public/assets/pixel-action/characters/anibal/atlas.json",
       "additionalClips": [
@@ -601,7 +650,14 @@
       "atlasPlanRef": "atlasTemplate",
       "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/anibal/master.png",
       "masterEra": 1965,
-      "masterAge": 27
+      "masterAge": 27,
+      "recoveredCandidate": {
+        "master": "public/assets/season1-candidates-28/cast/anibal.png",
+        "motion": "public/assets/season1-candidates-28/motion/anibal.png",
+        "motionMetadata": "public/assets/season1-candidates-28/motion/anibal.json",
+        "portrait": "public/assets/season1-candidates-28/portraits/anibal.webp",
+        "runtimeApproved": false
+      }
     },
     {
       "id": "beatriz",
@@ -617,7 +673,7 @@
       "identity": "Calcula puentes y carga vigas sin pedir permiso.",
       "look": "redhead",
       "master": "public/assets/pixel-action/characters/beatriz/master.png",
-      "status": "NOT_GENERATED",
+      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
       "atlas": "public/assets/pixel-action/characters/beatriz/atlas.png",
       "metadata": "public/assets/pixel-action/characters/beatriz/atlas.json",
       "additionalClips": [
@@ -631,7 +687,14 @@
       "atlasPlanRef": "atlasTemplate",
       "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/beatriz/master.png",
       "masterEra": 1965,
-      "masterAge": 22
+      "masterAge": 22,
+      "recoveredCandidate": {
+        "master": "public/assets/season1-candidates-28/cast/beatriz.png",
+        "motion": "public/assets/season1-candidates-28/motion/beatriz.png",
+        "motionMetadata": "public/assets/season1-candidates-28/motion/beatriz.json",
+        "portrait": "public/assets/season1-candidates-28/portraits/beatriz.webp",
+        "runtimeApproved": false
+      }
     },
     {
       "id": "rafael",
@@ -827,7 +890,7 @@
       "identity": "Le debe la concesión al ministro y tres nóminas al puerto.",
       "look": null,
       "master": "public/assets/pixel-action/characters/lora1934/master.png",
-      "status": "NOT_GENERATED",
+      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
       "atlas": "public/assets/pixel-action/characters/lora1934/atlas.png",
       "metadata": "public/assets/pixel-action/characters/lora1934/atlas.json",
       "additionalClips": [
@@ -841,7 +904,14 @@
       "atlasPlanRef": "atlasTemplate",
       "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1934/master.png",
       "masterEra": 1965,
-      "masterAge": 31
+      "masterAge": 31,
+      "recoveredCandidate": {
+        "master": "public/assets/season1-candidates-28/cast/lora1934.png",
+        "motion": "public/assets/season1-candidates-28/motion/lora1934.png",
+        "motionMetadata": "public/assets/season1-candidates-28/motion/lora1934.json",
+        "portrait": "public/assets/season1-candidates-28/portraits/lora1934.webp",
+        "runtimeApproved": false
+      }
     },
     {
       "id": "lora1938",
@@ -857,7 +927,7 @@
       "identity": "Lleva una segunda lista con los nombres de los polizones.",
       "look": null,
       "master": "public/assets/pixel-action/characters/lora1938/master.png",
-      "status": "NOT_GENERATED",
+      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
       "atlas": "public/assets/pixel-action/characters/lora1938/atlas.png",
       "metadata": "public/assets/pixel-action/characters/lora1938/atlas.json",
       "additionalClips": [
@@ -871,7 +941,14 @@
       "atlasPlanRef": "atlasTemplate",
       "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1938/master.png",
       "masterEra": 1965,
-      "masterAge": 27
+      "masterAge": 27,
+      "recoveredCandidate": {
+        "master": "public/assets/season1-candidates-28/cast/lora1938.png",
+        "motion": "public/assets/season1-candidates-28/motion/lora1938.png",
+        "motionMetadata": "public/assets/season1-candidates-28/motion/lora1938.json",
+        "portrait": "public/assets/season1-candidates-28/portraits/lora1938.webp",
+        "runtimeApproved": false
+      }
     },
     {
       "id": "lora1943",
@@ -887,7 +964,7 @@
       "identity": "Quiere abrir el depósito a los vecinos.",
       "look": null,
       "master": "public/assets/pixel-action/characters/lora1943/master.png",
-      "status": "NOT_GENERATED",
+      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
       "atlas": "public/assets/pixel-action/characters/lora1943/atlas.png",
       "metadata": "public/assets/pixel-action/characters/lora1943/atlas.json",
       "additionalClips": [
@@ -901,7 +978,14 @@
       "atlasPlanRef": "atlasTemplate",
       "masterRef": "PENDING_APPROVAL:public/assets/pixel-action/characters/lora1943/master.png",
       "masterEra": 1965,
-      "masterAge": 22
+      "masterAge": 22,
+      "recoveredCandidate": {
+        "master": "public/assets/season1-candidates-28/cast/lora1943.png",
+        "motion": "public/assets/season1-candidates-28/motion/lora1943.png",
+        "motionMetadata": "public/assets/season1-candidates-28/motion/lora1943.json",
+        "portrait": "public/assets/season1-candidates-28/portraits/lora1943.webp",
+        "runtimeApproved": false
+      }
     },
     {
       "id": "lora1961",
@@ -1804,5 +1888,6 @@
   ],
   "masterStatus": "NOT_GENERATED; approve master before action jobs",
   "artBible": "docs/pixel-action/ART-BIBLE.md",
-  "canonicalVisualContract": "docs/pixel-action/CANONICAL-VISUAL-AND-LOOP.md"
+  "canonicalVisualContract": "docs/pixel-action/CANONICAL-VISUAL-AND-LOOP.md",
+  "recoveredAssetRegister": "docs/pixel-action/RECOVERED-ASSET-REGISTER.json"
 }

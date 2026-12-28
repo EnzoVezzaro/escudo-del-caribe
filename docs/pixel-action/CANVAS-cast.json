@@ -2374,6 +2374,954 @@
       },
       "width": 620,
       "height": 600
+    },
+    {
+      "op": "add",
+      "id": "recovered-master-tomas",
+      "type": "asset",
+      "title": "Tomás · recovered master",
+      "description": "Existing isolated sprite candidate for this exact identity; use only as source/after visual QC. Not a screenshot, not yet runtime-approved.",
+      "path": "public/assets/season1-candidates-28/cast/tomas.png",
+      "position": {
+        "x": 0,
+        "y": 6400
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-tomas",
+      "type": "asset",
+      "title": "Tomás · 19 poses / 7 clips (SE only)",
+      "description": "Real existing directional candidate. Verify alpha/pivot/pose and play actual clip; remaining 7 directions and required actions must be completed or intentionally mirrored with QA.",
+      "path": "public/assets/season1-candidates-28/motion/tomas.png",
+      "position": {
+        "x": 580,
+        "y": 6400
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-data-tomas",
+      "type": "file",
+      "title": "Tomás · motion manifest",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/motion/tomas.json",
+      "position": {
+        "x": 1160,
+        "y": 6400
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-portrait-tomas",
+      "type": "asset",
+      "title": "Tomás · HUD portrait candidate",
+      "description": "Existing illustrated portrait, HUD/family cards only; never enlarge as a world sprite.",
+      "path": "public/assets/season1-candidates-28/portraits/tomas.webp",
+      "position": {
+        "x": 1740,
+        "y": 6400
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-master-lucia",
+      "type": "asset",
+      "title": "Lucía · recovered master",
+      "description": "Existing isolated sprite candidate for this exact identity; use only as source/after visual QC. Not a screenshot, not yet runtime-approved.",
+      "path": "public/assets/season1-candidates-28/cast/lucia.png",
+      "position": {
+        "x": 2320,
+        "y": 6400
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-lucia",
+      "type": "asset",
+      "title": "Lucía · 19 poses / 7 clips (SE only)",
+      "description": "Real existing directional candidate. Verify alpha/pivot/pose and play actual clip; remaining 7 directions and required actions must be completed or intentionally mirrored with QA.",
+      "path": "public/assets/season1-candidates-28/motion/lucia.png",
+      "position": {
+        "x": 2900,
+        "y": 6400
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-data-lucia",
+      "type": "file",
+      "title": "Lucía · motion manifest",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/motion/lucia.json",
+      "position": {
+        "x": 0,
+        "y": 6810
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-portrait-lucia",
+      "type": "asset",
+      "title": "Lucía · HUD portrait candidate",
+      "description": "Existing illustrated portrait, HUD/family cards only; never enlarge as a world sprite.",
+      "path": "public/assets/season1-candidates-28/portraits/lucia.webp",
+      "position": {
+        "x": 580,
+        "y": 6810
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-master-samuel",
+      "type": "asset",
+      "title": "Samuel · recovered master",
+      "description": "Existing isolated sprite candidate for this exact identity; use only as source/after visual QC. Not a screenshot, not yet runtime-approved.",
+      "path": "public/assets/season1-candidates-28/cast/samuel.png",
+      "position": {
+        "x": 1160,
+        "y": 6810
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-samuel",
+      "type": "asset",
+      "title": "Samuel · 19 poses / 7 clips (SE only)",
+      "description": "Real existing directional candidate. Verify alpha/pivot/pose and play actual clip; remaining 7 directions and required actions must be completed or intentionally mirrored with QA.",
+      "path": "public/assets/season1-candidates-28/motion/samuel.png",
+      "position": {
+        "x": 1740,
+        "y": 6810
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-data-samuel",
+      "type": "file",
+      "title": "Samuel · motion manifest",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/motion/samuel.json",
+      "position": {
+        "x": 2320,
+        "y": 6810
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-portrait-samuel",
+      "type": "asset",
+      "title": "Samuel · HUD portrait candidate",
+      "description": "Existing illustrated portrait, HUD/family cards only; never enlarge as a world sprite.",
+      "path": "public/assets/season1-candidates-28/portraits/samuel.webp",
+      "position": {
+        "x": 2900,
+        "y": 6810
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-master-efrain",
+      "type": "asset",
+      "title": "Efraín · recovered master",
+      "description": "Existing isolated sprite candidate for this exact identity; use only as source/after visual QC. Not a screenshot, not yet runtime-approved.",
+      "path": "public/assets/season1-candidates-28/cast/efrain.png",
+      "position": {
+        "x": 0,
+        "y": 7220
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-efrain",
+      "type": "asset",
+      "title": "Efraín · 19 poses / 7 clips (SE only)",
+      "description": "Real existing directional candidate. Verify alpha/pivot/pose and play actual clip; remaining 7 directions and required actions must be completed or intentionally mirrored with QA.",
+      "path": "public/assets/season1-candidates-28/motion/efrain.png",
+      "position": {
+        "x": 580,
+        "y": 7220
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-data-efrain",
+      "type": "file",
+      "title": "Efraín · motion manifest",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/motion/efrain.json",
+      "position": {
+        "x": 1160,
+        "y": 7220
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-portrait-efrain",
+      "type": "asset",
+      "title": "Efraín · HUD portrait candidate",
+      "description": "Existing illustrated portrait, HUD/family cards only; never enlarge as a world sprite.",
+      "path": "public/assets/season1-candidates-28/portraits/efrain.webp",
+      "position": {
+        "x": 1740,
+        "y": 7220
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-master-valentina",
+      "type": "asset",
+      "title": "Valentina · recovered master",
+      "description": "Existing isolated sprite candidate for this exact identity; use only as source/after visual QC. Not a screenshot, not yet runtime-approved.",
+      "path": "public/assets/season1-candidates-28/cast/valentina.png",
+      "position": {
+        "x": 2320,
+        "y": 7220
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-valentina",
+      "type": "asset",
+      "title": "Valentina · 19 poses / 7 clips (SE only)",
+      "description": "Real existing directional candidate. Verify alpha/pivot/pose and play actual clip; remaining 7 directions and required actions must be completed or intentionally mirrored with QA.",
+      "path": "public/assets/season1-candidates-28/motion/valentina.png",
+      "position": {
+        "x": 2900,
+        "y": 7220
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-data-valentina",
+      "type": "file",
+      "title": "Valentina · motion manifest",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/motion/valentina.json",
+      "position": {
+        "x": 0,
+        "y": 7630
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-portrait-valentina",
+      "type": "asset",
+      "title": "Valentina · HUD portrait candidate",
+      "description": "Existing illustrated portrait, HUD/family cards only; never enlarge as a world sprite.",
+      "path": "public/assets/season1-candidates-28/portraits/valentina.webp",
+      "position": {
+        "x": 580,
+        "y": 7630
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-master-camila",
+      "type": "asset",
+      "title": "Camila · recovered master",
+      "description": "Existing isolated sprite candidate for this exact identity; use only as source/after visual QC. Not a screenshot, not yet runtime-approved.",
+      "path": "public/assets/season1-candidates-28/cast/camila.png",
+      "position": {
+        "x": 1160,
+        "y": 7630
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-camila",
+      "type": "asset",
+      "title": "Camila · 19 poses / 7 clips (SE only)",
+      "description": "Real existing directional candidate. Verify alpha/pivot/pose and play actual clip; remaining 7 directions and required actions must be completed or intentionally mirrored with QA.",
+      "path": "public/assets/season1-candidates-28/motion/camila.png",
+      "position": {
+        "x": 1740,
+        "y": 7630
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-data-camila",
+      "type": "file",
+      "title": "Camila · motion manifest",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/motion/camila.json",
+      "position": {
+        "x": 2320,
+        "y": 7630
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-portrait-camila",
+      "type": "asset",
+      "title": "Camila · HUD portrait candidate",
+      "description": "Existing illustrated portrait, HUD/family cards only; never enlarge as a world sprite.",
+      "path": "public/assets/season1-candidates-28/portraits/camila.webp",
+      "position": {
+        "x": 2900,
+        "y": 7630
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-master-aurora",
+      "type": "asset",
+      "title": "Aurora · recovered master",
+      "description": "Existing isolated sprite candidate for this exact identity; use only as source/after visual QC. Not a screenshot, not yet runtime-approved.",
+      "path": "public/assets/season1-candidates-28/cast/aurora.png",
+      "position": {
+        "x": 0,
+        "y": 8040
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-aurora",
+      "type": "asset",
+      "title": "Aurora · 19 poses / 7 clips (SE only)",
+      "description": "Real existing directional candidate. Verify alpha/pivot/pose and play actual clip; remaining 7 directions and required actions must be completed or intentionally mirrored with QA.",
+      "path": "public/assets/season1-candidates-28/motion/aurora.png",
+      "position": {
+        "x": 580,
+        "y": 8040
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-data-aurora",
+      "type": "file",
+      "title": "Aurora · motion manifest",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/motion/aurora.json",
+      "position": {
+        "x": 1160,
+        "y": 8040
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-portrait-aurora",
+      "type": "asset",
+      "title": "Aurora · HUD portrait candidate",
+      "description": "Existing illustrated portrait, HUD/family cards only; never enlarge as a world sprite.",
+      "path": "public/assets/season1-candidates-28/portraits/aurora.webp",
+      "position": {
+        "x": 1740,
+        "y": 8040
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-master-anibal",
+      "type": "asset",
+      "title": "Aníbal · recovered master",
+      "description": "Existing isolated sprite candidate for this exact identity; use only as source/after visual QC. Not a screenshot, not yet runtime-approved.",
+      "path": "public/assets/season1-candidates-28/cast/anibal.png",
+      "position": {
+        "x": 2320,
+        "y": 8040
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-anibal",
+      "type": "asset",
+      "title": "Aníbal · 19 poses / 7 clips (SE only)",
+      "description": "Real existing directional candidate. Verify alpha/pivot/pose and play actual clip; remaining 7 directions and required actions must be completed or intentionally mirrored with QA.",
+      "path": "public/assets/season1-candidates-28/motion/anibal.png",
+      "position": {
+        "x": 2900,
+        "y": 8040
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-data-anibal",
+      "type": "file",
+      "title": "Aníbal · motion manifest",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/motion/anibal.json",
+      "position": {
+        "x": 0,
+        "y": 8450
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-portrait-anibal",
+      "type": "asset",
+      "title": "Aníbal · HUD portrait candidate",
+      "description": "Existing illustrated portrait, HUD/family cards only; never enlarge as a world sprite.",
+      "path": "public/assets/season1-candidates-28/portraits/anibal.webp",
+      "position": {
+        "x": 580,
+        "y": 8450
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-master-beatriz",
+      "type": "asset",
+      "title": "Beatriz · recovered master",
+      "description": "Existing isolated sprite candidate for this exact identity; use only as source/after visual QC. Not a screenshot, not yet runtime-approved.",
+      "path": "public/assets/season1-candidates-28/cast/beatriz.png",
+      "position": {
+        "x": 1160,
+        "y": 8450
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-beatriz",
+      "type": "asset",
+      "title": "Beatriz · 19 poses / 7 clips (SE only)",
+      "description": "Real existing directional candidate. Verify alpha/pivot/pose and play actual clip; remaining 7 directions and required actions must be completed or intentionally mirrored with QA.",
+      "path": "public/assets/season1-candidates-28/motion/beatriz.png",
+      "position": {
+        "x": 1740,
+        "y": 8450
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-data-beatriz",
+      "type": "file",
+      "title": "Beatriz · motion manifest",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/motion/beatriz.json",
+      "position": {
+        "x": 2320,
+        "y": 8450
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-portrait-beatriz",
+      "type": "asset",
+      "title": "Beatriz · HUD portrait candidate",
+      "description": "Existing illustrated portrait, HUD/family cards only; never enlarge as a world sprite.",
+      "path": "public/assets/season1-candidates-28/portraits/beatriz.webp",
+      "position": {
+        "x": 2900,
+        "y": 8450
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-master-lora1934",
+      "type": "asset",
+      "title": "Octavio · recovered master",
+      "description": "Existing isolated sprite candidate for this exact identity; use only as source/after visual QC. Not a screenshot, not yet runtime-approved.",
+      "path": "public/assets/season1-candidates-28/cast/lora1934.png",
+      "position": {
+        "x": 0,
+        "y": 8860
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-lora1934",
+      "type": "asset",
+      "title": "Octavio · 19 poses / 7 clips (SE only)",
+      "description": "Real existing directional candidate. Verify alpha/pivot/pose and play actual clip; remaining 7 directions and required actions must be completed or intentionally mirrored with QA.",
+      "path": "public/assets/season1-candidates-28/motion/lora1934.png",
+      "position": {
+        "x": 580,
+        "y": 8860
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-data-lora1934",
+      "type": "file",
+      "title": "Octavio · motion manifest",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/motion/lora1934.json",
+      "position": {
+        "x": 1160,
+        "y": 8860
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-portrait-lora1934",
+      "type": "asset",
+      "title": "Octavio · HUD portrait candidate",
+      "description": "Existing illustrated portrait, HUD/family cards only; never enlarge as a world sprite.",
+      "path": "public/assets/season1-candidates-28/portraits/lora1934.webp",
+      "position": {
+        "x": 1740,
+        "y": 8860
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-master-lora1938",
+      "type": "asset",
+      "title": "Alba · recovered master",
+      "description": "Existing isolated sprite candidate for this exact identity; use only as source/after visual QC. Not a screenshot, not yet runtime-approved.",
+      "path": "public/assets/season1-candidates-28/cast/lora1938.png",
+      "position": {
+        "x": 2320,
+        "y": 8860
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-lora1938",
+      "type": "asset",
+      "title": "Alba · 19 poses / 7 clips (SE only)",
+      "description": "Real existing directional candidate. Verify alpha/pivot/pose and play actual clip; remaining 7 directions and required actions must be completed or intentionally mirrored with QA.",
+      "path": "public/assets/season1-candidates-28/motion/lora1938.png",
+      "position": {
+        "x": 2900,
+        "y": 8860
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-data-lora1938",
+      "type": "file",
+      "title": "Alba · motion manifest",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/motion/lora1938.json",
+      "position": {
+        "x": 0,
+        "y": 9270
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-portrait-lora1938",
+      "type": "asset",
+      "title": "Alba · HUD portrait candidate",
+      "description": "Existing illustrated portrait, HUD/family cards only; never enlarge as a world sprite.",
+      "path": "public/assets/season1-candidates-28/portraits/lora1938.webp",
+      "position": {
+        "x": 580,
+        "y": 9270
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-master-lora1943",
+      "type": "asset",
+      "title": "René · recovered master",
+      "description": "Existing isolated sprite candidate for this exact identity; use only as source/after visual QC. Not a screenshot, not yet runtime-approved.",
+      "path": "public/assets/season1-candidates-28/cast/lora1943.png",
+      "position": {
+        "x": 1160,
+        "y": 9270
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-lora1943",
+      "type": "asset",
+      "title": "René · 19 poses / 7 clips (SE only)",
+      "description": "Real existing directional candidate. Verify alpha/pivot/pose and play actual clip; remaining 7 directions and required actions must be completed or intentionally mirrored with QA.",
+      "path": "public/assets/season1-candidates-28/motion/lora1943.png",
+      "position": {
+        "x": 1740,
+        "y": 9270
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-motion-data-lora1943",
+      "type": "file",
+      "title": "René · motion manifest",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/motion/lora1943.json",
+      "position": {
+        "x": 2320,
+        "y": 9270
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-portrait-lora1943",
+      "type": "asset",
+      "title": "René · HUD portrait candidate",
+      "description": "Existing illustrated portrait, HUD/family cards only; never enlarge as a world sprite.",
+      "path": "public/assets/season1-candidates-28/portraits/lora1943.webp",
+      "position": {
+        "x": 2900,
+        "y": 9270
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-cast-manifest-json",
+      "type": "file",
+      "title": "Recovered cast/manifest.json",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/cast/manifest.json",
+      "position": {
+        "x": 0,
+        "y": 9680
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-portraits-manifest-json",
+      "type": "file",
+      "title": "Recovered portraits/manifest.json",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/portraits/manifest.json",
+      "position": {
+        "x": 580,
+        "y": 9680
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-index-json",
+      "type": "file",
+      "title": "Recovered index.json",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/index.json",
+      "position": {
+        "x": 1160,
+        "y": 9680
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-npc-manifest-json",
+      "type": "file",
+      "title": "Recovered npc/manifest.json",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/npc/manifest.json",
+      "position": {
+        "x": 1740,
+        "y": 9680
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-grounded-antagonists-manifest-json",
+      "type": "file",
+      "title": "Recovered grounded-antagonists/manifest.json",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/grounded-antagonists/manifest.json",
+      "position": {
+        "x": 2320,
+        "y": 9680
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-enemy-manifest-json",
+      "type": "file",
+      "title": "Recovered enemy/manifest.json",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/enemy/manifest.json",
+      "position": {
+        "x": 2900,
+        "y": 9680
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-npc-masters",
+      "type": "asset",
+      "title": "npc · masters",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/npc/masters.png",
+      "position": {
+        "x": 0,
+        "y": 10090
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-npc-npcs-1",
+      "type": "asset",
+      "title": "npc · npcs-1",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/npc/npcs-1.png",
+      "position": {
+        "x": 580,
+        "y": 10090
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-npc-npcs-2",
+      "type": "asset",
+      "title": "npc · npcs-2",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/npc/npcs-2.png",
+      "position": {
+        "x": 1160,
+        "y": 10090
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-npc-npcs-3",
+      "type": "asset",
+      "title": "npc · npcs-3",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/npc/npcs-3.png",
+      "position": {
+        "x": 1740,
+        "y": 10090
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-npc-npcs-4",
+      "type": "asset",
+      "title": "npc · npcs-4",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/npc/npcs-4.png",
+      "position": {
+        "x": 2320,
+        "y": 10090
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-npc-npcs-5",
+      "type": "asset",
+      "title": "npc · npcs-5",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/npc/npcs-5.png",
+      "position": {
+        "x": 2900,
+        "y": 10090
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-npc-npcs-6",
+      "type": "asset",
+      "title": "npc · npcs-6",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/npc/npcs-6.png",
+      "position": {
+        "x": 0,
+        "y": 10500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-enemy-enemy-1",
+      "type": "asset",
+      "title": "enemy · enemy-1",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/enemy/enemy-1.png",
+      "position": {
+        "x": 580,
+        "y": 10500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-enemy-enemy-2",
+      "type": "asset",
+      "title": "enemy · enemy-2",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/enemy/enemy-2.png",
+      "position": {
+        "x": 1160,
+        "y": 10500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-enemy-enemy-3",
+      "type": "asset",
+      "title": "enemy · enemy-3",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/enemy/enemy-3.png",
+      "position": {
+        "x": 1740,
+        "y": 10500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-enemy-masters",
+      "type": "asset",
+      "title": "enemy · masters",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/enemy/masters.png",
+      "position": {
+        "x": 2320,
+        "y": 10500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-8ce7630a-a7d",
+      "type": "asset",
+      "title": "HD-2D protagonist · 8-frame pilot · recovered source",
+      "description": "Recovered source sheet or modular art candidate. Reuse only validated individual original assets; never render this source sheet or contact board as a full game background. Check alpha, scale, directional frames, and runtime separately.",
+      "path": "public/assets/hd2d-art-pilot/protagonist-pilot.png",
+      "position": {
+        "x": 2900,
+        "y": 10500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-fcd04eec-947",
+      "type": "asset",
+      "title": "Antagonistas · 5 humanos ficticios + 1 simbólico · recovered source",
+      "description": "Recovered source sheet or modular art candidate. Reuse only validated individual original assets; never render this source sheet or contact board as a full game background. Check alpha, scale, directional frames, and runtime separately.",
+      "path": "public/assets/season1-candidates-28/dot-review/grounded-antagonists.jpg",
+      "position": {
+        "x": 1740,
+        "y": 11320
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-1231ed4d-aad",
+      "type": "asset",
+      "title": "bureaucrat · recovered source",
+      "description": "Recovered source sheet or modular art candidate. Reuse only validated individual original assets; never render this source sheet or contact board as a full game background. Check alpha, scale, directional frames, and runtime separately.",
+      "path": "public/assets/season1-candidates-28/grounded-antagonists/bureaucrat.png",
+      "position": {
+        "x": 2320,
+        "y": 11320
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-7ac58b43-528",
+      "type": "asset",
+      "title": "checkpoint-official · recovered source",
+      "description": "Recovered source sheet or modular art candidate. Reuse only validated individual original assets; never render this source sheet or contact board as a full game background. Check alpha, scale, directional frames, and runtime separately.",
+      "path": "public/assets/season1-candidates-28/grounded-antagonists/checkpoint-official.png",
+      "position": {
+        "x": 2900,
+        "y": 11320
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-3322023f-45f",
+      "type": "asset",
+      "title": "merchant · recovered source",
+      "description": "Recovered source sheet or modular art candidate. Reuse only validated individual original assets; never render this source sheet or contact board as a full game background. Check alpha, scale, directional frames, and runtime separately.",
+      "path": "public/assets/season1-candidates-28/grounded-antagonists/merchant.png",
+      "position": {
+        "x": 0,
+        "y": 11730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-aeccec5d-cdd",
+      "type": "asset",
+      "title": "collector · recovered source",
+      "description": "Recovered source sheet or modular art candidate. Reuse only validated individual original assets; never render this source sheet or contact board as a full game background. Check alpha, scale, directional frames, and runtime separately.",
+      "path": "public/assets/season1-candidates-28/grounded-antagonists/collector.png",
+      "position": {
+        "x": 580,
+        "y": 11730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-38e96669-7e1",
+      "type": "asset",
+      "title": "censor · recovered source",
+      "description": "Recovered source sheet or modular art candidate. Reuse only validated individual original assets; never render this source sheet or contact board as a full game background. Check alpha, scale, directional frames, and runtime separately.",
+      "path": "public/assets/season1-candidates-28/grounded-antagonists/censor.png",
+      "position": {
+        "x": 1160,
+        "y": 11730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-77e8eddd-dce",
+      "type": "asset",
+      "title": "masked-memory · recovered source",
+      "description": "Recovered source sheet or modular art candidate. Reuse only validated individual original assets; never render this source sheet or contact board as a full game background. Check alpha, scale, directional frames, and runtime separately.",
+      "path": "public/assets/season1-candidates-28/grounded-antagonists/masked-memory.png",
+      "position": {
+        "x": 1740,
+        "y": 11730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-e22bd736-441",
+      "type": "asset",
+      "title": "contact · recovered source",
+      "description": "Recovered source sheet or modular art candidate. Reuse only validated individual original assets; never render this source sheet or contact board as a full game background. Check alpha, scale, directional frames, and runtime separately.",
+      "path": "public/assets/season1-candidates-28/portraits/contact.jpg",
+      "position": {
+        "x": 2320,
+        "y": 11730
+      }
+    },
+    {
+      "op": "connect",
+      "from": "recovered-master-tomas",
+      "to": "master-tomas"
+    },
+    {
+      "op": "connect",
+      "from": "recovered-master-lucia",
+      "to": "master-lucia"
+    },
+    {
+      "op": "connect",
+      "from": "recovered-master-samuel",
+      "to": "master-samuel"
+    },
+    {
+      "op": "connect",
+      "from": "recovered-master-efrain",
+      "to": "master-efrain"
+    },
+    {
+      "op": "connect",
+      "from": "recovered-master-valentina",
+      "to": "master-valentina"
+    },
+    {
+      "op": "connect",
+      "from": "recovered-master-camila",
+      "to": "master-camila"
+    },
+    {
+      "op": "connect",
+      "from": "recovered-master-aurora",
+      "to": "master-aurora"
+    },
+    {
+      "op": "connect",
+      "from": "recovered-master-anibal",
+      "to": "master-anibal"
+    },
+    {
+      "op": "connect",
+      "from": "recovered-master-beatriz",
+      "to": "master-beatriz"
+    },
+    {
+      "op": "connect",
+      "from": "recovered-master-lora1934",
+      "to": "master-lora1934"
+    },
+    {
+      "op": "connect",
+      "from": "recovered-master-lora1938",
+      "to": "master-lora1938"
+    },
+    {
+      "op": "connect",
+      "from": "recovered-master-lora1943",
+      "to": "master-lora1943"
     }
   ]
 }

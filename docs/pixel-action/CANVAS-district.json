@@ -716,6 +716,402 @@
       },
       "width": 620,
       "height": 600
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-censor-0",
+      "type": "asset",
+      "title": "boss-censor-0 · original boss candidate",
+      "description": "Boss master frame candidate, not a phased runtime animation. Other variants and hashes are in boss manifest.",
+      "path": "public/assets/season1-candidates-28/boss/boss-censor-0.png",
+      "position": {
+        "x": 0,
+        "y": 5500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-debt-0",
+      "type": "asset",
+      "title": "boss-debt-0 · original boss candidate",
+      "description": "Boss master frame candidate, not a phased runtime animation. Other variants and hashes are in boss manifest.",
+      "path": "public/assets/season1-candidates-28/boss/boss-debt-0.png",
+      "position": {
+        "x": 580,
+        "y": 5500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-echo-0",
+      "type": "asset",
+      "title": "boss-echo-0 · original boss candidate",
+      "description": "Boss master frame candidate, not a phased runtime animation. Other variants and hashes are in boss manifest.",
+      "path": "public/assets/season1-candidates-28/boss/boss-echo-0.png",
+      "position": {
+        "x": 1160,
+        "y": 5500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-fracture-0",
+      "type": "asset",
+      "title": "boss-fracture-0 · original boss candidate",
+      "description": "Boss master frame candidate, not a phased runtime animation. Other variants and hashes are in boss manifest.",
+      "path": "public/assets/season1-candidates-28/boss/boss-fracture-0.png",
+      "position": {
+        "x": 1740,
+        "y": 5500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-isolation-0",
+      "type": "asset",
+      "title": "boss-isolation-0 · original boss candidate",
+      "description": "Boss master frame candidate, not a phased runtime animation. Other variants and hashes are in boss manifest.",
+      "path": "public/assets/season1-candidates-28/boss/boss-isolation-0.png",
+      "position": {
+        "x": 2320,
+        "y": 5500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-labyrinth-0",
+      "type": "asset",
+      "title": "boss-labyrinth-0 · original boss candidate",
+      "description": "Boss master frame candidate, not a phased runtime animation. Other variants and hashes are in boss manifest.",
+      "path": "public/assets/season1-candidates-28/boss/boss-labyrinth-0.png",
+      "position": {
+        "x": 2900,
+        "y": 5500
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-memory-0",
+      "type": "asset",
+      "title": "boss-memory-0 · original boss candidate",
+      "description": "Boss master frame candidate, not a phased runtime animation. Other variants and hashes are in boss manifest.",
+      "path": "public/assets/season1-candidates-28/boss/boss-memory-0.png",
+      "position": {
+        "x": 0,
+        "y": 5910
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-river-0",
+      "type": "asset",
+      "title": "boss-river-0 · original boss candidate",
+      "description": "Boss master frame candidate, not a phased runtime animation. Other variants and hashes are in boss manifest.",
+      "path": "public/assets/season1-candidates-28/boss/boss-river-0.png",
+      "position": {
+        "x": 580,
+        "y": 5910
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-scarcity-0",
+      "type": "asset",
+      "title": "boss-scarcity-0 · original boss candidate",
+      "description": "Boss master frame candidate, not a phased runtime animation. Other variants and hashes are in boss manifest.",
+      "path": "public/assets/season1-candidates-28/boss/boss-scarcity-0.png",
+      "position": {
+        "x": 1160,
+        "y": 5910
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-sentinel-0",
+      "type": "asset",
+      "title": "boss-sentinel-0 · original boss candidate",
+      "description": "Boss master frame candidate, not a phased runtime animation. Other variants and hashes are in boss manifest.",
+      "path": "public/assets/season1-candidates-28/boss/boss-sentinel-0.png",
+      "position": {
+        "x": 1740,
+        "y": 5910
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-storm-0",
+      "type": "asset",
+      "title": "boss-storm-0 · original boss candidate",
+      "description": "Boss master frame candidate, not a phased runtime animation. Other variants and hashes are in boss manifest.",
+      "path": "public/assets/season1-candidates-28/boss/boss-storm-0.png",
+      "position": {
+        "x": 2320,
+        "y": 5910
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-boss-manifest",
+      "type": "file",
+      "title": "All eleven bosses · master variants and hashes",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/boss/manifest.json",
+      "position": {
+        "x": 2900,
+        "y": 5910
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-i1996",
+      "type": "file",
+      "title": "i1996 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/i1996/manifest.json",
+      "position": {
+        "x": 0,
+        "y": 6320
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-i1998",
+      "type": "file",
+      "title": "i1998 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/i1998/manifest.json",
+      "position": {
+        "x": 580,
+        "y": 6320
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m1",
+      "type": "file",
+      "title": "m1 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m1/manifest.json",
+      "position": {
+        "x": 1160,
+        "y": 6320
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m10",
+      "type": "file",
+      "title": "m10 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m10/manifest.json",
+      "position": {
+        "x": 1740,
+        "y": 6320
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m11",
+      "type": "file",
+      "title": "m11 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m11/manifest.json",
+      "position": {
+        "x": 2320,
+        "y": 6320
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m2",
+      "type": "file",
+      "title": "m2 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m2/manifest.json",
+      "position": {
+        "x": 2900,
+        "y": 6320
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m3",
+      "type": "file",
+      "title": "m3 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m3/manifest.json",
+      "position": {
+        "x": 0,
+        "y": 6730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m4",
+      "type": "file",
+      "title": "m4 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m4/manifest.json",
+      "position": {
+        "x": 580,
+        "y": 6730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m5",
+      "type": "file",
+      "title": "m5 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m5/manifest.json",
+      "position": {
+        "x": 1160,
+        "y": 6730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m6",
+      "type": "file",
+      "title": "m6 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m6/manifest.json",
+      "position": {
+        "x": 1740,
+        "y": 6730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m7",
+      "type": "file",
+      "title": "m7 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m7/manifest.json",
+      "position": {
+        "x": 2320,
+        "y": 6730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m8",
+      "type": "file",
+      "title": "m8 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m8/manifest.json",
+      "position": {
+        "x": 2900,
+        "y": 6730
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-m9",
+      "type": "file",
+      "title": "m9 · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/m9/manifest.json",
+      "position": {
+        "x": 0,
+        "y": 7140
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-level-manifest-sea",
+      "type": "file",
+      "title": "sea · modular asset manifest (all component paths)",
+      "description": "Existing individual tiles/props are enumerated by this manifest; use authored map geometry and verify each component, not the full source sheet as a level.",
+      "path": "public/assets/season1-candidates-28/levels/sea/manifest.json",
+      "position": {
+        "x": 580,
+        "y": 7140
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-semantic-m1",
+      "type": "file",
+      "title": "M1 · 38 semantic component entries",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/season1-candidates-28/semantic/m1.json",
+      "position": {
+        "x": 1160,
+        "y": 7140
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-7189cc64-222",
+      "type": "asset",
+      "title": "HD-2D pilot · bougainvillea-planter · recovered source",
+      "description": "Recovered source sheet or modular art candidate. Reuse only validated individual original assets; never render this source sheet or contact board as a full game background. Check alpha, scale, directional frames, and runtime separately.",
+      "path": "public/assets/hd2d-art-pilot/bougainvillea-planter.png",
+      "position": {
+        "x": 1740,
+        "y": 7140
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-f2d9016f-365",
+      "type": "asset",
+      "title": "HD-2D pilot · caribbean-palm · recovered source",
+      "description": "Recovered source sheet or modular art candidate. Reuse only validated individual original assets; never render this source sheet or contact board as a full game background. Check alpha, scale, directional frames, and runtime separately.",
+      "path": "public/assets/hd2d-art-pilot/caribbean-palm.png",
+      "position": {
+        "x": 2320,
+        "y": 7140
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-46ec5c75-865",
+      "type": "asset",
+      "title": "HD-2D pilot · colonial-facade · recovered source",
+      "description": "Recovered source sheet or modular art candidate. Reuse only validated individual original assets; never render this source sheet or contact board as a full game background. Check alpha, scale, directional frames, and runtime separately.",
+      "path": "public/assets/hd2d-art-pilot/colonial-facade.png",
+      "position": {
+        "x": 2900,
+        "y": 7140
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-ea13831d-8d7",
+      "type": "asset",
+      "title": "HD-2D pilot · market-stall · recovered source",
+      "description": "Recovered source sheet or modular art candidate. Reuse only validated individual original assets; never render this source sheet or contact board as a full game background. Check alpha, scale, directional frames, and runtime separately.",
+      "path": "public/assets/hd2d-art-pilot/market-stall.png",
+      "position": {
+        "x": 0,
+        "y": 7550
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-0f75b4f2-4aa",
+      "type": "asset",
+      "title": "HD-2D pilot · stone-fountain · recovered source",
+      "description": "Recovered source sheet or modular art candidate. Reuse only validated individual original assets; never render this source sheet or contact board as a full game background. Check alpha, scale, directional frames, and runtime separately.",
+      "path": "public/assets/hd2d-art-pilot/stone-fountain.png",
+      "position": {
+        "x": 580,
+        "y": 7550
+      }
+    },
+    {
+      "op": "add",
+      "id": "recovered-archive-39cdf7e1-e11",
+      "type": "asset",
+      "title": "HD-2D pilot · terracotta-roof · recovered source",
+      "description": "Recovered source sheet or modular art candidate. Reuse only validated individual original assets; never render this source sheet or contact board as a full game background. Check alpha, scale, directional frames, and runtime separately.",
+      "path": "public/assets/hd2d-art-pilot/terracotta-roof.png",
+      "position": {
+        "x": 1160,
+        "y": 7550
+      }
     }
   ]
 }

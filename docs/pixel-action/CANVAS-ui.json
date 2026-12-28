@@ -504,6 +504,18 @@
       },
       "width": 620,
       "height": 600
+    },
+    {
+      "op": "add",
+      "id": "recovered-pixy-atlas",
+      "type": "asset",
+      "title": "Pixy · optional UI icon atlas",
+      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "path": "public/assets/pixy-icons/escudo-pixy-atlas.png",
+      "position": {
+        "x": 0,
+        "y": 3900
+      }
     }
   ]
 }
