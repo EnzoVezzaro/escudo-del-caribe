@@ -9,7 +9,7 @@ La activación inicial de Pages requiere seleccionar GitHub Actions en [Settings
 
 Ejecutar localmente: `python3 -m http.server 8000` y abrir `http://localhost:8000`. No hay dependencias runtime externas.
 
-## Build 0.3.0
+## Build 0.3.1
 - Campaña dominicana de estrategia histórica, con 12 rondas, ocho indicadores y cinco facciones.
 - RPG: XP, niveles, puntos de habilidad y cinco ramas.
 - Tienda de herramientas y equipo de protección civil.
