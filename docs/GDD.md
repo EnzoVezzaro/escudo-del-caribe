@@ -1,50 +1,38 @@
-# GDD — Escudo del Caribe 0.3.0
+# GDD — Escudo del Caribe · Temporada I
 
 ## Concepto
-Estrategia política histórica, aventura narrativa y RPG de gestión. El jugador forma parte de un consejo civil ficticio durante la crisis dominicana de 1965. Administra recursos, desarrolla habilidades, consigue herramientas, resuelve retos con mecánicas variadas y construye instituciones capaces de defender la autodeterminación.
+Estrategia política histórica, aventura narrativa y RPG de gestión. La campaña inicial parte de la crisis dominicana de 1965 y combina historia documentada, personajes compuestos y decisiones dramatizadas. El epílogo llega a diciembre de 2026 y enlaza la crisis cubana con la cena convocada por Trump para representantes del Escudo de las Américas en Mar-a-Lago.
+
+## Giro de canon
+No hay final de revolución regional ni ataque del jugador a Estados Unidos. Los movimientos disidentes de cada país sobreviven como redes de organización, documentación, periodismo, ayuda y memoria, pero no desplazan a los gobiernos ni prevalecen sobre el equilibrio de poder durante la Temporada I. Los gobiernos conservadores estrechan su alineamiento con Washington. La temporada termina con el ataque estadounidense a Cuba como hecho noticioso del 28 de diciembre de 2026 y una escena ficticia ambientada en la cena anunciada para el día siguiente en Mar-a-Lago.
+
+El juego imagina que los gobiernos conservadores del bloque respaldan políticamente la operación. Esa postura colectiva es ficción dramática, no una afirmación sobre los mandatarios reales invitados. El nombre del bloque real es **Escudo de las Américas**; **Escudo del Caribe** es el nombre del videojuego.
 
 ## Pilares
-1. Soberanía sistémica: deuda, contratos, comercio, instituciones, legitimidad y alianzas.
-2. Protección civil como obligación central.
-3. Agencia local: facciones domésticas con intereses y poder.
-4. Aprendizaje activo: el jugador deduce, planifica, negocia y verifica, no solo lee textos.
-5. Variedad lúdica: alternar estrategia, acertijos, logística, negociación y periodismo.
-6. Integridad histórica: hecho, perspectiva oficial, controversia, ficción y contrafactual se distinguen.
-7. Victoria sin conquista: la confrontación final es contra mecanismos de poder, no contra una población.
+1. Historia sin finales de fantasía: los hitos históricos no cambian por una elección del jugador.
+2. Agencia local: las sociedades, gobiernos y disidencias de cada país tienen trayectorias distintas.
+3. Resistencia sin victoria automática: proteger, documentar, sostener redes y preservar memoria son logros jugables, aunque no cambien el poder institucional.
+4. Protección civil como obligación central.
+5. Aprendizaje activo: deducir, planificar, negociar y verificar.
+6. Integridad histórica: hecho, declaración oficial, interpretación, controversia y ficción claramente diferenciados.
+7. Crítica a decisiones e instituciones, no a poblaciones nacionales.
 
 ## Loop principal
-Leer etapa → revisar indicadores y facciones → resolver minijuego de la ronda → elegir hasta dos políticas → resolver acontecimiento → recibir XP/recursos → comprar/equipar herramientas → mejorar habilidades → avanzar → confrontación final → desenlace.
+Leer etapa → revisar indicadores y facciones → resolver minijuego → elegir políticas → afrontar acontecimiento → recibir XP/recursos → comprar herramientas → mejorar habilidades → avanzar hacia el epílogo fijo de la temporada.
 
-## RPG meta-progression
-- XP por políticas, acontecimientos y minijuegos.
-- Niveles con puntos de habilidad.
-- Cinco ramas de tres rangos: Investigación, Diplomacia, Logística, Comunicaciones y Organización popular.
-- Fichas ganadas durante la campaña; tienda con herramientas especializadas.
-- Herramientas equipables: cuaderno, radio, botiquín, cámara, imprenta móvil, equipo de protección civil y kit de operaciones.
-- El equipo ofrece bonificaciones específicas. No sustituye la toma de decisiones.
+## RPG y minijuegos
+- XP, niveles, puntos de habilidad y cinco ramas.
+- Fichas obtenidas jugando y taller de herramientas.
+- Cinco mecánicas: investigación de archivo, descifrado de radio, cálculo logístico, negociación y verificación periodística.
+- Las herramientas aportan ventajas específicas; no permiten saltarse la historia.
 
-## Minijuegos
-1. Archivo: seleccionar dos pruebas verificables; evidencia múltiple.
-2. Radio: descifrar una secuencia de símbolos escribiendo el mensaje, no escogiendo una respuesta.
-3. Logística: calcular combustible adicional con una respuesta numérica.
-4. Negociación: elegir una propuesta que equilibre tres intereses.
-5. Prensa: clasificar tres frases como hecho, afirmación no verificada u opinión; el orden importa.
-Un reto por ronda; los tipos rotan para evitar repetir una única interacción. Cada reto enseña un concepto transferible a la campaña.
+## Finales de campaña
+Los resultados del jugador varían en el ámbito local: red de solidaridad, alineamiento conservador, voz aislada, crisis institucional o disidencia persistente. Ninguno convierte a la disidencia en gobierno continental. Todos conducen al epílogo geopolítico fijo de la Temporada I.
 
-## Equipo y armamento
-La build 0.3 incluye herramientas y equipo de protección civil, no un catálogo de armas ni combate de shooter. El armamento puede añadirse como sistema estratégico abstracto en una fase posterior, ligado a misiones de defensa y con costes, mantenimiento, legitimidad, escalada y riesgo civil. No debe convertirse en una tienda de armas desconectada de las consecuencias políticas.
+## Epílogo
+**«Quien confunde obediencia con alianza, termina sentado debajo de la mesa.»**
 
-## Simulación
-Ocho indicadores nacionales, tesoro, acciones por ronda y cinco facciones. Las decisiones tienen consecuencias a corto y largo plazo. Los créditos de política y fichas RPG son economías distintas.
+La escena de Mar-a-Lago y el respaldo político colectivo a la operación estadounidense son ficción. Ver [canon de Temporada I](SEASON_ONE_STORY.md) y [fuentes contemporáneas](HISTORICAL_RESEARCH.md).
 
-## Campaña
-12 rondas, seis etapas (1965, 1966, 1968, 1970, 1972, 1975). El marco documentado termina en 1966; lo posterior es historia alternativa explícita.
-
-## Finales
-Confederación del Caribe; estabilidad dependiente; isla solitaria; colapso institucional; transición incompleta.
-
-## UX y accesibilidad
-Responsive, foco visible, botones etiquetados, modales con roles accesibles y guardado local. Pendiente auditoría WCAG y pruebas con lectores de pantalla.
-
-## Fuera de alcance
-Combate en tiempo real, multijugador, campañas de otros países, doblaje y guardado en nube.
+## Alcance pendiente
+La build actual sigue siendo una campaña dominicana con un epílogo regional; todavía no contiene campañas completas e independientes de Cuba, Guatemala, Chile, Nicaragua, Panamá y los demás países. Cada una requiere investigación local y validación histórica.
