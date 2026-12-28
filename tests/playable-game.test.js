@@ -7,9 +7,9 @@ import {
   objectiveProgress, campaignComplete
 } from "../public/game-core.js";
 
-test("Season One has six valid authored tactical maps", () => {
+test("Season One has eleven valid authored tactical maps", () => {
   assert.equal(validateMissions(), true);
-  assert.equal(MISSIONS.length, 6);
+  assert.equal(MISSIONS.length, 11);
   assert.equal(TEAM.length, 4);
   for (const mission of MISSIONS) {
     assert.equal(mission.map.length, GRID.rows);
@@ -118,7 +118,7 @@ test("mission goals are measurable, not just flavour text", () => {
 });
 
 test("campaign chronology ends on December 28, 2026 before the December 29 finale", () => {
-  assert.deepEqual(MISSIONS.map(m => m.year), ["1965","1966","1978","1984","1994","28 DIC 2026"]);
+  assert.deepEqual(MISSIONS.map(m => m.year), ["1965","1966","1978","1984","1994","2003–2005","2010","2017","2020–2021","2023","28 DIC 2026"]);
   assert.match(MISSIONS.at(-1).briefing, /28 de diciembre de 2026/);
   assert.match(MISSIONS.at(-1).briefing, /Cuba|La Habana/);
   assert.doesNotMatch(MISSIONS.at(-1).briefing, /1975/);
