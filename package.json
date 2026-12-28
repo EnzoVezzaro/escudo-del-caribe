@@ -1,0 +1,1 @@
+{"name":"escudo-del-caribe","version":"0.2.0","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.js","check":"node --check src/app.js && node --check src/engine.js && node --check content/campaign-do.js"},"engines":{"node":">=20"}}
