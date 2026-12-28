@@ -127,7 +127,7 @@ export function moveUnit(state, unitId, x, y) {
 
 export function availableTasks(state, unitId) {
   const unit = state.units.find((u) => u.id === unitId);
-  if (!unit || unit.ap < 1 || unit.specialUsed || state.phase !== "playing") return [];
+  if (!unit || unit.ap < 1 || state.phase !== "playing") return [];
   return state.targets.filter((t) => !t.done && t.role === unit.role && distance(unit, t) <= 1);
 }
 
@@ -247,19 +247,29 @@ function patrolTurn(state) {
     const visibleUnit = [...state.units]
       .filter((u) => distance(guard, u) <= 4 && (distance(guard, u) <= 2 || lineOfSight(state.mission, guard, u)))
       .sort((a, b) => distance(guard, a) - distance(guard, b))[0];
+    const blocked = new Set([
+      ...state.guards.filter((g) => g.id !== guard.id).map((g) => key(g.x, g.y)),
+      ...state.units.map((u) => key(u.x, u.y))
+    ]);
     let destination;
-    if (visibleUnit && state.alert >= 42) destination = visibleUnit;
-    else {
+    if (visibleUnit && state.alert >= 42) {
+      const approaches = [[1,0],[-1,0],[0,1],[0,-1]]
+        .map(([dx,dy]) => ({ x: visibleUnit.x + dx, y: visibleUnit.y + dy }))
+        .filter((p) => isWalkable(state.mission,p.x,p.y) && !blocked.has(key(p.x,p.y)))
+        .map((p) => ({ point:p, path:findPath(state.mission,guard,p,blocked) }))
+        .filter((x) => x.path.length)
+        .sort((a,b) => a.path.length-b.path.length);
+      destination = approaches[0]?.point;
+    } else {
       const route = guard.route[guard.routeIndex % guard.route.length];
       destination = { x: route[0], y: route[1] };
       if (guard.x === destination.x && guard.y === destination.y) {
         guard.routeIndex = (guard.routeIndex + 1) % guard.route.length;
-        const next = guard.route[guard.routeIndex];
-        destination = { x: next[0], y: next[1] };
+        const nextPoint = guard.route[guard.routeIndex];
+        destination = { x: nextPoint[0], y: nextPoint[1] };
       }
     }
-    const blocked = new Set(state.guards.filter((g) => g.id !== guard.id).map((g) => key(g.x, g.y)));
-    const path = findPath(state.mission, guard, destination, blocked);
+    const path = destination ? findPath(state.mission, guard, destination, blocked) : [];
     if (path.length) { guard.x = path[0].x; guard.y = path[0].y; }
   }
 }
