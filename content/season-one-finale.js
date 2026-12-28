@@ -3,13 +3,12 @@ title:"La cena del Escudo",
 date:"29 de diciembre de 2026 · Mar-a-Lago, Florida",
 eyebrow:"EPÍLOGO · TEMPORADA I",
 paragraphs:[
-"28 de diciembre de 2026. Mientras la región sigue dividida, Estados Unidos lanza ataques aéreos contra instalaciones militares y un astillero naval en La Habana. Washington afirma que los objetivos estaban vinculados a drones militares; el gobierno cubano denuncia una agresión y advierte que responderá ante nuevos ataques. La operación abre una nueva crisis regional.",
-"Las redes disidentes de la región siguen activas: documentan abusos, organizan ayuda, preservan memoria y mantienen viva la crítica. Pero carecen de recursos, coordinación y respaldo institucional para desplazar a los gobiernos que ya han elegido alinearse con Washington. No hay una revolución continental. No hay un giro milagroso.",
-"Al día siguiente, los representantes del Escudo de las Américas llegan a Mar-a-Lago para una cena convocada por Donald Trump. La agenda pública anunciada gira en torno a seguridad regional, narcotráfico y crimen organizado. En nuestra ficción, los gobiernos conservadores del bloque respaldan políticamente la operación estadounidense en Cuba y presentan la alineación como el precio de pertenecer al sistema de seguridad hemisférica.",
-"Esta última declaración y el respaldo colectivo al ataque son ficción dramática: las noticias disponibles confirman los ataques y la convocatoria de la cena, pero no demuestran que los asistentes hayan acordado apoyar la operación militar. La escena no atribuye esa postura a ningún mandatario real."
+"En toda la región existen grupos disidentes, organizaciones civiles, periodistas, estudiantes y comunidades que resisten, documentan abusos y se ayudan entre sí. No consiguen prevalecer sobre las estructuras de poder ni cambiar el rumbo de sus gobiernos. La temporada no les concede una victoria que la historia no les dio.",
+"28 de diciembre de 2026. Estados Unidos lanza ataques aéreos contra instalaciones militares y un astillero naval en La Habana. Washington afirma que los objetivos estaban vinculados a drones militares; el gobierno cubano denuncia una agresión y advierte que responderá ante nuevos ataques. El ataque abre una nueva crisis regional.",
+"29 de diciembre de 2026. Donald Trump reúne en Mar-a-Lago a dirigentes invitados del Escudo de las Américas. La agenda pública anunciada gira en torno a seguridad regional, narcotráfico y crimen organizado. La cámara se queda en la cena: los líderes reunidos, la conversación, los gestos y las preguntas que quedan fuera de la sala. No mostramos una decisión conjunta sobre Cuba que las fuentes disponibles no acreditan."
 ],
 quote:"Quien confunde obediencia con alianza, termina sentado debajo de la mesa.",
-closing:"La historia no termina con una liberación. Termina con una pregunta para toda América Latina: ¿cuánto cuesta la obediencia, y quién paga ese precio?",
+closing:"La primera temporada termina aquí. Lo que ocurra después queda abierto para las próximas temporadas.",
 sources:[
 {label:"Reuters · Ataques estadounidenses contra objetivos militares en Cuba · 28 dic. 2026",url:"https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"},
 {label:"Associated Press · Ejercicios militares estadounidenses cerca de Cuba · 23 dic. 2026",url:"https://apnews.com/article/cuba-trump-us-military-exercises-caribbean-10a27465be5857c1be6d548801d0929e"},
