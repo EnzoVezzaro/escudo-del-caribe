@@ -58,7 +58,7 @@ export function reachableTiles(state, unitId) {
 }
 
 export function validateMissions() {
-  if (MISSIONS.length !== 6) throw new Error("Season One must contain six operations.");
+  if (MISSIONS.length !== 11) throw new Error("Season One must contain eleven operations.");
   for (const mission of MISSIONS) {
     if (mission.map.length !== GRID.rows || mission.map.some((row) => row.length !== GRID.cols))
       throw new Error(mission.id + ": invalid map dimensions.");
