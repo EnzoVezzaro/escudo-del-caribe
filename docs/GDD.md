@@ -1,38 +1,34 @@
 # GDD — Escudo del Caribe · Temporada I
 
 ## Concepto
-Estrategia política histórica, aventura narrativa y RPG de gestión. La campaña inicial parte de la crisis dominicana de 1965 y combina historia documentada, personajes compuestos y decisiones dramatizadas. El epílogo llega a diciembre de 2026 y enlaza la crisis cubana con la cena convocada por Trump para representantes del Escudo de las Américas en Mar-a-Lago.
+Estrategia política histórica, aventura narrativa y RPG de gestión. La campaña inicial parte de la crisis dominicana de 1965. La primera temporada cierra con dos acontecimientos contemporáneos: el ataque estadounidense contra Cuba reportado el 28 de diciembre de 2026 y la reunión de dirigentes invitados del Escudo de las Américas convocada por Donald Trump en Mar-a-Lago el 29 de diciembre.
 
-## Giro de canon
-No hay final de revolución regional ni ataque del jugador a Estados Unidos. Los movimientos disidentes de cada país sobreviven como redes de organización, documentación, periodismo, ayuda y memoria, pero no desplazan a los gobiernos ni prevalecen sobre el equilibrio de poder durante la Temporada I. Los gobiernos conservadores estrechan su alineamiento con Washington. La temporada termina con el ataque estadounidense a Cuba como hecho noticioso del 28 de diciembre de 2026 y una escena ficticia ambientada en la cena anunciada para el día siguiente en Mar-a-Lago.
+## Canon del final
+Los grupos disidentes, organizaciones civiles, periodistas, estudiantes y comunidades de distintos países resisten y documentan, pero no prevalecen sobre las estructuras de poder ni cambian el rumbo de sus gobiernos durante la primera temporada. Sus logros son locales y humanos. El desenlace geopolítico no se convierte en una victoria revolucionaria ficticia.
 
-El juego imagina que los gobiernos conservadores del bloque respaldan políticamente la operación. Esa postura colectiva es ficción dramática, no una afirmación sobre los mandatarios reales invitados. El nombre del bloque real es **Escudo de las Américas**; **Escudo del Caribe** es el nombre del videojuego.
+La última secuencia muestra el ataque a Cuba y después la cena de Mar-a-Lago. No inventa una decisión conjunta de los asistentes sobre el ataque que las fuentes no confirman. La temporada termina ahí y queda abierta para futuras temporadas.
+
+El bloque político real se llama **Escudo de las Américas**; **Escudo del Caribe** es el título del videojuego.
 
 ## Pilares
 1. Historia sin finales de fantasía: los hitos históricos no cambian por una elección del jugador.
-2. Agencia local: las sociedades, gobiernos y disidencias de cada país tienen trayectorias distintas.
-3. Resistencia sin victoria automática: proteger, documentar, sostener redes y preservar memoria son logros jugables, aunque no cambien el poder institucional.
+2. Agencia local: las sociedades, gobiernos y disidencias nacionales tienen trayectorias distintas.
+3. Resistencia sin victoria automática: proteger, documentar, sostener redes y preservar memoria son logros jugables.
 4. Protección civil como obligación central.
 5. Aprendizaje activo: deducir, planificar, negociar y verificar.
-6. Integridad histórica: hecho, declaración oficial, interpretación, controversia y ficción claramente diferenciados.
-7. Crítica a decisiones e instituciones, no a poblaciones nacionales.
+6. Integridad histórica: distinguir hechos, declaraciones, interpretación, controversia y ficción.
 
 ## Loop principal
-Leer etapa → revisar indicadores y facciones → resolver minijuego → elegir políticas → afrontar acontecimiento → recibir XP/recursos → comprar herramientas → mejorar habilidades → avanzar hacia el epílogo fijo de la temporada.
+Leer etapa → revisar indicadores y facciones → resolver minijuego → elegir políticas → afrontar acontecimiento → recibir XP/recursos → comprar herramientas → mejorar habilidades → avanzar hacia el final fijo de la temporada.
 
 ## RPG y minijuegos
 - XP, niveles, puntos de habilidad y cinco ramas.
-- Fichas obtenidas jugando y taller de herramientas.
+- Fichas obtenidas jugando y tienda de herramientas.
 - Cinco mecánicas: investigación de archivo, descifrado de radio, cálculo logístico, negociación y verificación periodística.
-- Las herramientas aportan ventajas específicas; no permiten saltarse la historia.
+- Las herramientas aportan ventajas específicas; no permiten reescribir el final histórico.
 
-## Finales de campaña
-Los resultados del jugador varían en el ámbito local: red de solidaridad, alineamiento conservador, voz aislada, crisis institucional o disidencia persistente. Ninguno convierte a la disidencia en gobierno continental. Todos conducen al epílogo geopolítico fijo de la Temporada I.
-
-## Epílogo
+## Frase final
 **«Quien confunde obediencia con alianza, termina sentado debajo de la mesa.»**
 
-La escena de Mar-a-Lago y el respaldo político colectivo a la operación estadounidense son ficción. Ver [canon de Temporada I](SEASON_ONE_STORY.md) y [fuentes contemporáneas](HISTORICAL_RESEARCH.md).
-
 ## Alcance pendiente
-La build actual sigue siendo una campaña dominicana con un epílogo regional; todavía no contiene campañas completas e independientes de Cuba, Guatemala, Chile, Nicaragua, Panamá y los demás países. Cada una requiere investigación local y validación histórica.
+La build actual sigue siendo una campaña dominicana con un epílogo regional; todavía no contiene campañas completas e independientes para todos los países de América Latina.
