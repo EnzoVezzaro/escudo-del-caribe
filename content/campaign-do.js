@@ -1,12 +1,12 @@
 export const campaign={
-id:"do-1965",country:"República Dominicana",period:"1965–1975 · historia alternativa desde 1966",title:"La soberanía no se hereda",
+id:"do-1965",country:"República Dominicana",period:"1965–1975 · campaña dramatizada; epílogo contemporáneo 2026",title:"La soberanía no se hereda",
 stages:[
 ["1965","La crisis constitucional","Detén la espiral de violencia y abre una salida política legítima."],
 ["1966","La transición vigilada","La transición electoral no resuelve las fracturas ni las dependencias."],
 ["1968","Reconstruir sin entregar el futuro","La financiación puede acelerar obras y condicionar prioridades."],
 ["1970","La disputa por los recursos","Deuda, comercio y recursos estratégicos definen el margen de decisión."],
 ["1972","Una región dividida","La cooperación regional puede cambiar el equilibrio negociador."],
-["1975","La prueba de la soberanía","Enfrenta mecanismos de presión económica, política y diplomática; no a una población."]
+["1975","El equilibrio que permanece","Las redes civiles sobreviven, pero las estructuras de poder conservan la iniciativa. El epílogo contemporáneo muestra la continuidad de esas dependencias."]
 ],
 regions:["Santo Domingo","Cibao","Región Sur","Este","Frontera"],
 factions:[
