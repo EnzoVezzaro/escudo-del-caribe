@@ -13,7 +13,7 @@ Estrategia política histórica, aventura narrativa y RPG de gestión. El jugado
 7. Victoria sin conquista: la confrontación final es contra mecanismos de poder, no contra una población.
 
 ## Loop principal
-Leer etapa → revisar indicadores y facciones → resolver minijuego opcional de la ronda → elegir hasta dos políticas → resolver acontecimiento → recibir XP/recursos → comprar/equipar herramientas → mejorar habilidades → avanzar → confrontación final → desenlace.
+Leer etapa → revisar indicadores y facciones → resolver minijuego de la ronda → elegir hasta dos políticas → resolver acontecimiento → recibir XP/recursos → comprar/equipar herramientas → mejorar habilidades → avanzar → confrontación final → desenlace.
 
 ## RPG meta-progression
 - XP por políticas, acontecimientos y minijuegos.
@@ -24,12 +24,15 @@ Leer etapa → revisar indicadores y facciones → resolver minijuego opcional d
 - El equipo ofrece bonificaciones específicas. No sustituye la toma de decisiones.
 
 ## Minijuegos
-1. Archivo: seleccionar dos evidencias verificables y descartar rumor.
-2. Radio: interpretar un mensaje mediante glosario de símbolos.
-3. Logística: escoger ruta que cumple restricciones de seguridad, tiempo y combustible.
-4. Negociación: equilibrar demandas de comunidad, comercio e instituciones.
-5. Prensa: diferenciar información confirmada de afirmaciones no demostradas.
+1. Archivo: seleccionar dos pruebas verificables; evidencia múltiple.
+2. Radio: descifrar una secuencia de símbolos escribiendo el mensaje, no escogiendo una respuesta.
+3. Logística: calcular combustible adicional con una respuesta numérica.
+4. Negociación: elegir una propuesta que equilibre tres intereses.
+5. Prensa: clasificar tres frases como hecho, afirmación no verificada u opinión; el orden importa.
 Un reto por ronda; los tipos rotan para evitar repetir una única interacción. Cada reto enseña un concepto transferible a la campaña.
+
+## Equipo y armamento
+La build 0.3 incluye herramientas y equipo de protección civil, no un catálogo de armas ni combate de shooter. El armamento puede añadirse como sistema estratégico abstracto en una fase posterior, ligado a misiones de defensa y con costes, mantenimiento, legitimidad, escalada y riesgo civil. No debe convertirse en una tienda de armas desconectada de las consecuencias políticas.
 
 ## Simulación
 Ocho indicadores nacionales, tesoro, acciones por ronda y cinco facciones. Las decisiones tienen consecuencias a corto y largo plazo. Los créditos de política y fichas RPG son economías distintas.
@@ -44,4 +47,4 @@ Confederación del Caribe; estabilidad dependiente; isla solitaria; colapso inst
 Responsive, foco visible, botones etiquetados, modales con roles accesibles y guardado local. Pendiente auditoría WCAG y pruebas con lectores de pantalla.
 
 ## Fuera de alcance
-Combate en tiempo real, multijugador, campañas de otros países, doblaje y guardado en nube. El equipo defensivo es abstracto/no letal; el juego no cambia a un shooter.
+Combate en tiempo real, multijugador, campañas de otros países, doblaje y guardado en nube.
