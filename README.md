@@ -6,7 +6,7 @@
 Cuando el workflow de Pages complete su primer despliegue, el juego estará disponible en:
 https://enzovezzaro.github.io/escudo-del-caribe/
 
-También puedes ejecutar localmente: `python3 -m http.server 8000` y abrir `http://localhost:8000`. No hay dependencias runtime externas.
+La activación inicial de Pages requiere seleccionar GitHub Actions en [Settings → Pages](https://github.com/EnzoVezzaro/escudo-del-caribe/settings/pages). Consulta [la guía de despliegue](docs/DEPLOYMENT.md).\n\nTambién puedes ejecutar localmente: `python3 -m http.server 8000` y abrir `http://localhost:8000`. No hay dependencias runtime externas.
 
 ## Build 0.3.0 — RPG estratégico con minijuegos
 - Campaña de 12 rondas, seis etapas, economía y ocho indicadores.
