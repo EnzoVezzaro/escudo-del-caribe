@@ -1,4 +1,4 @@
-# Investigación histórica — seis operaciones seleccionadas y final de temporada
+# Investigación histórica — once operaciones seleccionadas y final de temporada
 
 ## Campaña inicial: República Dominicana, 1965–1994
 - El asesinato de Rafael Trujillo en 1961 abrió un período de inestabilidad.
