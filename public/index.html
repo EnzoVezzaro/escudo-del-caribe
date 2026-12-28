@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101a1d">
+  <meta name="description" content="Escudo del Caribe: juego de estrategia táctica histórica ambientado en República Dominicana, 1965–1975.">
+  <title>Escudo del Caribe — Temporada I</title>
+  <link rel="icon" href="./assets/escudo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <main id="title-screen" class="title-screen">
+    <header class="title-top">
+      <div class="brand"><img src="./assets/escudo-mark.svg" alt="" width="34" height="34"><span>ESCUDO <i>DEL</i> CARIBE</span></div>
+      <div class="top-note">JUEGO DE ESTRATEGIA TÁCTICA · TEMPORADA I</div>
+    </header>
+    <section class="title-hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> REPÚBLICA DOMINICANA · 1965—1975</div>
+        <h1>La historia<br><em>no se rinde.</em></h1>
+        <p class="hero-lede">Cuatro personas. Una ciudad fragmentada. Una red de solidaridad que debe sobrevivir a las patrullas, la desinformación y las decisiones de poder.</p>
+        <p class="hero-small">No controlarás ejércitos ni conquistarás gobiernos. Guiarás a un equipo por barrios reales de riesgo, rescatarás civiles, preservarás pruebas y construirás rutas seguras. Cada turno importa.</p>
+        <div class="title-actions">
+          <button id="new-game" class="button button-primary"><span>COMENZAR TEMPORADA</span><b>↗</b></button>
+          <button id="continue-game" class="button button-secondary" disabled>CONTINUAR PARTIDA</button>
+        </div>
+        <p class="micro-note">6 operaciones · 4 operativos · patrullas con IA · guardado automático</p>
+      </div>
+      <div class="hero-art" role="img" aria-label="Mapa táctico ilustrado de una ciudad caribeña">
+        <div class="art-grid"></div>
+        <div class="art-map">
+          <span class="map-street street-a"></span><span class="map-street street-b"></span><span class="map-street street-c"></span>
+          <span class="map-block b1"></span><span class="map-block b2"></span><span class="map-block b3"></span><span class="map-block b4"></span>
+          <span class="map-sector sector-a">SANTO DOMINGO</span>
+          <span class="map-pin pin-one">A</span><span class="map-pin pin-two">+</span><span class="map-pin pin-three">M</span>
+          <span class="map-route"></span>
+        </div>
+        <div class="art-coordinates">18°28′ N · 69°54′ O <span>MAPA DE OPERACIONES 01/06</span></div>
+        <div class="art-caption">ARCHIVO / RED CIVIL / CORREDOR DE AYUDA</div>
+      </div>
+    </section>
+    <section class="chapter-strip">
+      <div><span>01</span><b>PROTEGER</b><small>Evacuar a quienes no pueden cruzar solos.</small></div>
+      <div><span>02</span><b>DOCUMENTAR</b><small>Recuperar registros y verificar testimonios.</small></div>
+      <div><span>03</span><b>ORGANIZAR</b><small>Conectar refugios, clínicas y cooperativas.</small></div>
+      <div><span>04</span><b>RESISTIR</b><small>Preservar memoria sin prometer una victoria falsa.</small></div>
+    </section>
+    <footer class="title-footer"><span>UNA FICCIÓN INTERACTIVA SOBRE HECHOS HISTÓRICOS</span><span>ESCUDO DEL CARIBE <b>·</b> BUILD 1.0</span></footer>
+  </main>
+
+  <main id="game-screen" class="game-screen hidden">
+    <header class="game-header">
+      <div class="brand brand-small"><img src="./assets/escudo-mark.svg" alt="" width="28" height="28"><span>ESCUDO <i>DEL</i> CARIBE</span></div>
+      <div class="header-mission"><span id="header-chapter">OPERACIÓN 01 / 06</span><b id="header-title">Un corredor para la ciudad</b></div>
+      <div class="header-actions">
+        <button class="icon-button" id="save-game" title="Guardar partida" aria-label="Guardar partida">⌑</button>
+        <button class="icon-button" id="sound-toggle" title="Activar o silenciar sonido" aria-label="Silenciar sonido">♫</button>
+        <button class="icon-button" id="help-button" title="Ver controles" aria-label="Ver controles">?</button>
+        <button class="icon-button" id="exit-game" title="Volver al menú" aria-label="Volver al menú">↩</button>
+      </div>
+    </header>
+
+    <section class="mission-bar">
+      <div class="mission-location"><span class="eyebrow" id="mission-year">SANTO DOMINGO · 1965</span><h1 id="mission-title">Un corredor para la ciudad</h1><p id="mission-subtitle">Proteger antes que prevalecer.</p></div>
+      <div class="turn-box"><span>RONDA</span><strong id="turn-number">01</strong><small>DE LA OPERACIÓN</small></div>
+      <div class="alert-box">
+        <div class="alert-heading"><span>EXPOSICIÓN DE LA PATRULLA</span><b id="alert-number">12%</b></div>
+        <div class="meter-track alert-track"><i id="alert-meter"></i></div>
+        <small id="alert-caption">Baja · mantén al equipo fuera de la vista</small>
+      </div>
+      <div class="supply-box"><span>SUMINISTROS</span><b id="supply-number">04</b><small>PAQUETES</small></div>
+    </section>
+
+    <section class="game-layout">
+      <div class="board-column">
+        <div class="board-toolbar">
+          <div class="board-label"><span class="live-dot"></span> MAPA TÁCTICO <small>13 × 9 · CUADRÍCULA DE OPERACIONES</small></div>
+          <div class="board-legend"><span><i class="legend-civilian"></i>CIVIL</span><span><i class="legend-team"></i>EQUIPO</span><span><i class="legend-patrol"></i>PATRULLA</span></div>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="game-board" width="832" height="576" aria-label="Mapa táctico interactivo. Selecciona un operativo y una casilla para moverlo."></canvas>
+          <div id="board-toast" class="board-toast hidden"></div>
+        </div>
+        <div class="board-bottom">
+          <div id="mode-hint">SELECCIONA UN OPERATIVO</div>
+          <div><span class="keycap">M</span> Mover <span class="keycap">1—4</span> Equipo <span class="keycap">ENTER</span> Finalizar turno</div>
+        </div>
+      </div>
+
+      <aside class="control-column">
+        <section class="side-card briefing-card">
+          <div class="card-kicker">INFORME DE OPERACIÓN <span id="mission-tag">01</span></div>
+          <p id="mission-briefing">La ciudad está fragmentada. Abre un corredor seguro para las familias que esperan ayuda.</p>
+          <div class="objectives-head"><b>OBJETIVOS</b><span id="objective-count">0 / 3</span></div>
+          <div id="objective-list" class="objective-list"></div>
+        </section>
+
+        <section class="side-card team-card">
+          <div class="side-heading"><b>UNIDAD DE CAMPO</b><span>4 OPERATIVOS</span></div>
+          <div id="unit-list" class="unit-list"></div>
+        </section>
+
+        <section class="side-card selected-card">
+          <div class="card-kicker">OPERATIVO SELECCIONADO</div>
+          <div id="selected-unit" class="selected-unit">
+            <div class="selected-avatar">E</div><div><b>Elena</b><small>Organizadora comunitaria</small></div>
+          </div>
+          <p id="unit-description" class="unit-description">Crea distracciones y conecta redes civiles.</p>
+          <div class="unit-status"><span id="unit-ap">2 AP DISPONIBLES</span><span id="unit-role">HABILIDAD LISTA</span></div>
+          <div class="action-buttons">
+            <button id="move-button" class="button button-secondary">↗ MOVER</button>
+            <button id="special-button" class="button button-special">✦ HABILIDAD</button>
+          </div>
+          <div class="task-heading">INTERACCIONES DISPONIBLES</div>
+          <div id="task-list" class="task-list"><p class="empty-task">Acércate a un objetivo para interactuar.</p></div>
+        </section>
+
+        <button id="end-turn" class="button button-end"><span>FINALIZAR TURNO</span><b>↗</b></button>
+        <div class="hint-box"><b>CONSEJO TÁCTICO</b><p id="tactical-tip">Muévete detrás de edificios y usa las plazas como puntos de encuentro. Las patrullas avanzan al finalizar el turno.</p></div>
+      </aside>
+    </section>
+
+    <footer class="game-footer"><div id="event-feed">OPERACIÓN INICIADA · OBSERVA EL MAPA ANTES DE MOVERTE</div><span>GUARDADO LOCAL AUTOMÁTICO <i>●</i></span></footer>
+  </main>
+
+  <section id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div id="modal-kicker" class="eyebrow">OPERACIÓN</div>
+      <h2 id="modal-title">Título</h2>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-actions" class="modal-actions"></div>
+    </div>
+  </section>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
