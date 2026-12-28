@@ -3,9 +3,9 @@ id:"do-1965",country:"República Dominicana",period:"1965–2026 · seis operaci
 stages:[
 ["1965","La crisis constitucional","Detén la espiral de violencia y abre una salida política legítima."],
 ["1966","La transición vigilada","La transición electoral no resuelve las fracturas ni las dependencias."],
-["1968","Reconstruir sin entregar el futuro","La financiación puede acelerar obras y condicionar prioridades."],
-["1970","La disputa por los recursos","Deuda, comercio y recursos estratégicos definen el margen de decisión."],
-["1972","Una región dividida","La cooperación regional puede cambiar el equilibrio negociador."],
+["1978","El voto bajo vigilancia","La crisis electoral y los intentos de frenar el conteo ponen a prueba la transición; la presión ciudadana contribuye a una transferencia pacífica."],
+["1984","El costo del ajuste","La austeridad, el aumento de precios y las protestas exigen protección civil, documentación y mediación."],
+["1994","El pacto que acorta el poder","La disputa por la legitimidad electoral desemboca en un compromiso que acorta el mandato y reforma instituciones."],
 ["28–29 dic. 2026","La noche del Caribe y la cena del Escudo","Tras el ataque estadounidense reportado contra Cuba el 28 de diciembre, protege civiles y preserva pruebas. El 29 de diciembre, la temporada cierra con la reunión convocada por Trump en Mar-a-Lago."]
 ],
 regions:["Santo Domingo","Cibao","Región Sur","Este","Frontera"],
