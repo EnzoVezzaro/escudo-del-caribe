@@ -1,6 +1,6 @@
 # Canon narrativo — Final de la Temporada I
 
-La primera temporada termina con dos acontecimientos consecutivos: el ataque estadounidense contra Cuba reportado el 28 de diciembre de 2026 y la reunión de dirigentes invitados del Escudo de las Américas convocada por Donald Trump en Mar-a-Lago el 29 de diciembre de 2026.
+La campaña táctica contiene seis operaciones seleccionadas, no una simulación continua año por año: República Dominicana (1965), transición (1966), logística comunitaria (1968), contratos y puerto (1970), cooperación civil caribeña (1972) y una operación ficticia de protección/documentación en Cuba el 28 de diciembre de 2026. Las misiones intermedias son dramatizaciones de dilemas de época, no operaciones históricas específicas.\n\nLa primera temporada termina con dos acontecimientos consecutivos: el ataque estadounidense contra Cuba reportado el 28 de diciembre de 2026 y la reunión de dirigentes invitados del Escudo de las Américas convocada por Donald Trump en Mar-a-Lago el 29 de diciembre de 2026.
 
 ## Lo que conduce al final
 En distintos países existen grupos disidentes, organizaciones civiles, periodistas, estudiantes y comunidades que resisten, documentan abusos y se ayudan entre sí. No consiguen prevalecer sobre las estructuras de poder ni cambiar el rumbo de sus gobiernos durante esta temporada. Sus logros son concretos y humanos —proteger personas, preservar pruebas, mantener redes y sostener memoria—, pero no alteran el desenlace geopolítico.
