@@ -221,14 +221,20 @@
       },
       "description": "PENDING — original generation only, not yet approved.",
       "data": {
-        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\n16×16/32×32 modular tile atlas on a precisely aligned grid with limestone walls, weathered ochre brick, cobbles, terracotta roof caps, stairs, wood platforms. Side-view tiled surfaces, edge and corner variants, seamless matching edges, flat orthographic camera. Isolated individual tile cells; no complete scene, no perspective painted buildings, no player.",
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\n16×16/32×32 modular tile atlas on a precisely aligned grid with limestone walls, weathered ochre brick, cobbles, terracotta roof caps, stairs, wood platforms. Side-view tiled surfaces, edge and corner variants, seamless matching edges, flat orthographic camera. Isolated individual tile cells; no complete scene, no perspective painted buildings, no player.",
         "model": {
           "provider": "codex",
           "id": "codex-image"
         },
         "params": {
           "aspectRatio": "1:1"
-        }
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
       }
     },
     {
@@ -242,14 +248,20 @@
       },
       "description": "PENDING — original generation only, not yet approved.",
       "data": {
-        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nWide noninteractive distant background layer, side-on 1965 Santo Domingo skyline and coastal horizon with authentic subtle silhouette and a warm sunset. Crisp tiny pixel clusters, muted values, no foreground or characters, horizontally tileable seam, meant only as distant layer.",
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nWide noninteractive distant background layer, three-quarter 1965 Santo Domingo skyline and coastal horizon with authentic subtle silhouette and a warm sunset. Crisp tiny pixel clusters, muted values, no foreground or characters, horizontally tileable seam, meant only as distant layer.",
         "model": {
           "provider": "codex",
           "id": "codex-image"
         },
         "params": {
           "aspectRatio": "16:9"
-        }
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
       }
     },
     {
@@ -263,14 +275,20 @@
       },
       "description": "PENDING — original generation only, not yet approved.",
       "data": {
-        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nWide side-on intermediate background with original colonial building backs, pitched terracotta roofs, balconies, arched shutters and lush Caribbean street greenery. Lower contrast than gameplay tiles, separately composable sections. NOT a collidable scene, no person, no perspective skew.",
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nWide three-quarter intermediate background with original colonial building backs, pitched terracotta roofs, balconies, arched shutters and lush Caribbean street greenery. Lower contrast than gameplay tiles, separately composable sections. NOT a collidable scene, no person, no perspective skew.",
         "model": {
           "provider": "codex",
           "id": "codex-image"
         },
         "params": {
           "aspectRatio": "16:9"
-        }
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
       }
     },
     {
@@ -284,14 +302,20 @@
       },
       "description": "PENDING — original generation only, not yet approved.",
       "data": {
-        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nIndividual side-on sprite-sheet props with wide margin in explicit 4×3 equal slots against pure magenta: movable crate, stacked baskets, old period radio, open and closed shutter door, ladder, bench, lamp, awning, market table, water barrel, potted palm, stone arch fragment. Each is separate, same 2D scale and visual style, no whole scene or humans.",
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nIndividual three-quarter sprite-sheet props with wide margin in explicit 4×3 equal slots against pure magenta: movable crate, stacked baskets, old period radio, open and closed shutter door, ladder, bench, lamp, awning, market table, water barrel, potted palm, stone arch fragment. Each is separate, same 2D scale and visual style, no whole scene or humans.",
         "model": {
           "provider": "codex",
           "id": "codex-image"
         },
         "params": {
           "aspectRatio": "1:1"
-        }
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
       }
     },
     {
@@ -305,14 +329,20 @@
       },
       "description": "PENDING — original generation only, not yet approved.",
       "data": {
-        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSide-scrolling foreground modular art: hanging greenery, balcony posts, market awning, foliage silhouettes and railings. Isolated alpha-ready elements, deliberately dark local palette, independently placed to occlude characters only in correct areas. No background scene.",
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSide-scrolling foreground modular art: hanging greenery, balcony posts, market awning, foliage silhouettes and railings. Isolated alpha-ready elements, deliberately dark local palette, independently placed to occlude characters only in correct areas. No background scene.",
         "model": {
           "provider": "codex",
           "id": "codex-image"
         },
         "params": {
           "aspectRatio": "1:1"
-        }
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
       }
     },
     {
@@ -326,14 +356,20 @@
       },
       "description": "PENDING — original generation only, not yet approved.",
       "data": {
-        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nOne original invented nonhuman shadow spirit, distinctly shaped ink-blue/amber silhouette like drifting paper and wind, no reference-game design, non-graphic and fictional. One side-view approved master sprite centered on magenta. Later animate separate anticipation, action, recoil and dissipate states.",
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nOne original invented nonhuman shadow spirit, distinctly shaped ink-blue/amber silhouette like drifting paper and wind, no reference-game design, non-graphic and fictional. One three-quarter view approved master sprite centered on magenta. Later animate separate anticipation, action, recoil and dissipate states.",
         "model": {
           "provider": "codex",
           "id": "codex-image"
         },
         "params": {
           "aspectRatio": "1:1"
-        }
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
       }
     },
     {
@@ -347,14 +383,20 @@
       },
       "description": "PENDING — original generation only, not yet approved.",
       "data": {
-        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nOne adult fictional neighborhood market worker in historically grounded 1965 clothing, side view, original distinct features and pose. Single full-body master with empty magenta margin; later animate walk and idle. No graphic injury or real person.",
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nOne adult fictional neighborhood market worker in historically grounded 1965 clothing, side view, original distinct features and pose. Single full-body master with empty magenta margin; later animate walk and idle. No graphic injury or real person.",
         "model": {
           "provider": "codex",
           "id": "codex-image"
         },
         "params": {
           "aspectRatio": "1:1"
-        }
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
       }
     },
     {
@@ -368,14 +410,20 @@
       },
       "description": "PENDING — original generation only, not yet approved.",
       "data": {
-        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nDiscrete pixel FX on regular cells, dusty footfalls, amber interaction sparkle, stylized symbolic hit flash, water glints, small soft-light lamp glow as separate sprites, no words, no characters or environment. Hard pixel edges, clean magenta background, generous padding.",
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nDiscrete pixel FX on regular cells, dusty footfalls, amber interaction sparkle, stylized symbolic hit flash, water glints, small soft-light lamp glow as separate sprites, no words, no characters or environment. Hard pixel edges, clean magenta background, generous padding.",
         "model": {
           "provider": "codex",
           "id": "codex-image"
         },
         "params": {
           "aspectRatio": "1:1"
-        }
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/01-city-exploration.jpg"
+          }
+        ]
       }
     },
     {
@@ -559,6 +607,115 @@
       "op": "connect",
       "from": "mission-sea",
       "to": "mission-m11"
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-01-city-exploration",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 01-city-exploration",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/01-city-exploration.jpg",
+      "position": {
+        "x": 0,
+        "y": 3900
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-02-combat",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 02-combat",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/02-combat.jpg",
+      "position": {
+        "x": 650,
+        "y": 3900
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-03-rescue",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 03-rescue",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/03-rescue.jpg",
+      "position": {
+        "x": 1300,
+        "y": 3900
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-10-maritime-rescue",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 10-maritime-rescue",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/10-maritime-rescue.jpg",
+      "position": {
+        "x": 0,
+        "y": 4340
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-11-boss-encounter-1",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 11-boss-encounter-1",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/11-boss-encounter-1.jpg",
+      "position": {
+        "x": 650,
+        "y": 4340
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-11-boss-encounter-2",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 11-boss-encounter-2",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/11-boss-encounter-2.jpg",
+      "position": {
+        "x": 1300,
+        "y": 4340
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-16-chapter-arrival-redesign",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 16-chapter-arrival-redesign",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/16-chapter-arrival-redesign.jpg",
+      "position": {
+        "x": 0,
+        "y": 4780
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-18-wide-world",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 18-wide-world",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/18-wide-world.jpg",
+      "position": {
+        "x": 650,
+        "y": 4780
+      }
+    },
+    {
+      "op": "add",
+      "id": "canonical-visual-loop",
+      "type": "document",
+      "title": "OWNER APPROVED · visual and action roguelite contract",
+      "path": "docs/pixel-action/CANONICAL-VISUAL-AND-LOOP.md",
+      "position": {
+        "x": 2900,
+        "y": 0
+      },
+      "width": 620,
+      "height": 600
     }
   ]
 }

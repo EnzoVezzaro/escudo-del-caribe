@@ -1,7 +1,7 @@
 {
   "schema": "escudo.pixel-action.production.v1",
   "status": "PLANNING_ONLY",
-  "artStyle": "Original cinematic 16-bit side-scrolling pixel art. No screenshots, generic canvas vector art or single static cutouts.",
+  "artStyle": "Owner-approved three-quarter HD-2D action roguelite. Use actual production-reference JPGs as style input only; original modular assets. No lateral-only camera or cutouts.",
   "familyAssets": [
     {
       "id": "tomas",
@@ -1803,5 +1803,6 @@
     }
   ],
   "masterStatus": "NOT_GENERATED; approve master before action jobs",
-  "artBible": "docs/pixel-action/ART-BIBLE.md"
+  "artBible": "docs/pixel-action/ART-BIBLE.md",
+  "canonicalVisualContract": "docs/pixel-action/CANONICAL-VISUAL-AND-LOOP.md"
 }

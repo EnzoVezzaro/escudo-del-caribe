@@ -75,7 +75,7 @@
       "width": 480,
       "height": 250,
       "data": {
-        "text": "One original character master; side-view pixel clusters; no outer halo, no photo cutout. Inspect before animation."
+        "text": "One original character master; three-quarter view pixel clusters; no outer halo, no photo cutout. Inspect before animation."
       }
     },
     {
@@ -272,6 +272,163 @@
       },
       "width": 700,
       "height": 850
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-01-city-exploration",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 01-city-exploration",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/01-city-exploration.jpg",
+      "position": {
+        "x": 0,
+        "y": 2400
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-02-combat",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 02-combat",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/02-combat.jpg",
+      "position": {
+        "x": 650,
+        "y": 2400
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-03-rescue",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 03-rescue",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/03-rescue.jpg",
+      "position": {
+        "x": 1300,
+        "y": 2400
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-04-family-legacy",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 04-family-legacy",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/04-family-legacy.jpg",
+      "position": {
+        "x": 0,
+        "y": 2840
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-10-maritime-rescue",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 10-maritime-rescue",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/10-maritime-rescue.jpg",
+      "position": {
+        "x": 650,
+        "y": 2840
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-11-boss-encounter-1",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 11-boss-encounter-1",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/11-boss-encounter-1.jpg",
+      "position": {
+        "x": 1300,
+        "y": 2840
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-11-boss-encounter-2",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 11-boss-encounter-2",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/11-boss-encounter-2.jpg",
+      "position": {
+        "x": 0,
+        "y": 3280
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-14-hd2d-cover-final",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 14-hd2d-cover-final",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/14-hd2d-cover-final.jpg",
+      "position": {
+        "x": 650,
+        "y": 3280
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-16-chapter-arrival-redesign",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 16-chapter-arrival-redesign",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/16-chapter-arrival-redesign.jpg",
+      "position": {
+        "x": 1300,
+        "y": 3280
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-18-wide-world",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 18-wide-world",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/18-wide-world.jpg",
+      "position": {
+        "x": 0,
+        "y": 3720
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-19-four-families",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 19-four-families",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/19-four-families.jpg",
+      "position": {
+        "x": 650,
+        "y": 3720
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-20-ux-screen-design-sheet",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 20-ux-screen-design-sheet",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/20-ux-screen-design-sheet.jpg",
+      "position": {
+        "x": 1300,
+        "y": 3720
+      }
+    },
+    {
+      "op": "add",
+      "id": "canonical-visual-loop",
+      "type": "document",
+      "title": "OWNER APPROVED · visual and action roguelite contract",
+      "path": "docs/pixel-action/CANONICAL-VISUAL-AND-LOOP.md",
+      "position": {
+        "x": 2900,
+        "y": 0
+      },
+      "width": 620,
+      "height": 600
     }
   ]
 }

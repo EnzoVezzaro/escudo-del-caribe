@@ -142,14 +142,20 @@
       },
       "description": "PENDING — original generation only, not yet approved.",
       "data": {
-        "prompt": "Original cinematic high-end 16-bit side-scrolling PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSeparate isolated icons on magenta: hearts/health, stamina, navigation, five family skill symbols, coins/resources, journal, pause, settings, save, confirmed route and locked route. Crisp 16/24/32 pixel grid. No text, single consistent palette, no screenshot or entire UI baked into image.",
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). Original cinematic high-end 16-bit three-quarter HD-2D PIXEL ART game production, Santo Domingo / Caribbean history. Deliberate hard-edge pixel clusters, crisp readable silhouette, restrained 24–32 color ramps: midnight ink #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, sunset amber #efb866, cool dusk #4b5676. No photograph, vectors, blurry gradients, poster, concept cutout, generic 3D or reference screenshot. Do not imitate a particular existing game character or asset.\nSeparate isolated icons on magenta: hearts/health, stamina, navigation, five family skill symbols, coins/resources, journal, pause, settings, save, confirmed route and locked route. Crisp 16/24/32 pixel grid. No text, single consistent palette, no screenshot or entire UI baked into image.",
         "model": {
           "provider": "codex",
           "id": "codex-image"
         },
         "params": {
           "aspectRatio": "1:1"
-        }
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/20-ux-screen-design-sheet.jpg"
+          }
+        ]
       }
     },
     {
@@ -253,14 +259,20 @@
       },
       "description": "PENDING — source generation only; verify actual pixels; never a playable asset by itself.",
       "data": {
-        "prompt": "ORIGINAL cinematic side-on 16-bit pixel art for Escudo del Caribe. Precise hard-edge pixel clusters and material ramps, period-correct Caribbean. Use original style (no third-party game artwork). Midnight #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, amber #efb866 and dusk #4b5676 with skin-tone/era-specific accents. No photograph, vector avatar, poster, flat photo cutout, 3D billboard, reference screenshots, or fake UI. Generate modular 9-slice frame corners, borders, separators, button backgrounds and focus rings in separate labeled-by-metadata frames; no lettering, no text panels, no screen mockup, no reference copy. Palette matches world, crisp at 1×; separate edge tiles on magenta matte for runtime rendering. Actual labels/controls must be live text and events.",
+        "prompt": "CANONICAL STYLE: match the actual repository reference images (3/4 elevated HD-2D action roguelite; NOT side scrolling; original runtime sprites/tiles only). ORIGINAL cinematic three-quarter 32-bit pixel art for Escudo del Caribe. Precise hard-edge pixel clusters and material ramps, period-correct Caribbean. Use original style (no third-party game artwork). Midnight #182032, terracotta #b45c46, limestone #dbc59d, teal #43847c, amber #efb866 and dusk #4b5676 with skin-tone/era-specific accents. No photograph, vector avatar, poster, flat photo cutout, 3D billboard, reference screenshots, or fake UI. Generate modular 9-slice frame corners, borders, separators, button backgrounds and focus rings in separate labeled-by-metadata frames; no lettering, no text panels, no screen mockup, no reference copy. Palette matches world, crisp at 1×; separate edge tiles on magenta matte for runtime rendering. Actual labels/controls must be live text and events.",
         "model": {
           "provider": "codex",
           "id": "codex-image"
         },
         "params": {
           "aspectRatio": "1:1"
-        }
+        },
+        "images": [
+          {
+            "type": "library",
+            "path": "docs/production-reference/20-ux-screen-design-sheet.jpg"
+          }
+        ]
       }
     },
     {
@@ -431,6 +443,67 @@
       "op": "connect",
       "from": "screen-title",
       "to": "screen-save"
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-04-family-legacy",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 04-family-legacy",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/04-family-legacy.jpg",
+      "position": {
+        "x": 0,
+        "y": 2800
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-14-hd2d-cover-final",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 14-hd2d-cover-final",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/14-hd2d-cover-final.jpg",
+      "position": {
+        "x": 650,
+        "y": 2800
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-19-four-families",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 19-four-families",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/19-four-families.jpg",
+      "position": {
+        "x": 1300,
+        "y": 2800
+      }
+    },
+    {
+      "op": "add",
+      "id": "approved-ref-20-ux-screen-design-sheet",
+      "type": "asset",
+      "title": "REFERENCE ONLY · 20-ux-screen-design-sheet",
+      "description": "Canonical repository art direction, concept/reference only. Never use as runtime sprite/background; make original modular game assets.",
+      "path": "docs/production-reference/20-ux-screen-design-sheet.jpg",
+      "position": {
+        "x": 0,
+        "y": 3240
+      }
+    },
+    {
+      "op": "add",
+      "id": "canonical-visual-loop",
+      "type": "document",
+      "title": "OWNER APPROVED · visual and action roguelite contract",
+      "path": "docs/pixel-action/CANONICAL-VISUAL-AND-LOOP.md",
+      "position": {
+        "x": 2900,
+        "y": 0
+      },
+      "width": 620,
+      "height": 600
     }
   ]
 }

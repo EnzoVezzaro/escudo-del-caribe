@@ -16,7 +16,7 @@ for(const b of ['master','cast','district','ui']){
  const byId=new Map(nodes.map(n=>[n.id,n])); assert.equal(byId.size,nodes.length,`${b}: duplicate nodes`);
  for(const n of nodes){
   if(n.parentId)assert.equal(byId.get(n.parentId)?.type,'group',`${n.id}: missing group`);
-  if(n.path){assert.ok(existsSync(n.path),`${n.id}: missing ${n.path}`);assert.ok(!n.path.includes('production-reference'),`${n.id}: rejected reference used as native asset`);}
+  if(n.path){assert.ok(existsSync(n.path),`${n.id}: missing ${n.path}`);if(n.path.includes('production-reference')){assert.ok(n.id.startsWith('approved-ref-'));assert.equal(n.type,'asset');assert.ok(n.title.startsWith('REFERENCE ONLY'));assert.ok(n.description.includes('Never use as runtime'));}}
   if(n.type==='image'){
    assert.ok(n.data?.prompt?.length>80,`${n.id}: missing prompt`);
    assert.deepEqual(n.data.model,{provider:'codex',id:'codex-image'});
@@ -29,6 +29,7 @@ for(const b of ['master','cast','district','ui']){
  all[b]={byId,edgeSet};total+=nodes.length;edges+=links.length;
  console.log(`${b}: ${nodes.length} nodes, ${links.length} valid links`);
 }
+assert.equal([...all.master.byId.values()].filter(n=>n.id.startsWith('approved-ref-')).length,12);
 for(const id of ids)assert.equal(all.cast.byId.get(`master-${id}`)?.type,'image');
 for(const id of ['tomas','lucia','samuel'])for(const a of packagePlan.m1ActionContract){assert.equal(all.cast.byId.get(`${id}-${a.name}`)?.type,'image');assert.ok(all.cast.edgeSet.has(`master-${id}->${id}-${a.name}`));}
 assert.equal(packagePlan.m1ActionContract.length,12);
