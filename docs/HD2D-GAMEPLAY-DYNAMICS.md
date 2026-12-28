@@ -1,3 +1,5 @@
+> **SUPERSEDED — archived previous HD-2D implementation.** For the new cinematic side-scrolling pixel-art game, use [PIXEL-ACTION-RECONSTRUCTION](PIXEL-ACTION-RECONSTRUCTION.md) and [OhMyGame handoff](pixel-action/OHMYGAME-HANDOFF.md). Old art, 3D renderer plans, asset routes, and screenshots are not approved sources for production. Preserve historical facts only after verification.
+
 # Dinámicas y jefes de Temporada I
 
 Cada nivel comparte el loop de acción y exploración pero cambia ritmo, regiones, objetivos y minijuegos. La historia pública y las instituciones se representan según fuentes. Los antagonistas de acción son personajes humanos ficticios plausibles y, sólo en encuentros excepcionales, figuras simbólicas de fantasía contenida. Nunca se reconstruyen ataques reales ni se atribuyen hechos inventados a personas reales. No cambiar hechos públicos. Todos los contratos de sistemas están definidos en src/hd2d/campaign.js, con pruebas deterministas. La integración al runtime debe verificarse; un contrato no prueba jugabilidad.

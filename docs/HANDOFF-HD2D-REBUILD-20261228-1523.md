@@ -1,3 +1,5 @@
+> **SUPERSEDED — archived previous HD-2D implementation.** For the new cinematic side-scrolling pixel-art game, use [PIXEL-ACTION-RECONSTRUCTION](PIXEL-ACTION-RECONSTRUCTION.md) and [OhMyGame handoff](pixel-action/OHMYGAME-HANDOFF.md). Old art, 3D renderer plans, asset routes, and screenshots are not approved sources for production. Preserve historical facts only after verification.
+
 # Handoff · reconstrucción visual pantalla por pantalla · 15:23 ET
 
 **Orden de Enzo:** detener Astra al 3% restante. No reactivarlo; continuar en OhMyGame con Opus 5.6 si hay cuota, agentes gratuitos o Dot, sin gastos. No utilizar ninguna imagen de referencia como fondo, portada jugable, plano 3D ni textura: es una guía de composición y calidad, no un asset del juego.

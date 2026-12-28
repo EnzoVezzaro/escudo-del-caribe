@@ -1,3 +1,5 @@
+> **SUPERSEDED — archived previous HD-2D implementation.** For the new cinematic side-scrolling pixel-art game, use [PIXEL-ACTION-RECONSTRUCTION](PIXEL-ACTION-RECONSTRUCTION.md) and [OhMyGame handoff](pixel-action/OHMYGAME-HANDOFF.md). Old art, 3D renderer plans, asset routes, and screenshots are not approved sources for production. Preserve historical facts only after verification.
+
 # Escudo del Caribe · asset provenance
 - docs/production-reference/ contains the twelve user-approved visual targets. They are NOT runtime art and must not be included in dist.
 - public/assets/architecture-1965/ contains original 2D material textures generated in Google Flow from an explicit new-asset prompt, with reference only for style. Original 1024px source in project media; manifest.json records SHA256, source rectangles, dimensions, and provenance. No reference pixels cropped. Commercial output terms review pending before publication.

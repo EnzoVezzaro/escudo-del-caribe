@@ -1,3 +1,5 @@
+> **SUPERSEDED — archived previous HD-2D implementation.** For the new cinematic side-scrolling pixel-art game, use [PIXEL-ACTION-RECONSTRUCTION](PIXEL-ACTION-RECONSTRUCTION.md) and [OhMyGame handoff](pixel-action/OHMYGAME-HANDOFF.md). Old art, 3D renderer plans, asset routes, and screenshots are not approved sources for production. Preserve historical facts only after verification.
+
 # Registro de arte HD-2D · producción vigente
 
 Estado: candidatos visuales, no certificación de runtime. 15:04 ET: los doce personajes iniciales tienen 19 fotogramas y siete clips en una dirección (228 fotogramas, 84 clips). Otras direcciones, generaciones y QA en contexto pendientes. Los PNG se normalizan a 160×160, pivote (80,150), atlas 656×1148. No se reutilizan sprites antiguos.

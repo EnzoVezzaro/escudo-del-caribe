@@ -1,3 +1,5 @@
+> **SUPERSEDED — archived previous HD-2D implementation.** For the new cinematic side-scrolling pixel-art game, use [PIXEL-ACTION-RECONSTRUCTION](PIXEL-ACTION-RECONSTRUCTION.md) and [OhMyGame handoff](pixel-action/OHMYGAME-HANDOFF.md). Old art, 3D renderer plans, asset routes, and screenshots are not approved sources for production. Preserve historical facts only after verification.
+
 # Escudo del Caribe — producción HD-2D · Temporada I
 
 **Documento principal vigente.** Sustituye el diseño táctico anterior. El objetivo es una aventura de acción roguelite original, con esplendor HD-2D, mapas tridimensionales semiabiertos, control directo y ritmo rápido; no tablero, cuestionario, menú web ni fondo estático. Referencias visuales seleccionadas en el Canvas, no material jugable. Toda imagen de referencia debe convertirse en un asset real de la escena o la interfaz; ningún sprite procedural rechazado se conserva como arte final.

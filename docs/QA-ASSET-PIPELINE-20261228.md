@@ -1,3 +1,5 @@
+> **SUPERSEDED — archived previous HD-2D implementation.** For the new cinematic side-scrolling pixel-art game, use [PIXEL-ACTION-RECONSTRUCTION](PIXEL-ACTION-RECONSTRUCTION.md) and [OhMyGame handoff](pixel-action/OHMYGAME-HANDOFF.md). Old art, 3D renderer plans, asset routes, and screenshots are not approved sources for production. Preserve historical facts only after verification.
+
 # Pipeline de assets actualizado · HD-2D
 El Canvas lleva referencias, producción, contratos y QA. El diseño principal es ESCUDO-HD2D-PRODUCTION.md. No reutilizar archivos visuales anteriores.
 1. Crear un master original por personaje con estilo de 01-city-exploration, vestuario histórico correcto y rostro/cuerpo coherente. Generar poses vinculadas desde ese master. Aislar alfa real, recortar componentes, normalizar fotograma y pivote de pie.

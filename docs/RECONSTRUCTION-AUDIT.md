@@ -1,3 +1,5 @@
+> **SUPERSEDED — archived previous HD-2D implementation.** For the new cinematic side-scrolling pixel-art game, use [PIXEL-ACTION-RECONSTRUCTION](PIXEL-ACTION-RECONSTRUCTION.md) and [OhMyGame handoff](pixel-action/OHMYGAME-HANDOFF.md). Old art, 3D renderer plans, asset routes, and screenshots are not approved sources for production. Preserve historical facts only after verification.
+
 # Reconstrucción directa · 28 dic 2026
 ## Auditoría de producción
 - Local main is based on tactical baseline e4268ae; the working tree already replaces its public tactical entry and deleted old public/game-data.js, game-core.js, content/ and obsolete design docs. The current root index is canonical; public/index.html does not exist. hd2d-pilot.html is only a redirect. src/main.js and legacy render/ui modules remain unreachable from the canonical entry; they are migration candidates, not an alternative shipped entry.

@@ -1,3 +1,5 @@
+> **SUPERSEDED — archived previous HD-2D implementation.** For the new cinematic side-scrolling pixel-art game, use [PIXEL-ACTION-RECONSTRUCTION](PIXEL-ACTION-RECONSTRUCTION.md) and [OhMyGame handoff](pixel-action/OHMYGAME-HANDOFF.md). Old art, 3D renderer plans, asset routes, and screenshots are not approved sources for production. Preserve historical facts only after verification.
+
 # Visual regression · 14:43 ET — rejected preview
 
 **Status: rejected, not release-ready.** User observed an unacceptable result. The actual OhMyGame title screenshot shows a nearly empty navy field, detached 160×160 sprites magnified to poster height, a floating logo and generic button. It is visibly not the approved cover or the selected HD-2D reference. The agent reported 76/76 Node checks; they cover rules and reachability, not visual quality, frame pacing, or a browser journey.

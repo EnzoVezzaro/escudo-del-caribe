@@ -1,3 +1,5 @@
+> **CURRENT GDD:** [Pixel-action reconstruction](PIXEL-ACTION-RECONSTRUCTION.md). The older design below is retained as a historical record, not implementation direction. Family and historical data may be reused after checking canonical sources; old style and mechanics rendered as text are superseded.
+
 # GDD — Escudo del Caribe · Temporada I
 
 ## Concepto

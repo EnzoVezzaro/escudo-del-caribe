@@ -1,3 +1,5 @@
+> **SUPERSEDED — archived previous HD-2D implementation.** For the new cinematic side-scrolling pixel-art game, use [PIXEL-ACTION-RECONSTRUCTION](PIXEL-ACTION-RECONSTRUCTION.md) and [OhMyGame handoff](pixel-action/OHMYGAME-HANDOFF.md). Old art, 3D renderer plans, asset routes, and screenshots are not approved sources for production. Preserve historical facts only after verification.
+
 # Screen direction and acceptance — Escudo del Caribe
 **Single visual contract, 15:05 ET.** A game, not a website. The approved screenshots are design targets, not screen backgrounds for gameplay. Use the new real asset atlas, geometry, typed UI and original visual assets. No claim of visual approval until runtime capture is reviewed against reference.
 

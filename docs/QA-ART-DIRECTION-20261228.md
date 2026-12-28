@@ -1,3 +1,5 @@
+> **SUPERSEDED — archived previous HD-2D implementation.** For the new cinematic side-scrolling pixel-art game, use [PIXEL-ACTION-RECONSTRUCTION](PIXEL-ACTION-RECONSTRUCTION.md) and [OhMyGame handoff](pixel-action/OHMYGAME-HANDOFF.md). Old art, 3D renderer plans, asset routes, and screenshots are not approved sources for production. Preserve historical facts only after verification.
+
 # Dirección artística vigente · HD-2D
 Ver diseño principal ESCUDO-HD2D-PRODUCTION.md y Canvas Producción HD-2D · Temporada I. Este documento es una lista breve de aceptación, no otro diseño.
 

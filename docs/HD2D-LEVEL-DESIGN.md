@@ -1,3 +1,5 @@
+> **SUPERSEDED — archived previous HD-2D implementation.** For the new cinematic side-scrolling pixel-art game, use [PIXEL-ACTION-RECONSTRUCTION](PIXEL-ACTION-RECONSTRUCTION.md) and [OhMyGame handoff](pixel-action/OHMYGAME-HANDOFF.md). Old art, 3D renderer plans, asset routes, and screenshots are not approved sources for production. Preserve historical facts only after verification.
+
 # Season I — playable campaign specification
 **Canon and gameplay contract.** The same public epochs are experienced by all four fictional lineages; resources, unlocked routes, dialogue and family circumstances differ. History uses the verified archive in HD2D-HISTORICAL-SOURCES.md. Dramatic events and interactions in the game are explicitly fiction. Real antagonistic public figures and institutions may be represented in documented narrative; action antagonists are believable composites or restrained symbolic figures, not playable simulations of actual attacks or undocumented allegations. Fictional boss names/patterns are optional representations of pressure, not monsters everywhere.
 
