@@ -1,5 +1,7 @@
 # Escudo del Caribe — pixel-action reconstruction (design and implementation brief)
 
+**FINAL OWNER RULE (2026-12-28): ALL canvas images, including recovered character masters, motion/contact sheets, portraits, boss, environment, UI and FX imagery, are REFERENCES ONLY. Generate/reconstruct every final original runtime asset as a new game-ready component, with explicit identity, alpha, pivot, directional motion, tile geometry, collision, lighting and provenance. Never use or crop a canvas/reference image directly as a runtime asset, and do not merely rename/copy legacy pixels. Use reference input to guide recreation; verify actual authored components and playable rendering.**
+
 **MANDATORY OWNER CORRECTION (2026-12-28):** Read [canonical visual and core loop](CANONICAL-VISUAL-AND-LOOP.md) first (or `docs/pixel-action/CANONICAL-VISUAL-AND-LOOP.md` from repo root). Existing repository production-reference images are canonical. Use elevated three-quarter action roguelite camera, 8-direction movement and combat, not a side-scroller. The Flow images are rejected; never use them or reference screenshots as runtime assets. Any contrary earlier instructions are superseded.
 
 

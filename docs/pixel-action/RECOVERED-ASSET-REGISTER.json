@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "sourceBoard": "5a272947-4024-49b7-a6d7-b8ab36d86a95",
-  "canonicalRule": "Reference screenshots are not runtime assets. Recovered actual modular art and sprite candidates may be reused after QA; no blanket rejection or approval.",
+  "canonicalRule": "ALL recovered images are reference inputs only. Create original new game-ready assets, never directly use or crop legacy/canvas images. No blanket runtime approval.",
   "charactersWithMaster": [
     "tomas",
     "lucia",
@@ -49,7 +49,7 @@
       "board": "cast",
       "id": "recovered-master-tomas",
       "path": "public/assets/season1-candidates-28/cast/tomas.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -57,7 +57,7 @@
       "board": "cast",
       "id": "recovered-motion-tomas",
       "path": "public/assets/season1-candidates-28/motion/tomas.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -65,7 +65,7 @@
       "board": "cast",
       "id": "recovered-motion-data-tomas",
       "path": "public/assets/season1-candidates-28/motion/tomas.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -73,7 +73,7 @@
       "board": "cast",
       "id": "recovered-portrait-tomas",
       "path": "public/assets/season1-candidates-28/portraits/tomas.webp",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -81,7 +81,7 @@
       "board": "cast",
       "id": "recovered-master-lucia",
       "path": "public/assets/season1-candidates-28/cast/lucia.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -89,7 +89,7 @@
       "board": "cast",
       "id": "recovered-motion-lucia",
       "path": "public/assets/season1-candidates-28/motion/lucia.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -97,7 +97,7 @@
       "board": "cast",
       "id": "recovered-motion-data-lucia",
       "path": "public/assets/season1-candidates-28/motion/lucia.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -105,7 +105,7 @@
       "board": "cast",
       "id": "recovered-portrait-lucia",
       "path": "public/assets/season1-candidates-28/portraits/lucia.webp",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -113,7 +113,7 @@
       "board": "cast",
       "id": "recovered-master-samuel",
       "path": "public/assets/season1-candidates-28/cast/samuel.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -121,7 +121,7 @@
       "board": "cast",
       "id": "recovered-motion-samuel",
       "path": "public/assets/season1-candidates-28/motion/samuel.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -129,7 +129,7 @@
       "board": "cast",
       "id": "recovered-motion-data-samuel",
       "path": "public/assets/season1-candidates-28/motion/samuel.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -137,7 +137,7 @@
       "board": "cast",
       "id": "recovered-portrait-samuel",
       "path": "public/assets/season1-candidates-28/portraits/samuel.webp",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -145,7 +145,7 @@
       "board": "cast",
       "id": "recovered-master-efrain",
       "path": "public/assets/season1-candidates-28/cast/efrain.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -153,7 +153,7 @@
       "board": "cast",
       "id": "recovered-motion-efrain",
       "path": "public/assets/season1-candidates-28/motion/efrain.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -161,7 +161,7 @@
       "board": "cast",
       "id": "recovered-motion-data-efrain",
       "path": "public/assets/season1-candidates-28/motion/efrain.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -169,7 +169,7 @@
       "board": "cast",
       "id": "recovered-portrait-efrain",
       "path": "public/assets/season1-candidates-28/portraits/efrain.webp",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -177,7 +177,7 @@
       "board": "cast",
       "id": "recovered-master-valentina",
       "path": "public/assets/season1-candidates-28/cast/valentina.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -185,7 +185,7 @@
       "board": "cast",
       "id": "recovered-motion-valentina",
       "path": "public/assets/season1-candidates-28/motion/valentina.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -193,7 +193,7 @@
       "board": "cast",
       "id": "recovered-motion-data-valentina",
       "path": "public/assets/season1-candidates-28/motion/valentina.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -201,7 +201,7 @@
       "board": "cast",
       "id": "recovered-portrait-valentina",
       "path": "public/assets/season1-candidates-28/portraits/valentina.webp",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -209,7 +209,7 @@
       "board": "cast",
       "id": "recovered-master-camila",
       "path": "public/assets/season1-candidates-28/cast/camila.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -217,7 +217,7 @@
       "board": "cast",
       "id": "recovered-motion-camila",
       "path": "public/assets/season1-candidates-28/motion/camila.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -225,7 +225,7 @@
       "board": "cast",
       "id": "recovered-motion-data-camila",
       "path": "public/assets/season1-candidates-28/motion/camila.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -233,7 +233,7 @@
       "board": "cast",
       "id": "recovered-portrait-camila",
       "path": "public/assets/season1-candidates-28/portraits/camila.webp",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -241,7 +241,7 @@
       "board": "cast",
       "id": "recovered-master-aurora",
       "path": "public/assets/season1-candidates-28/cast/aurora.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -249,7 +249,7 @@
       "board": "cast",
       "id": "recovered-motion-aurora",
       "path": "public/assets/season1-candidates-28/motion/aurora.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -257,7 +257,7 @@
       "board": "cast",
       "id": "recovered-motion-data-aurora",
       "path": "public/assets/season1-candidates-28/motion/aurora.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -265,7 +265,7 @@
       "board": "cast",
       "id": "recovered-portrait-aurora",
       "path": "public/assets/season1-candidates-28/portraits/aurora.webp",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -273,7 +273,7 @@
       "board": "cast",
       "id": "recovered-master-anibal",
       "path": "public/assets/season1-candidates-28/cast/anibal.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -281,7 +281,7 @@
       "board": "cast",
       "id": "recovered-motion-anibal",
       "path": "public/assets/season1-candidates-28/motion/anibal.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -289,7 +289,7 @@
       "board": "cast",
       "id": "recovered-motion-data-anibal",
       "path": "public/assets/season1-candidates-28/motion/anibal.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -297,7 +297,7 @@
       "board": "cast",
       "id": "recovered-portrait-anibal",
       "path": "public/assets/season1-candidates-28/portraits/anibal.webp",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -305,7 +305,7 @@
       "board": "cast",
       "id": "recovered-master-beatriz",
       "path": "public/assets/season1-candidates-28/cast/beatriz.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -313,7 +313,7 @@
       "board": "cast",
       "id": "recovered-motion-beatriz",
       "path": "public/assets/season1-candidates-28/motion/beatriz.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -321,7 +321,7 @@
       "board": "cast",
       "id": "recovered-motion-data-beatriz",
       "path": "public/assets/season1-candidates-28/motion/beatriz.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -329,7 +329,7 @@
       "board": "cast",
       "id": "recovered-portrait-beatriz",
       "path": "public/assets/season1-candidates-28/portraits/beatriz.webp",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -337,7 +337,7 @@
       "board": "cast",
       "id": "recovered-master-lora1934",
       "path": "public/assets/season1-candidates-28/cast/lora1934.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -345,7 +345,7 @@
       "board": "cast",
       "id": "recovered-motion-lora1934",
       "path": "public/assets/season1-candidates-28/motion/lora1934.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -353,7 +353,7 @@
       "board": "cast",
       "id": "recovered-motion-data-lora1934",
       "path": "public/assets/season1-candidates-28/motion/lora1934.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -361,7 +361,7 @@
       "board": "cast",
       "id": "recovered-portrait-lora1934",
       "path": "public/assets/season1-candidates-28/portraits/lora1934.webp",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -369,7 +369,7 @@
       "board": "cast",
       "id": "recovered-master-lora1938",
       "path": "public/assets/season1-candidates-28/cast/lora1938.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -377,7 +377,7 @@
       "board": "cast",
       "id": "recovered-motion-lora1938",
       "path": "public/assets/season1-candidates-28/motion/lora1938.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -385,7 +385,7 @@
       "board": "cast",
       "id": "recovered-motion-data-lora1938",
       "path": "public/assets/season1-candidates-28/motion/lora1938.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -393,7 +393,7 @@
       "board": "cast",
       "id": "recovered-portrait-lora1938",
       "path": "public/assets/season1-candidates-28/portraits/lora1938.webp",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -401,7 +401,7 @@
       "board": "cast",
       "id": "recovered-master-lora1943",
       "path": "public/assets/season1-candidates-28/cast/lora1943.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -409,7 +409,7 @@
       "board": "cast",
       "id": "recovered-motion-lora1943",
       "path": "public/assets/season1-candidates-28/motion/lora1943.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -417,7 +417,7 @@
       "board": "cast",
       "id": "recovered-motion-data-lora1943",
       "path": "public/assets/season1-candidates-28/motion/lora1943.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -425,7 +425,7 @@
       "board": "cast",
       "id": "recovered-portrait-lora1943",
       "path": "public/assets/season1-candidates-28/portraits/lora1943.webp",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -433,7 +433,7 @@
       "board": "cast",
       "id": "recovered-cast-manifest-json",
       "path": "public/assets/season1-candidates-28/cast/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -441,7 +441,7 @@
       "board": "cast",
       "id": "recovered-portraits-manifest-json",
       "path": "public/assets/season1-candidates-28/portraits/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -449,7 +449,7 @@
       "board": "cast",
       "id": "recovered-index-json",
       "path": "public/assets/season1-candidates-28/index.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -457,7 +457,7 @@
       "board": "cast",
       "id": "recovered-npc-manifest-json",
       "path": "public/assets/season1-candidates-28/npc/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -465,7 +465,7 @@
       "board": "cast",
       "id": "recovered-grounded-antagonists-manifest-json",
       "path": "public/assets/season1-candidates-28/grounded-antagonists/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -473,7 +473,7 @@
       "board": "cast",
       "id": "recovered-enemy-manifest-json",
       "path": "public/assets/season1-candidates-28/enemy/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -481,7 +481,7 @@
       "board": "district",
       "id": "recovered-boss-censor-0",
       "path": "public/assets/season1-candidates-28/boss/boss-censor-0.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -489,7 +489,7 @@
       "board": "district",
       "id": "recovered-boss-debt-0",
       "path": "public/assets/season1-candidates-28/boss/boss-debt-0.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -497,7 +497,7 @@
       "board": "district",
       "id": "recovered-boss-echo-0",
       "path": "public/assets/season1-candidates-28/boss/boss-echo-0.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -505,7 +505,7 @@
       "board": "district",
       "id": "recovered-boss-fracture-0",
       "path": "public/assets/season1-candidates-28/boss/boss-fracture-0.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -513,7 +513,7 @@
       "board": "district",
       "id": "recovered-boss-isolation-0",
       "path": "public/assets/season1-candidates-28/boss/boss-isolation-0.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -521,7 +521,7 @@
       "board": "district",
       "id": "recovered-boss-labyrinth-0",
       "path": "public/assets/season1-candidates-28/boss/boss-labyrinth-0.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -529,7 +529,7 @@
       "board": "district",
       "id": "recovered-boss-memory-0",
       "path": "public/assets/season1-candidates-28/boss/boss-memory-0.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -537,7 +537,7 @@
       "board": "district",
       "id": "recovered-boss-river-0",
       "path": "public/assets/season1-candidates-28/boss/boss-river-0.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -545,7 +545,7 @@
       "board": "district",
       "id": "recovered-boss-scarcity-0",
       "path": "public/assets/season1-candidates-28/boss/boss-scarcity-0.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -553,7 +553,7 @@
       "board": "district",
       "id": "recovered-boss-sentinel-0",
       "path": "public/assets/season1-candidates-28/boss/boss-sentinel-0.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -561,7 +561,7 @@
       "board": "district",
       "id": "recovered-boss-storm-0",
       "path": "public/assets/season1-candidates-28/boss/boss-storm-0.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -569,7 +569,7 @@
       "board": "cast",
       "id": "recovered-npc-masters",
       "path": "public/assets/season1-candidates-28/npc/masters.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -577,7 +577,7 @@
       "board": "cast",
       "id": "recovered-npc-npcs-1",
       "path": "public/assets/season1-candidates-28/npc/npcs-1.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -585,7 +585,7 @@
       "board": "cast",
       "id": "recovered-npc-npcs-2",
       "path": "public/assets/season1-candidates-28/npc/npcs-2.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -593,7 +593,7 @@
       "board": "cast",
       "id": "recovered-npc-npcs-3",
       "path": "public/assets/season1-candidates-28/npc/npcs-3.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -601,7 +601,7 @@
       "board": "cast",
       "id": "recovered-npc-npcs-4",
       "path": "public/assets/season1-candidates-28/npc/npcs-4.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -609,7 +609,7 @@
       "board": "cast",
       "id": "recovered-npc-npcs-5",
       "path": "public/assets/season1-candidates-28/npc/npcs-5.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -617,7 +617,7 @@
       "board": "cast",
       "id": "recovered-npc-npcs-6",
       "path": "public/assets/season1-candidates-28/npc/npcs-6.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -625,7 +625,7 @@
       "board": "cast",
       "id": "recovered-enemy-enemy-1",
       "path": "public/assets/season1-candidates-28/enemy/enemy-1.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -633,7 +633,7 @@
       "board": "cast",
       "id": "recovered-enemy-enemy-2",
       "path": "public/assets/season1-candidates-28/enemy/enemy-2.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -641,7 +641,7 @@
       "board": "cast",
       "id": "recovered-enemy-enemy-3",
       "path": "public/assets/season1-candidates-28/enemy/enemy-3.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -649,7 +649,7 @@
       "board": "cast",
       "id": "recovered-enemy-masters",
       "path": "public/assets/season1-candidates-28/enemy/masters.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -657,7 +657,7 @@
       "board": "district",
       "id": "recovered-boss-manifest",
       "path": "public/assets/season1-candidates-28/boss/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -665,7 +665,7 @@
       "board": "district",
       "id": "recovered-level-manifest-i1996",
       "path": "public/assets/season1-candidates-28/levels/i1996/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -673,7 +673,7 @@
       "board": "district",
       "id": "recovered-level-manifest-i1998",
       "path": "public/assets/season1-candidates-28/levels/i1998/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -681,7 +681,7 @@
       "board": "district",
       "id": "recovered-level-manifest-m1",
       "path": "public/assets/season1-candidates-28/levels/m1/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -689,7 +689,7 @@
       "board": "district",
       "id": "recovered-level-manifest-m10",
       "path": "public/assets/season1-candidates-28/levels/m10/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -697,7 +697,7 @@
       "board": "district",
       "id": "recovered-level-manifest-m11",
       "path": "public/assets/season1-candidates-28/levels/m11/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -705,7 +705,7 @@
       "board": "district",
       "id": "recovered-level-manifest-m2",
       "path": "public/assets/season1-candidates-28/levels/m2/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -713,7 +713,7 @@
       "board": "district",
       "id": "recovered-level-manifest-m3",
       "path": "public/assets/season1-candidates-28/levels/m3/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -721,7 +721,7 @@
       "board": "district",
       "id": "recovered-level-manifest-m4",
       "path": "public/assets/season1-candidates-28/levels/m4/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -729,7 +729,7 @@
       "board": "district",
       "id": "recovered-level-manifest-m5",
       "path": "public/assets/season1-candidates-28/levels/m5/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -737,7 +737,7 @@
       "board": "district",
       "id": "recovered-level-manifest-m6",
       "path": "public/assets/season1-candidates-28/levels/m6/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -745,7 +745,7 @@
       "board": "district",
       "id": "recovered-level-manifest-m7",
       "path": "public/assets/season1-candidates-28/levels/m7/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -753,7 +753,7 @@
       "board": "district",
       "id": "recovered-level-manifest-m8",
       "path": "public/assets/season1-candidates-28/levels/m8/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -761,7 +761,7 @@
       "board": "district",
       "id": "recovered-level-manifest-m9",
       "path": "public/assets/season1-candidates-28/levels/m9/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -769,7 +769,7 @@
       "board": "district",
       "id": "recovered-level-manifest-sea",
       "path": "public/assets/season1-candidates-28/levels/sea/manifest.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -777,7 +777,7 @@
       "board": "district",
       "id": "recovered-semantic-m1",
       "path": "public/assets/season1-candidates-28/semantic/m1.json",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -785,7 +785,7 @@
       "board": "ui",
       "id": "recovered-pixy-atlas",
       "path": "public/assets/pixy-icons/escudo-pixy-atlas.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -793,7 +793,7 @@
       "board": "district",
       "id": "recovered-archive-7189cc64-222",
       "path": "public/assets/hd2d-art-pilot/bougainvillea-planter.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -801,7 +801,7 @@
       "board": "district",
       "id": "recovered-archive-f2d9016f-365",
       "path": "public/assets/hd2d-art-pilot/caribbean-palm.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -809,7 +809,7 @@
       "board": "district",
       "id": "recovered-archive-46ec5c75-865",
       "path": "public/assets/hd2d-art-pilot/colonial-facade.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -817,7 +817,7 @@
       "board": "district",
       "id": "recovered-archive-ea13831d-8d7",
       "path": "public/assets/hd2d-art-pilot/market-stall.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -825,7 +825,7 @@
       "board": "district",
       "id": "recovered-archive-0f75b4f2-4aa",
       "path": "public/assets/hd2d-art-pilot/stone-fountain.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -833,7 +833,7 @@
       "board": "district",
       "id": "recovered-archive-39cdf7e1-e11",
       "path": "public/assets/hd2d-art-pilot/terracotta-roof.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -841,7 +841,7 @@
       "board": "cast",
       "id": "recovered-archive-8ce7630a-a7d",
       "path": "public/assets/hd2d-art-pilot/protagonist-pilot.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -849,7 +849,7 @@
       "board": "cast",
       "id": "recovered-archive-744c2308-16c",
       "path": ".ohmygame/media/codex/codex-2026-12-28-182e3bb58f.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -857,7 +857,7 @@
       "board": "cast",
       "id": "recovered-archive-beae0e26-2de",
       "path": ".ohmygame/media/codex/codex-2026-12-28-df900f98a6.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -865,7 +865,7 @@
       "board": "cast",
       "id": "recovered-archive-a2663fe4-e98",
       "path": ".ohmygame/media/codex/codex-2026-12-28-9587a5bfc5.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -873,7 +873,7 @@
       "board": "cast",
       "id": "recovered-archive-33ec48f3-a0f",
       "path": ".ohmygame/media/codex/codex-2026-12-28-a20e7cede1.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -881,7 +881,7 @@
       "board": "cast",
       "id": "recovered-archive-40245e91-dbf",
       "path": ".ohmygame/media/codex/codex-2026-12-28-b2fa0fd258.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -889,7 +889,7 @@
       "board": "cast",
       "id": "recovered-archive-ce02f9cc-a7a",
       "path": ".ohmygame/media/codex/codex-2026-12-28-63d2a3ad63.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -897,7 +897,7 @@
       "board": "ui",
       "id": "recovered-archive-212ed3d6-aea",
       "path": ".ohmygame/media/codex/codex-2026-12-28-403aa91e30.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -905,7 +905,7 @@
       "board": "ui",
       "id": "recovered-archive-617e648e-a2c",
       "path": ".ohmygame/media/codex/codex-2026-12-28-584b838d61.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -913,7 +913,7 @@
       "board": "district",
       "id": "recovered-archive-d2ad6a0d-f64",
       "path": ".ohmygame/media/codex/codex-2026-12-28-10f882254a.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -921,7 +921,7 @@
       "board": "district",
       "id": "recovered-archive-e072b6e7-030",
       "path": ".ohmygame/media/codex/codex-2026-12-28-51f16c6b17.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -929,7 +929,7 @@
       "board": "district",
       "id": "recovered-archive-deb3d8be-c7a",
       "path": ".ohmygame/media/codex/codex-2026-12-28-228027dd12.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -937,7 +937,7 @@
       "board": "district",
       "id": "recovered-archive-2725ace8-cc6",
       "path": ".ohmygame/media/codex/codex-2026-12-28-d1b8bca769.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -945,7 +945,7 @@
       "board": "district",
       "id": "recovered-archive-2f72f82d-316",
       "path": ".ohmygame/media/codex/codex-2026-12-28-ff9d065281.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -953,7 +953,7 @@
       "board": "district",
       "id": "recovered-archive-06ebd89c-f82",
       "path": ".ohmygame/media/codex/codex-2026-12-28-3bfa9582ea.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -961,7 +961,7 @@
       "board": "district",
       "id": "recovered-archive-d01ecff0-a89",
       "path": ".ohmygame/media/codex/codex-2026-12-28-cec3b97f9b.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -969,7 +969,7 @@
       "board": "district",
       "id": "recovered-archive-3e1a0111-6fe",
       "path": ".ohmygame/media/codex/codex-2026-12-28-c9c71f55c8.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -977,7 +977,7 @@
       "board": "district",
       "id": "recovered-archive-3e9aada2-197",
       "path": ".ohmygame/media/codex/codex-2026-12-28-c0151197b0.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -985,7 +985,7 @@
       "board": "district",
       "id": "recovered-archive-05e08e46-3df",
       "path": ".ohmygame/media/codex/codex-2026-12-28-085b053977.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -993,7 +993,7 @@
       "board": "district",
       "id": "recovered-archive-efdb39c2-986",
       "path": ".ohmygame/media/codex/codex-2026-12-28-77dcb02d72.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1001,7 +1001,7 @@
       "board": "district",
       "id": "recovered-archive-0ce5c4e9-f66",
       "path": ".ohmygame/media/codex/codex-2026-12-28-a58e1d461e.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1009,7 +1009,7 @@
       "board": "district",
       "id": "recovered-archive-fd8f9c77-e04",
       "path": ".ohmygame/media/codex/codex-2026-12-28-be2245dfd2.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1017,7 +1017,7 @@
       "board": "district",
       "id": "recovered-archive-4dc7bf82-f9d",
       "path": ".ohmygame/media/codex/codex-2026-12-28-1092ed49e4.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1025,7 +1025,7 @@
       "board": "district",
       "id": "recovered-archive-e615adf8-403",
       "path": ".ohmygame/media/codex/codex-2026-12-28-58bd4f3bc9.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1033,7 +1033,7 @@
       "board": "district",
       "id": "recovered-archive-0f5a3b2c-23e",
       "path": ".ohmygame/media/codex/codex-2026-12-28-502d369a1a.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1041,7 +1041,7 @@
       "board": "district",
       "id": "recovered-archive-bec2d913-f77",
       "path": ".ohmygame/media/codex/codex-2026-12-28-b4e44f2fcd.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1049,7 +1049,7 @@
       "board": "district",
       "id": "recovered-archive-ac1cffea-295",
       "path": ".ohmygame/media/codex/codex-2026-12-28-4918077b30.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1057,7 +1057,7 @@
       "board": "district",
       "id": "recovered-archive-d14ea359-cd5",
       "path": ".ohmygame/media/codex/codex-2026-12-28-0f2613bef4.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1065,7 +1065,7 @@
       "board": "district",
       "id": "recovered-archive-da49cf69-973",
       "path": ".ohmygame/media/codex/codex-2026-12-28-34cb9b9b87.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1073,7 +1073,7 @@
       "board": "district",
       "id": "recovered-archive-4be0afcd-9e9",
       "path": ".ohmygame/media/codex/codex-2026-12-28-4d3459a39b.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1081,7 +1081,7 @@
       "board": "district",
       "id": "recovered-archive-5c097046-548",
       "path": ".ohmygame/media/codex/codex-2026-12-28-c612114835.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1089,7 +1089,7 @@
       "board": "district",
       "id": "recovered-archive-37d84bd7-0c5",
       "path": ".ohmygame/media/codex/codex-2026-12-28-7647d4b279.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1097,7 +1097,7 @@
       "board": "district",
       "id": "recovered-archive-f1f85e18-18e",
       "path": ".ohmygame/media/codex/codex-2026-12-28-94f22e95c0.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1105,7 +1105,7 @@
       "board": "district",
       "id": "recovered-archive-9dcc0367-381",
       "path": ".ohmygame/media/codex/codex-2026-12-28-25d1dcadd4.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1113,7 +1113,7 @@
       "board": "cast",
       "id": "recovered-archive-5a16414f-41d",
       "path": ".ohmygame/media/codex/codex-2026-12-28-1a622e7415.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1121,7 +1121,7 @@
       "board": "cast",
       "id": "recovered-archive-ad03ad88-1da",
       "path": ".ohmygame/media/codex/codex-2026-12-28-edc2507569.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1129,7 +1129,7 @@
       "board": "cast",
       "id": "recovered-archive-84d44fb0-df2",
       "path": ".ohmygame/media/codex/codex-2026-12-28-dd0f766d36.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": true
     },
@@ -1137,7 +1137,7 @@
       "board": "cast",
       "id": "recovered-archive-fcd04eec-947",
       "path": "public/assets/season1-candidates-28/dot-review/grounded-antagonists.jpg",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -1145,7 +1145,7 @@
       "board": "cast",
       "id": "recovered-archive-1231ed4d-aad",
       "path": "public/assets/season1-candidates-28/grounded-antagonists/bureaucrat.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -1153,7 +1153,7 @@
       "board": "cast",
       "id": "recovered-archive-7ac58b43-528",
       "path": "public/assets/season1-candidates-28/grounded-antagonists/checkpoint-official.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -1161,7 +1161,7 @@
       "board": "cast",
       "id": "recovered-archive-3322023f-45f",
       "path": "public/assets/season1-candidates-28/grounded-antagonists/merchant.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -1169,7 +1169,7 @@
       "board": "cast",
       "id": "recovered-archive-aeccec5d-cdd",
       "path": "public/assets/season1-candidates-28/grounded-antagonists/collector.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -1177,7 +1177,7 @@
       "board": "cast",
       "id": "recovered-archive-38e96669-7e1",
       "path": "public/assets/season1-candidates-28/grounded-antagonists/censor.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -1185,7 +1185,7 @@
       "board": "cast",
       "id": "recovered-archive-77e8eddd-dce",
       "path": "public/assets/season1-candidates-28/grounded-antagonists/masked-memory.png",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     },
@@ -1193,7 +1193,7 @@
       "board": "cast",
       "id": "recovered-archive-e22bd736-441",
       "path": "public/assets/season1-candidates-28/portraits/contact.jpg",
-      "status": "recovered candidate / QA pending",
+      "status": "reference only; new runtime component required",
       "runtimeApproved": false,
       "nativeOnly": false
     }

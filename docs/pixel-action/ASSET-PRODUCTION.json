@@ -17,7 +17,7 @@
       "identity": "Carga fardos como si fueran plumas y conoce cada corriente del puerto.",
       "look": "hat",
       "master": "public/assets/pixel-action/characters/tomas/master.png",
-      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
+      "status": "existing visual references only; recreate new game-ready master, HUD portrait, eight-direction motion",
       "atlas": "public/assets/pixel-action/characters/tomas/atlas.png",
       "metadata": "public/assets/pixel-action/characters/tomas/atlas.json",
       "additionalClips": [
@@ -54,7 +54,7 @@
       "identity": "Sana con hierbas y palabras; nadie discute con ella en la plaza.",
       "look": "bandana",
       "master": "public/assets/pixel-action/characters/lucia/master.png",
-      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
+      "status": "existing visual references only; recreate new game-ready master, HUD portrait, eight-direction motion",
       "atlas": "public/assets/pixel-action/characters/lucia/atlas.png",
       "metadata": "public/assets/pixel-action/characters/lucia/atlas.json",
       "additionalClips": [
@@ -91,7 +91,7 @@
       "identity": "Anota frecuencias y noticias en cuadernos que nadie más conserva.",
       "look": "glasses",
       "master": "public/assets/pixel-action/characters/samuel/master.png",
-      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
+      "status": "existing visual references only; recreate new game-ready master, HUD portrait, eight-direction motion",
       "atlas": "public/assets/pixel-action/characters/samuel/atlas.png",
       "metadata": "public/assets/pixel-action/characters/samuel/atlas.json",
       "additionalClips": [
@@ -308,7 +308,7 @@
       "identity": "Lleva las cuentas de la bodega en la cabeza y los bultos en los brazos.",
       "look": "bun",
       "master": "public/assets/pixel-action/characters/valentina/master.png",
-      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
+      "status": "existing visual references only; recreate new game-ready master, HUD portrait, eight-direction motion",
       "atlas": "public/assets/pixel-action/characters/valentina/atlas.png",
       "metadata": "public/assets/pixel-action/characters/valentina/atlas.json",
       "additionalClips": [
@@ -345,7 +345,7 @@
       "identity": "Revisa libros ajenos con la misma paciencia con que remienda los propios.",
       "look": "glasses",
       "master": "public/assets/pixel-action/characters/efrain/master.png",
-      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
+      "status": "existing visual references only; recreate new game-ready master, HUD portrait, eight-direction motion",
       "atlas": "public/assets/pixel-action/characters/efrain/atlas.png",
       "metadata": "public/assets/pixel-action/characters/efrain/atlas.json",
       "additionalClips": [
@@ -382,7 +382,7 @@
       "identity": "Remienda vestidos y enemistades con la misma aguja.",
       "look": "redhead",
       "master": "public/assets/pixel-action/characters/camila/master.png",
-      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
+      "status": "existing visual references only; recreate new game-ready master, HUD portrait, eight-direction motion",
       "atlas": "public/assets/pixel-action/characters/camila/atlas.png",
       "metadata": "public/assets/pixel-action/characters/camila/atlas.json",
       "additionalClips": [
@@ -599,7 +599,7 @@
       "identity": "Conoce el valor exacto de una firma y el precio de guardar silencio.",
       "look": "bun",
       "master": "public/assets/pixel-action/characters/aurora/master.png",
-      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
+      "status": "existing visual references only; recreate new game-ready master, HUD portrait, eight-direction motion",
       "atlas": "public/assets/pixel-action/characters/aurora/atlas.png",
       "metadata": "public/assets/pixel-action/characters/aurora/atlas.json",
       "additionalClips": [
@@ -636,7 +636,7 @@
       "identity": "Atiende en la casa y archiva cada historia clínica.",
       "look": "glasses",
       "master": "public/assets/pixel-action/characters/anibal/master.png",
-      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
+      "status": "existing visual references only; recreate new game-ready master, HUD portrait, eight-direction motion",
       "atlas": "public/assets/pixel-action/characters/anibal/atlas.png",
       "metadata": "public/assets/pixel-action/characters/anibal/atlas.json",
       "additionalClips": [
@@ -673,7 +673,7 @@
       "identity": "Calcula puentes y carga vigas sin pedir permiso.",
       "look": "redhead",
       "master": "public/assets/pixel-action/characters/beatriz/master.png",
-      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
+      "status": "existing visual references only; recreate new game-ready master, HUD portrait, eight-direction motion",
       "atlas": "public/assets/pixel-action/characters/beatriz/atlas.png",
       "metadata": "public/assets/pixel-action/characters/beatriz/atlas.json",
       "additionalClips": [
@@ -890,7 +890,7 @@
       "identity": "Le debe la concesión al ministro y tres nóminas al puerto.",
       "look": null,
       "master": "public/assets/pixel-action/characters/lora1934/master.png",
-      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
+      "status": "existing visual references only; recreate new game-ready master, HUD portrait, eight-direction motion",
       "atlas": "public/assets/pixel-action/characters/lora1934/atlas.png",
       "metadata": "public/assets/pixel-action/characters/lora1934/atlas.json",
       "additionalClips": [
@@ -927,7 +927,7 @@
       "identity": "Lleva una segunda lista con los nombres de los polizones.",
       "look": null,
       "master": "public/assets/pixel-action/characters/lora1938/master.png",
-      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
+      "status": "existing visual references only; recreate new game-ready master, HUD portrait, eight-direction motion",
       "atlas": "public/assets/pixel-action/characters/lora1938/atlas.png",
       "metadata": "public/assets/pixel-action/characters/lora1938/atlas.json",
       "additionalClips": [
@@ -964,7 +964,7 @@
       "identity": "Quiere abrir el depósito a los vecinos.",
       "look": null,
       "master": "public/assets/pixel-action/characters/lora1943/master.png",
-      "status": "recovered candidate master + SE motion + HUD portrait; visual QA and additional directions pending",
+      "status": "existing visual references only; recreate new game-ready master, HUD portrait, eight-direction motion",
       "atlas": "public/assets/pixel-action/characters/lora1943/atlas.png",
       "metadata": "public/assets/pixel-action/characters/lora1943/atlas.json",
       "additionalClips": [

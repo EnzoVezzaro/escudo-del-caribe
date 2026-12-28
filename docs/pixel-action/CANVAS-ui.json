@@ -509,8 +509,8 @@
       "op": "add",
       "id": "recovered-pixy-atlas",
       "type": "asset",
-      "title": "Pixy · optional UI icon atlas",
-      "description": "Candidate: verify style, alpha, scale, provenance and actual runtime before promoting.",
+      "title": "REFERENCE · Pixy · optional UI icon atlas",
+      "description": "REFERENCE ONLY. Use for style/identity/layout, never direct runtime use or crop. Produce a NEW original game-ready sprite, modular asset or UI component and verify in actual gameplay.",
       "path": "public/assets/pixy-icons/escudo-pixy-atlas.png",
       "position": {
         "x": 0,
