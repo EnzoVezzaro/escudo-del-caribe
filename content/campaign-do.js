@@ -6,7 +6,12 @@ stages:[
 ["1978","El voto bajo vigilancia","La crisis electoral y los intentos de frenar el conteo ponen a prueba la transición; la presión ciudadana contribuye a una transferencia pacífica."],
 ["1984","El costo del ajuste","La austeridad, el aumento de precios y las protestas exigen protección civil, documentación y mediación."],
 ["1994","El pacto que acorta el poder","La disputa por la legitimidad electoral desemboca en un compromiso que acorta el mandato y reforma instituciones."],
-["2003–2005","El precio de la confianza","La crisis bancaria y la pérdida de confianza ponen a prueba la transparencia y la protección de los depositantes."],\n["2010","Un puente de solidaridad","El terremoto de Haití moviliza una respuesta humanitaria transfronteriza desde la República Dominicana."],\n["2017","Cuando se apagaron las islas","Irma y María dañan infraestructuras críticas en el Caribe; las comunidades sostienen la respuesta y la reconstrucción."],\n["2020–2021","La distancia entre nosotros","La pandemia transforma los sistemas de salud, el trabajo y las redes de cuidado."],\n["2023","El río no tiene una sola orilla","La disputa por el río Dajabón y el cierre fronterizo exigen diálogo y protección de comunidades."],\n["28–29 dic. 2026","La noche del Caribe y la cena del Escudo","Tras el ataque estadounidense reportado contra Cuba el 28 de diciembre, protege civiles y preserva pruebas. El 29 de diciembre, la temporada cierra con la reunión convocada por Trump en Mar-a-Lago."]
+["2003–2005","El precio de la confianza","La crisis bancaria y la pérdida de confianza ponen a prueba la transparencia y la protección de los depositantes."],
+["2010","Un puente de solidaridad","El terremoto de Haití moviliza una respuesta humanitaria transfronteriza desde la República Dominicana."],
+["2017","Cuando se apagaron las islas","Irma y María dañan infraestructuras críticas en el Caribe; las comunidades sostienen la respuesta y la reconstrucción."],
+["2020–2021","La distancia entre nosotros","La pandemia transforma los sistemas de salud, el trabajo y las redes de cuidado."],
+["2023","El río no tiene una sola orilla","La disputa por el río Dajabón y el cierre fronterizo exigen diálogo y protección de comunidades."],
+["28–29 dic. 2026","La noche del Caribe y la cena del Escudo","Tras el ataque estadounidense reportado contra Cuba el 28 de diciembre, protege civiles y preserva pruebas. El 29 de diciembre, la temporada cierra con la reunión convocada por Trump en Mar-a-Lago."]
 ],
 regions:["Santo Domingo","Cibao","Región Sur","Este","Frontera"],
 factions:[
