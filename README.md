@@ -5,7 +5,7 @@
 ## Jugar en la web
 https://enzovezzaro.github.io/escudo-del-caribe/
 
-La activación inicial de Pages requiere seleccionar GitHub Actions en [Settings → Pages](https://github.com/EnzoVezzaro/escudo-del-caribe/settings/pages). Consulta [la guía de despliegue](docs/DEPLOYMENT.md).
+La publicación utiliza GitHub Actions. Consulta [la guía de despliegue](docs/DEPLOYMENT.md).
 
 Ejecutar localmente: `python3 -m http.server 8000` y abrir `http://localhost:8000`. No hay dependencias runtime externas.
 
@@ -15,10 +15,10 @@ Ejecutar localmente: `python3 -m http.server 8000` y abrir `http://localhost:800
 - Tienda de herramientas y equipo de protección civil.
 - Cinco minijuegos de mecánicas distintas.
 - Archivo histórico y guardado local.
-- Epílogo de la Temporada I: ataques estadounidenses contra Cuba reportados el 28 de diciembre de 2026 y cena del Escudo de las Américas convocada para el 29 de diciembre en Mar-a-Lago.
+- Final de Temporada I: ataque estadounidense a Cuba y reunión de dirigentes invitados del Escudo de las Américas en Mar-a-Lago.
 
-## Canon de Temporada I
-La disidencia persiste en distintos países, pero no desplaza a los gobiernos ni prevalece sobre el equilibrio de poder en esta temporada. Los gobiernos conservadores se alinean con Washington. El epílogo imagina un respaldo político colectivo a la operación en Cuba; **esa parte es ficción y no se atribuye a los mandatarios reales**.
+## Final de temporada
+Las redes disidentes sobreviven, pero no prevalecen sobre las estructuras de poder. La temporada termina con los dos acontecimientos indicados y queda abierta para las siguientes temporadas. No se atribuye a los asistentes de Mar-a-Lago una decisión conjunta sobre el ataque a Cuba que las fuentes no confirman.
 
 Frase final: **«Quien confunde obediencia con alianza, termina sentado debajo de la mesa.»**
 
@@ -39,9 +39,7 @@ python3 -m http.server 8000
 - `src/progression.js`: XP, habilidades, tienda y minijuegos.
 - `src/app.js`: interfaz e interacciones.
 - `tests/`: pruebas.
-- `docs/`: diseño, lifecycle, canon e investigación.
+- `docs/`: diseño, canon e investigación.
 
 ## Alcance honesto
-La build actual no contiene campañas completas para todos los países de América Latina. La campaña jugable sigue centrada en República Dominicana y usa el epílogo regional como cierre de temporada. Guatemala, Cuba, Chile, Nicaragua, Panamá y otros países requieren campañas propias, fuentes locales, pruebas y validación histórica. También quedan pendientes E2E, balance con jugadores, accesibilidad y revisión histórica externa.
-
-Licencia pendiente de decisión. No se incluyen imágenes ni audio de terceros.
+La build actual no contiene campañas completas para todos los países de América Latina. La campaña jugable sigue centrada en República Dominicana y usa el epílogo regional como cierre de temporada. Las demás campañas requieren investigación local, fuentes primarias, pruebas y validación histórica.
