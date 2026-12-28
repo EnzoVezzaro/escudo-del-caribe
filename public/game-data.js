@@ -40,7 +40,7 @@ const CITY_C=[
 export const MISSIONS=[
  {
  id:"m1",year:"1965",chapter:"01",title:"Un corredor para la ciudad",subtitle:"Santo Domingo · proteger antes que prevalecer",
- briefing:"La ciudad está fragmentada. Tres familias esperan ayuda al otro lado de las calles vigiladas. Abre un corredor seguro y llévalas hasta el refugio. No puedes detener la crisis; sí puedes evitar que la población quede abandonada.",
+ briefing:"Abril de 1965. Tras el golpe militar de 1963 contra el gobierno de Juan Bosch, una crisis constitucional y militar desemboca en una guerra civil. La intervención estadounidense comienza el 28 de abril. Esta operación dramatizada se concentra en el coste humano en Santo Domingo: abre un corredor civil, acompaña a familias hasta un refugio y conecta ayuda vecinal. No es una recreación literal de una operación militar.",
  map:CITY_A,spawn:[[1,1],[5,1],[1,3],[4,3]],
  guards:[{id:"g1",x:10,y:1,route:[[10,1],[10,2],[11,2],[11,3],[10,3],[9,3]]},{id:"g2",x:5,y:7,route:[[5,7],[6,7],[7,7],[7,6],[7,5],[6,5]]}],
  targets:[
@@ -54,7 +54,7 @@ export const MISSIONS=[
  },
  {
  id:"m2",year:"1966",chapter:"02",title:"Lo que debe quedar escrito",subtitle:"Santo Domingo · memoria, pruebas y verificación",
- briefing:"La transición política no borró lo sucedido. Dos registros pueden desaparecer durante el traslado de archivos. El equipo debe documentarlos y publicar una cadena de custodia verificable antes de que la patrulla cierre la manzana.",
+ briefing:"Junio de 1966. Joaquín Balaguer gana las elecciones celebradas tras la crisis y comienza un período de doce años en el poder. La transición electoral no borra las restricciones a la oposición ni las consecuencias de la intervención. Documenta registros, verifica testimonios y negocia acceso a los archivos. Los documentos y personajes de esta operación son dramatizados; no atribuyas órdenes o diálogos inventados a personas reales.",
  map:CITY_B,spawn:[[1,1],[2,1],[1,2],[4,1]],
  guards:[{id:"g1",x:10,y:1,route:[[10,1],[9,1],[8,1],[8,2],[8,3],[9,3]]},{id:"g2",x:4,y:7,route:[[4,7],[5,7],[6,7],[6,6],[7,6],[8,6]]}],
  targets:[
