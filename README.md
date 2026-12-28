@@ -1,45 +1,20 @@
 # Escudo del Caribe
+**La soberanía no se hereda.** An original historical action roguelite in cinematic HD-2D pixel art, spanning the Caribbean from 1965 to 2026.
 
-**La soberanía no se hereda.** Juego de estrategia política, aventura narrativa y aprendizaje histórico.
+Choose one of four fictional families, freely explore interconnected districts, switch between family members, fight with distinct abilities, master varied encounters and preserve your legacy across generations. Public history stays grounded in documented sources; private stories and symbolic enemies are explicitly fictional.
 
-## Jugar en la web
-https://enzovezzaro.github.io/escudo-del-caribe/
+## Current development
+This is the clean reconstruction foundation, not a completed playable game. The formerly published build remains separate until the new game passes its visual, gameplay and performance gates. The old renderer, placeholder sprites and incompatible prototypes were removed from active source; their history is available in Git.
 
-La publicación utiliza GitHub Actions. Consulta [la guía de despliegue](docs/DEPLOYMENT.md).
+**Start here:** [Design and production index](docs/README.md) → [Canonical GDD](docs/PIXEL-ACTION-RECONSTRUCTION.md) → [Visual identity and gameplay loop](docs/pixel-action/CANONICAL-VISUAL-AND-LOOP.md) → [Art bible](docs/pixel-action/ART-BIBLE.md) → [Astra workstream](docs/pixel-action/ASTRA-RESTART-PROMPT.md).
 
-Ejecutar localmente: `python3 -m http.server 8000` y abrir `http://localhost:8000`. No hay dependencias runtime externas.
-
-## Build 0.3.1
-- Campaña dominicana de estrategia histórica, con 12 rondas, ocho indicadores y cinco facciones.
-- RPG: XP, niveles, puntos de habilidad y cinco ramas.
-- Tienda de herramientas y equipo de protección civil.
-- Cinco minijuegos de mecánicas distintas.
-- Archivo histórico y guardado local.
-- Final de Temporada I: ataque estadounidense a Cuba y reunión de dirigentes invitados del Escudo de las Américas en Mar-a-Lago.
-
-## Final de temporada
-Las redes disidentes sobreviven, pero no prevalecen sobre las estructuras de poder. La temporada termina con los dos acontecimientos indicados y queda abierta para las siguientes temporadas. No se atribuye a los asistentes de Mar-a-Lago una decisión conjunta sobre el ataque a Cuba que las fuentes no confirman.
-
-Frase final: **«Quien confunde obediencia con alianza, termina sentado debajo de la mesa.»**
-
-El bloque político real se llama **Escudo de las Américas**. Escudo del Caribe es el título del videojuego. Lee el [canon narrativo](docs/SEASON_ONE_STORY.md) y la [investigación histórica](docs/HISTORICAL_RESEARCH.md).
-
-## Desarrollo
+## Development
 ```sh
+npm ci
 npm test
 npm run check
-python3 -m http.server 8000
+npm run dev
 ```
+The current tests cover retained family/history rules and production contracts, **not a completed game**. Use OhMyGame's native workflow for the new playable implementation; no old renderer, reference screenshots, generic cutout art or placeholder scenes as final.
 
-## Estructura
-- `index.html`: interfaz responsive.
-- `content/campaign-do.js`: campaña dominicana.
-- `content/season-one-finale.js`: epílogo contemporáneo.
-- `src/engine.js`: reglas, simulación, finales y persistencia.
-- `src/progression.js`: XP, habilidades, tienda y minijuegos.
-- `src/app.js`: interfaz e interacciones.
-- `tests/`: pruebas.
-- `docs/`: diseño, canon e investigación.
-
-## Alcance honesto
-La build actual no contiene campañas completas para todos los países de América Latina. La campaña jugable sigue centrada en República Dominicana y usa el epílogo regional como cierre de temporada. Las demás campañas requieren investigación local, fuentes primarias, pruebas y validación histórica.
+All images in the canvas are references only. The separately created Tomás sample demonstrates the approved sprite pipeline, not a complete animated character. Original assets must be authored for the new game. No automatic deployment until a playable release is explicitly approved.

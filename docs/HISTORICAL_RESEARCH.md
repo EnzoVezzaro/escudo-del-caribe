@@ -12,7 +12,7 @@
 - En 1994, denuncias de fraude electoral llevaron a un acuerdo para acortar el mandato de Balaguer y a reformas institucionales.
 
 ## Cronología de las once misiones
-La campaña es una secuencia de operaciones seleccionadas, no una simulación año por año. Las misiones representan hitos documentados, pero sus protagonistas civiles, mapas compuestos, diálogos y objetivos tácticos son dramatizaciones.
+La campaña es una secuencia de operaciones seleccionadas, no una simulación año por año. Las misiones representan hitos documentados, pero sus protagonistas civiles, mapas compuestos, diálogos y objetivos jugables originales son dramatizaciones.
 
 1. **1965:** crisis constitucional y guerra civil dominicana; protección de civiles.
 2. **1966:** elecciones y transición bajo tensión; preservación de archivos.
@@ -25,7 +25,7 @@ La campaña es una secuencia de operaciones seleccionadas, no una simulación a�
 9. **2020–2021:** pandemia de COVID-19. La República Dominicana confirmó su primer caso el 1 de marzo de 2020. La misión aborda salud pública, apoyo a hogares, suministros médicos y verificación de información.
 10. **2023:** disputa por el canal y el río Dajabón/Masacre entre Haití y República Dominicana, en un contexto de sequía, tensiones y cierres fronterizos. La OEA pidió diálogo y recordó los derechos de ambos países sobre el uso del río.
 11. **28 de diciembre de 2026:** operación ficticia de protección civil y verificación en Cuba tras el ataque reportado.
-12. **29 de diciembre de 2026:** epílogo en Mar-a-Lago, con la reunión de dirigentes invitados del Escudo de las Américas. No presentar como hecho un respaldo colectivo al ataque que no esté documentado.
+12. **29 de diciembre de 2026:** epílogo ficticio inspirado en la reunión anunciada en Mar-a-Lago; no presentar la reunión como sucedida hasta confirmar fuentes. No presentar como hecho un respaldo colectivo al ataque que no esté documentado.
 
 ## Fuentes
 8. IMF, Dominican Republic banking crisis, 2003 consultation: https://www.imf.org/en/news/articles/2015/09/28/04/53/pn03123

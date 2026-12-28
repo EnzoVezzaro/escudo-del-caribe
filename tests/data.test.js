@@ -1,7 +1,6 @@
 // Comprobaciones de integridad de los datos canónicos y del contenido de la demo.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
 import {
   FAMILIES, TIMELINE, INTERLUDES, CHAPTERS, TAG_INFO, SKILL_BY_TAG, ARENAS, GATE_SPOTS,
   MEMORIAL_SPOT, NPCS, MINIGAMES, SOURCES, EDITORIAL_NOTES,
@@ -23,7 +22,7 @@ test('cuatro familias con tres generaciones de tres miembros cada una', () => {
   assert.equal(new Set(FAMILIES.map((f) => f.id)).size, 4);
 });
 
-test('los 36 miembros tienen id único, etiquetas válidas y retrato CC0', () => {
+test('los 36 miembros tienen identidad y etiquetas válidas', () => {
   assert.equal(ALL_MEMBERS.length, 36);
   assert.equal(new Set(ALL_MEMBERS.map((m) => m.id)).size, 36, 'ids de miembro únicos');
   for (const m of ALL_MEMBERS) {
@@ -35,7 +34,6 @@ test('los 36 miembros tienen id único, etiquetas válidas y retrato CC0', () =>
       assert.ok(TAG_INFO[t], `${m.id}: etiqueta ${t} descrita`);
       assert.ok(SKILL_BY_TAG[t], `${m.id}: etiqueta ${t} con habilidad`);
     }
-    assert.ok(existsSync(new URL(`../public/assets/portraits/${m.id}.png`, import.meta.url)), `retrato de ${m.id}`);
   }
 });
 
@@ -68,14 +66,12 @@ test('cronología canónica: m1–m11 con sus años y dos interludios transitabl
 });
 
 test('cada capítulo tiene NPC, objetivos, reliquia, puerta, tema y minijuego válidos', () => {
-  const sheetKeys = Object.keys(JSON.parse(readFileSync(new URL('../public/assets/sprites/manifest.json', import.meta.url), 'utf8')).sheets);
   for (const e of CHAPTERS) {
     assert.equal(e.kind, 'chapter');
     assert.ok(e.title && e.place && e.brief.length > 60 && e.year && e.dateLabel, `${e.id}: textos`);
     assert.ok(Array.isArray(e.npcIntro) && e.npcIntro.length >= 2, `${e.id}: presentación del contacto`);
     assert.ok(e.objective && e.dialogueAfter && e.relicName && e.relicIcon, `${e.id}: misión y cierre`);
     assert.ok(NPCS[e.npc], `${e.id}: NPC ${e.npc} definido`);
-    assert.ok(sheetKeys.includes(NPCS[e.npc].sheet), `${e.id}: hoja de sprite del NPC`);
     assert.ok(ARENAS[e.arena], `${e.id}: arena`);
     assert.ok(GATE_SPOTS[e.gate], `${e.id}: puerta`);
     assert.ok(TAG_INFO[e.gateSkill], `${e.id}: etiqueta de puerta ${e.gateSkill}`);
@@ -143,21 +139,4 @@ test('fuentes y notas editoriales sostienen la separación entre hecho y ficció
   const joined = EDITORIAL_NOTES.join(' ').toLowerCase();
   assert.ok(joined.includes('ficci'), 'las notas separan ficción y hecho verificado');
   assert.ok(joined.includes('verificad'));
-});
-
-test('iconos y sprites referenciados existen en public/assets', () => {
-  const manifest = JSON.parse(readFileSync(new URL('../public/assets/sprites/manifest.json', import.meta.url), 'utf8'));
-  for (const [key, rel] of Object.entries(manifest.icons)) {
-    assert.ok(existsSync(new URL(`../public/${rel}`, import.meta.url)), `icono ${key}: ${rel}`);
-  }
-  for (const [key, s] of Object.entries(manifest.sheets)) {
-    assert.ok(existsSync(new URL(`../public/assets/sprites/${s.file}`, import.meta.url)), `hoja ${key}`);
-  }
-  for (const c of CHAPTERS) {
-    assert.ok(manifest.icons[c.relicIcon], `${c.id}: icono de reliquia ${c.relicIcon}`);
-  }
-  for (const e of TIMELINE) {
-    const sheet = NPCS[e.npc]?.sheet;
-    if (sheet) assert.ok(manifest.sheets[sheet], `${e.id}: hoja ${sheet}`);
-  }
 });

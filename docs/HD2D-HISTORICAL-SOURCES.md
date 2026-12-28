@@ -3,7 +3,7 @@
 Hechos públicos documentados; distinguir toda dramatización ficticia. No reproducir ataques ni afirmar resultados de eventos anunciados. Revalidar cada fuente antes de publicar.
 
 ## Referencias de la campaña
-- Cronología canónica del proyecto (game-data.js) — https://github.com/EnzoVezzaro/escudo-del-caribe/blob/main/public/game-data.js
+- Cronología canónica del proyecto: [src/data.js](../src/data.js); fuentes externas revisadas antes de publicación.
 - U.S. Army Center of Military History — Dominican Republic, 1965 — https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/Armed-Forces-Expeditions/Dominican-Republic/
 - Organización de Estados Americanos — https://www.oas.org/
 - Junta Central Electoral de la República Dominicana — https://jce.gob.do/

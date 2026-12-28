@@ -1,8 +1,12 @@
 name: Deploy game to GitHub Pages
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
+    inputs:
+      approved_release:
+        description: Owner has approved full playable game and release
+        required: true
+        type: boolean
+        default: false
 permissions:
   contents: read
   pages: write
@@ -12,6 +16,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
+    if: inputs.approved_release && vars.ESCUDO_PLAYABLE_RELEASE_READY == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -31,6 +36,7 @@ jobs:
         with:
           path: dist
   deploy:
+    if: inputs.approved_release && vars.ESCUDO_PLAYABLE_RELEASE_READY == 'true'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
